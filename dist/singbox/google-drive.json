@@ -3,24 +3,24 @@
   "rules": [
     {
       "domain": [
-        "docs.googleapis.com",
         "drive-data-export-eu.usercontent.google.com",
-        "drive-data-export.usercontent.google.com",
+        "drive-data-export.usercontent.google.com"
+      ],
+      "domain_suffix": [
+        "docs.google.com",
+        "docs.googleapis.com",
+        "docs.googleusercontent.com",
+        "drive.google.com",
         "drive.googleapis.com",
+        "drive.googleusercontent.com",
         "drive.usercontent.google.com",
         "drivefrontend-pa.googleapis.com",
         "drivefs.googleapis.com",
+        "googledrive.com",
         "sheets.google.com",
         "sheets.googleapis.com",
         "slides.google.com",
         "slides.googleapis.com"
-      ],
-      "domain_suffix": [
-        "docs.google.com",
-        "docs.googleusercontent.com",
-        "drive.google.com",
-        "drive.googleusercontent.com",
-        "googledrive.com"
       ]
     }
   ]
