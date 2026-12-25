@@ -7,3 +7,4 @@ process:Gemini.exe
 
 # Android 应用包名 (不含 com.google.android.gms，登录认证交由域名规则精准分流)
 package:com.google.android.apps.bard
+package:com.google.android.apps.labs.language.tailwind

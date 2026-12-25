@@ -6,7 +6,7 @@ from tempfile import TemporaryDirectory
 
 
 CASES = {
-    "google-ai": (("gemini.google.com", "accounts.google.com"), ("mail.google.com",)),
+    "google-ai": (("gemini.google.com", "accounts.google.com", "ai.dev"), ("mail.google.com",)),
     "google-other": (("mail.google.com", "drive.google.com"), ()),
     "openai": (("api.openai.com",), ("gemini.google.com",)),
     "google-drive": (
@@ -21,6 +21,8 @@ CASES = {
     "x": (("x.com", "pbs.twimg.com", "video.twimg.com", "t.co"), ("github.com",)),
     "telegram": (("t.me", "telegram.org", "cdn-telegram.org"), ("x.com",)),
 }
+
+EXTRA_PACKAGES = {"google-ai-apps": ("com.google.android.apps.labs.language.tailwind",)}
 
 APP_CASES = {
     "google-ai-apps": ("Gemini.exe", "com.google.android.apps.bard"),
@@ -77,6 +79,9 @@ def verify_apps(sing_box, folder):
                 raise ValueError(f"sing-box {name} unexpectedly matched {value}")
             if f"PROCESS-NAME,{value}" in entries or f"PACKAGE-NAME,{value}" in entries:
                 raise ValueError(f"Mihomo {name} unexpectedly matched {value}")
+        for extra in EXTRA_PACKAGES.get(name, ()):
+            if not matches_app(rules, "package_name", extra) or f"PROCESS-NAME,{extra}" not in entries:
+                raise ValueError(f"{name} must also match {extra}")
         print(f"PASS: {name} process and package (Mihomo and sing-box)")
 
 

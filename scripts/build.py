@@ -86,6 +86,9 @@ def is_auto_ai(host):
 def write_domain_outputs(name, domains, suffixes):
     os.makedirs(OUT_MIHOMO, exist_ok=True)
     os.makedirs(OUT_SINGBOX, exist_ok=True)
+    # Drop entries already covered by a parent suffix (mirrors MetaCubeX Polish()).
+    suffixes = {s for s in suffixes if not any(s.endswith("." + p) for p in suffixes if p != s)}
+    domains = {d for d in domains if d not in suffixes and not any(d.endswith("." + s) for s in suffixes)}
     sorted_domains = sorted(domains)
     sorted_suffixes = sorted(suffixes)
 
