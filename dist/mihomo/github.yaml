@@ -1,7 +1,5 @@
 payload:
   - '+.atom.io'
-  - '+.cafe.github.com'
-  - '+.collector.github.com'
   - '+.dependabot.com'
   - '+.gh.io'
   - '+.ghcr.io'
@@ -32,8 +30,6 @@ payload:
   - '+.opensource.guide'
   - '+.repo.new'
   - '+.thegithubshop.com'
-  - 'copilot-telemetry-service.githubusercontent.com'
-  - 'copilot-telemetry.githubusercontent.com'
   - 'copilotprodattachments.blob.core.windows.net'
   - 'github-api.arkoselabs.com'
   - 'github-cloud.s3.amazonaws.com'

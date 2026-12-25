@@ -35,7 +35,6 @@ aicode.googleapis.com
 aida.googleapis.com
 aiplatform.googleapis.com
 aisandbox-pa.googleapis.com
-aistudio.google.com
 alkalicore-pa.clients.google.com
 alkalicore-pa.clients6.google.com
 alkalimakersuite-pa.clients.google.com
@@ -54,7 +53,6 @@ cloudaicompanion.googleapis.com
 cloudcode-pa.googleapis.com
 daily-cloudcode-pa.googleapis.com
 geller-pa.googleapis.com
-gemini.google.com
 geminiweb-pa.clients.google.com
 geminiweb-pa.clients6.google.com
 generativelanguage.googleapis.com
