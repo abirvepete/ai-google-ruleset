@@ -1,34 +1,138 @@
-# 规则集变更报告 (2026-12-24 06:37 UTC)
+# 规则集变更报告 (2026-12-25 04:04 UTC)
 
-- `google-ai`: 新增 0 条, 移除 0 条
+- `google-ai`: 新增 9 条, 移除 9 条
 - `openai`: 新增 0 条, 移除 0 条
-- `google-other`: 新增 0 条, 移除 0 条
-- `google-drive`: 新增 9 条, 移除 9 条
-- `github`: 新增 0 条, 移除 0 条
+- `google-other`: 新增 0 条, 移除 98 条
+- `google-drive`: 新增 0 条, 移除 0 条
+- `github`: 新增 0 条, 移除 2 条
 - `x`: 新增 0 条, 移除 0 条
 - `telegram`: 新增 0 条, 移除 0 条
 - `google-ai-apps`: 新增 0 条, 移除 0 条
 - `openai-apps`: 新增 0 条, 移除 0 条
 - 自动分析从 Google 上游新识别的 AI 域名: 0 条
 
-## google-drive 新增 (9)
-- `+.docs.googleapis.com`
-- `+.drive.googleapis.com`
-- `+.drive.usercontent.google.com`
-- `+.drivefrontend-pa.googleapis.com`
-- `+.drivefs.googleapis.com`
-- `+.sheets.google.com`
-- `+.sheets.googleapis.com`
-- `+.slides.google.com`
-- `+.slides.googleapis.com`
+## google-ai 新增 (9)
+- `+.ai.dev`
+- `+.ai.google.dev`
+- `aida.googleapis.com`
+- `aisandbox-pa.googleapis.com`
+- `alkalimakersuiteapplets.pa.clients.google.com`
+- `alkalimakersuiteapplets.pa.clients6.google.com`
+- `geller-pa.googleapis.com`
+- `labstailwind.pa.googleapis.com`
+- `robinfrontend-pa.googleapis.com`
 
-## google-drive 移除 (9)
-- `docs.googleapis.com`
-- `drive.googleapis.com`
-- `drive.usercontent.google.com`
-- `drivefrontend-pa.googleapis.com`
-- `drivefs.googleapis.com`
-- `sheets.google.com`
-- `sheets.googleapis.com`
-- `slides.google.com`
-- `slides.googleapis.com`
+## google-ai 移除 (9)
+- `+.aicode.googleapis.com`
+- `+.aida.googleapis.com`
+- `+.aisandbox-pa.googleapis.com`
+- `+.geller-pa.googleapis.com`
+- `+.generativelanguage.googleapis.com`
+- `+.labstailwind.pa.googleapis.com`
+- `+.proactivebackend-pa.googleapis.com`
+- `+.robinfrontend-pa.googleapis.com`
+- `ai.google.dev`
+
+## google-other 移除 (98)
+- `alt7-mtalk.google.com`
+- `alt8-mtalk.google.com`
+- `android.googlesource.com`
+- `clients1.google.com`
+- `firebase.googleapis.com`
+- `firebaseappcheck.googleapis.com`
+- `firebaseappdistribution.googleapis.com`
+- `firebaseapptesters.googleapis.com`
+- `firebasedynamiclinks-ipv4.googleapis.com`
+- `firebasedynamiclinks-ipv6.googleapis.com`
+- `firebasedynamiclinks.googleapis.com`
+- `firebaseinappmessaging.googleapis.com`
+- `firebaseinstallations.googleapis.com`
+- `firebaseperusertopics-pa.googleapis.com`
+- `firebaseremoteconfig.googleapis.com`
+- `mtalk-dev.google.com`
+- `mtalk-staging.google.com`
+- `mtalk4.google.com`
+- `pki.google.com`
+- `preprod-publicca.googleapis.com`
+- `publicca.googleapis.com`
+- `scholar.google.ae`
+- `scholar.google.at`
+- `scholar.google.be`
+- `scholar.google.bg`
+- `scholar.google.ca`
+- `scholar.google.cat`
+- `scholar.google.ch`
+- `scholar.google.cl`
+- `scholar.google.cn`
+- `scholar.google.co.cr`
+- `scholar.google.co.id`
+- `scholar.google.co.il`
+- `scholar.google.co.in`
+- `scholar.google.co.jp`
+- `scholar.google.co.kr`
+- `scholar.google.co.nz`
+- `scholar.google.co.th`
+- `scholar.google.co.uk`
+- `scholar.google.co.ve`
+- `scholar.google.co.za`
+- `scholar.google.com`
+- `scholar.google.com.ar`
+- `scholar.google.com.au`
+- `scholar.google.com.bo`
+- `scholar.google.com.br`
+- `scholar.google.com.co`
+- `scholar.google.com.cu`
+- `scholar.google.com.do`
+- `scholar.google.com.ec`
+- `scholar.google.com.eg`
+- `scholar.google.com.gt`
+- `scholar.google.com.hk`
+- `scholar.google.com.ly`
+- `scholar.google.com.mx`
+- `scholar.google.com.my`
+- `scholar.google.com.ni`
+- `scholar.google.com.pa`
+- `scholar.google.com.pe`
+- `scholar.google.com.ph`
+- `scholar.google.com.pk`
+- `scholar.google.com.pr`
+- `scholar.google.com.py`
+- `scholar.google.com.sg`
+- `scholar.google.com.sv`
+- `scholar.google.com.tr`
+- `scholar.google.com.tw`
+- `scholar.google.com.ua`
+- `scholar.google.com.uy`
+- `scholar.google.com.vn`
+- `scholar.google.cz`
+- `scholar.google.de`
+- `scholar.google.dk`
+- `scholar.google.es`
+- `scholar.google.fi`
+- `scholar.google.fr`
+- `scholar.google.gr`
+- `scholar.google.hn`
+- `scholar.google.hr`
+- `scholar.google.hu`
+- `scholar.google.is`
+- `scholar.google.it`
+- `scholar.google.li`
+- `scholar.google.lt`
+- `scholar.google.lu`
+- `scholar.google.lv`
+- `scholar.google.nl`
+- `scholar.google.no`
+- `scholar.google.pl`
+- `scholar.google.pt`
+- `scholar.google.ro`
+- `scholar.google.ru`
+- `scholar.google.se`
+- `scholar.google.si`
+- `scholar.google.sk`
+- `scholar.googleusercontent.com`
+- `scholar.l.google.com`
+- `yt3.googleusercontent.com`
+
+## github 移除 (2)
+- `copilot-proxy.githubusercontent.com`
+- `copilot-workspace.githubnext.com`
