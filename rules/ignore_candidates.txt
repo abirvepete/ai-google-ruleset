@@ -1,0 +1,3 @@
+# Review queue only. Exact host or +.suffix, one per line.
+# Suppression never overrides google-deepmind or manual production rules.
+# Approve by adding a rule to google_ai_domains.txt instead.

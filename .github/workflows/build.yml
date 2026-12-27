@@ -20,67 +20,134 @@ on:
 permissions:
   contents: write
   issues: write
+  actions: read
+
+concurrency:
+  group: rulesets-${{ github.ref }}
+  cancel-in-progress: false
 
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      MAIL_ENABLED: ${{ secrets.MAIL_USERNAME != '' && github.ref == 'refs/heads/main' }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref }}
 
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
           python-version: "3.11"
 
-      - name: Analyze & generate rulesets
-        id: build
+      - name: Fetch snapshot and generate rules
+        id: fetch
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: python3 scripts/build.py
 
-      - name: Download Mihomo & compile .mrs
+      - name: Download and verify pinned tools
+        id: tools
         run: |
-          URL=$(curl -s https://api.github.com/repos/MetaCubeX/mihomo/releases/latest \
-            | jq -r '.assets[] | select(.name | test("mihomo-linux-amd64-compatible-v.*\\.gz$")) | .browser_download_url' | head -n 1)
-          curl -fsSL "$URL" -o mihomo.gz
-          gunzip -f mihomo.gz
-          chmod +x mihomo
-          for name in google-ai openai google-other google-drive github x telegram; do
-            ./mihomo convert-ruleset domain text "dist/mihomo/$name.txt" "dist/mihomo/$name.mrs"
-          done
+          set -euo pipefail
+          python3 scripts/sources.py
+          gzip -dc .build/mihomo-*.gz > .build/mihomo
+          tar -xzf .build/sing-box-*.tar.gz -C .build --strip-components=1 --wildcards '*/sing-box'
+          chmod +x .build/mihomo .build/sing-box
 
-      - name: Download sing-box & compile .srs
+      - name: Compile and verify subscription files
+        id: compile
         run: |
-          URL=$(curl -s https://api.github.com/repos/SagerNet/sing-box/releases/latest \
-            | jq -r '.assets[] | select(.name | test("sing-box-.*-linux-amd64\\.tar\\.gz$")) | .browser_download_url' | head -n 1)
-          curl -fsSL "$URL" -o sing-box.tar.gz
-          tar -xzf sing-box.tar.gz --strip-components=1 --wildcards '*/sing-box'
-          chmod +x sing-box
-          for name in google-ai openai google-other google-drive github x telegram google-ai-apps openai-apps; do
-            ./sing-box rule-set compile "dist/singbox/$name.json" -o "dist/singbox/$name.srs"
-          done
-      - name: Verify compiled rulesets
-        run: python3 scripts/verify_rulesets.py ./mihomo ./sing-box
+          bash scripts/compile.sh
+          python3 scripts/verify_rulesets.py .build/mihomo .build/sing-box
 
-      - name: Commit generated rulesets
-        if: github.ref == 'refs/heads/main' && steps.build.outputs.changed == 'true'
+      - name: Compare verified outputs
+        id: report
+        run: python3 scripts/report.py
+
+      - name: Publish generated files
+        id: publish
+        if: github.ref == 'refs/heads/main' && steps.report.outputs.changed == 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add dist/
-          git diff --staged --quiet || (git commit -m "chore: auto-update rulesets" && git push)
+          git add -- dist/mihomo dist/singbox dist/auto_discovered_ai.txt dist/sources.json dist/snapshot.json dist/latest_diff.md
+          git diff --cached --quiet || (git commit -m "chore: auto-update rulesets" && git push origin HEAD:main)
+
+      - name: Record recent build health
+        if: always() && github.ref == 'refs/heads/main'
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BUILD_STATUS: ${{ job.status }}
+        run: |
+          mkdir -p .build
+          gh run list --workflow build.yml --branch main --status completed --limit 30 \
+            --json conclusion,createdAt,url > .build/recent.json
+          python3 - <<'PY'
+          import json, os
+          from pathlib import Path
+          recent = json.loads(Path(".build/recent.json").read_text())
+          passed = [r for r in recent if r["conclusion"] == "success"]
+          last = passed[0]["createdAt"] if passed else "窗口内无成功记录"
+          ratio = f"{len(passed)}/{len(recent)}" if recent else "暂无历史"
+          msg = f"本轮构建 {os.environ['BUILD_STATUS']} · 此前主线成功 {ratio} · 最近成功任务启动于 {last}"
+          with open(os.environ["GITHUB_STEP_SUMMARY"], "a") as f:
+              print("\n" + msg, file=f)
+          Path(".build/health.txt").write_text(msg)
+          PY
+
+      - name: Archive run metrics
+        if: always()
+        continue-on-error: true
+        uses: actions/upload-artifact@v4
+        with:
+          name: rulesets-${{ github.run_id }}-${{ github.run_attempt }}
+          include-hidden-files: true
+          if-no-files-found: ignore
+          retention-days: 30
+          path: |
+            .build/run.json
+            .build/report.md
+            .build/health.txt
+            .build/recent.json
+            .build/source-retries.json
+            .build/tool-retries.json
+
+      - name: Open or resolve build incident
+        if: always() && github.ref == 'refs/heads/main' && !cancelled()
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BUILD_STATUS: ${{ job.status }}
+          FAILED_STAGE: ${{ steps.fetch.outcome == 'failure' && '抓取与解析' || steps.tools.outcome == 'failure' && '编译器下载' || steps.compile.outcome == 'failure' && '编译与校验' || steps.report.outcome == 'failure' && '产物比对' || '检出、环境或推送' }}
+        run: |
+          title='[构建异常] 规则集自动更新'
+          issue=$(gh api "repos/$GITHUB_REPOSITORY/issues?state=open&per_page=100" --paginate \
+            --jq '.[] | select(.user.login=="github-actions[bot]" and .title=="[构建异常] 规则集自动更新" and (.pull_request|not)) | .number' | head -1)
+          url="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+          if [[ "$BUILD_STATUS" == "failure" && -z "$issue" ]]; then
+            echo "$FAILED_STAGE 失败。请查看 $url" > incident.md
+            if [[ -s .build/health.txt ]]; then cat .build/health.txt >> incident.md; fi
+            gh issue create --title "$title" --body-file incident.md
+          elif [[ "$BUILD_STATUS" == "success" && -n "$issue" ]]; then
+            gh issue close "$issue" --comment "主线已恢复构建。$url"
+          fi
 
       - name: Notify via GitHub Issue
-        if: github.ref == 'refs/heads/main' && (steps.build.outputs.changed == 'true' || inputs.force_notify == true)
+        if: github.ref == 'refs/heads/main' && (steps.report.outputs.changed == 'true' || inputs.force_notify == true)
         env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_TOKEN: ${{ github.token }}
+          SCOPE: ${{ steps.report.outputs.subscriptions == 'true' && '规则更新' || '规则审阅' }}
         run: |
           DATE=$(date -u +"%Y-%m-%d")
-          gh issue create --title "[规则更新] $DATE 规则集变更报告" --body-file dist/latest_diff.md
+          gh issue create --title "[$SCOPE] $DATE 规则集变更报告" --body-file .build/report.md
 
       - name: Send direct SMTP email
-        if: github.ref == 'refs/heads/main' && (steps.build.outputs.changed == 'true' || inputs.force_notify == true) && env.MAIL_USERNAME != ''
+        if: github.ref == 'refs/heads/main' && (steps.report.outputs.changed == 'true' || inputs.force_notify == true) && env.MAIL_ENABLED == 'true'
         uses: dawidd6/action-send-mail@v3
-        env:
-          MAIL_USERNAME: ${{ secrets.MAIL_USERNAME }}
         with:
           server_address: ${{ secrets.MAIL_SERVER }}
           server_port: ${{ secrets.MAIL_PORT }}
@@ -89,4 +156,4 @@ jobs:
           subject: "[ai-google-ruleset] 规则集更新通知"
           to: ${{ secrets.MAIL_TO }}
           from: ${{ secrets.MAIL_USERNAME }}
-          body: file://dist/latest_diff.md
+          body: file://.build/report.md

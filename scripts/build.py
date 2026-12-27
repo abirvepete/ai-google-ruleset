@@ -1,9 +1,11 @@
+"""Generate the existing subscription formats, plus independent review data."""
 import json
-import os
-import urllib.request
+import re
 from datetime import datetime, timezone
+from pathlib import Path
 
-BASE = "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite"
+from sources import RETRIES, WORK, covered, discovery_hosts, domain, geosites, save
+
 OUT_MIHOMO = "dist/mihomo"
 OUT_SINGBOX = "dist/singbox"
 
@@ -29,77 +31,76 @@ AUTO_AI_KEYWORDS = (
 )
 
 
-def fetch_yaml_domains(name):
-    url = f"{BASE}/{name}.yaml"
-    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
-    domains, suffixes = set(), set()
-    with urllib.request.urlopen(req, timeout=30) as resp:
-        for raw in resp.read().decode("utf-8").splitlines():
-            line = raw.strip()
-            if not line.startswith("-"):
-                continue
-            item = line.lstrip("-").strip().strip("'\"")
-            if not item or item.startswith("#"):
-                continue
-            if item.startswith("+."):
-                suffixes.add(item[2:].lower())
-            elif item.startswith("."):
-                suffixes.add(item[1:].lower())
-            else:
-                domains.add(item.lower())
-    return domains, suffixes
+DIST = Path("dist")
+TRACKING = DIST / "sources.json"
 
 
 def load_lines(path):
-    if not os.path.exists(path):
-        return set()
-    with open(path, "r", encoding="utf-8") as f:
+    with open(path, encoding="utf-8") as f:
         return {line.strip() for line in f if line.strip() and not line.strip().startswith("#")}
 
 
-def load_custom_domains(path):
-    domains, suffixes = set(), set()
-    for item in load_lines(path):
-        if item.startswith("+."):
-            suffixes.add(item[2:].lower())
-        elif item.startswith("."):
-            suffixes.add(item[1:].lower())
-        else:
-            domains.add(item.lower())
-    return domains, suffixes
+def app_list(name):
+    entries = load_lines(f"rules/{name.replace('-', '_')}.txt")
+    if not entries or any(not re.fullmatch(r"(process|package):[a-zA-Z0-9_. -]+", x) for x in entries):
+        raise ValueError(f"{name}: expected a list of process: or package: values")
+    return entries
 
 
-def load_custom_apps(path):
-    processes, packages = set(), set()
-    for item in load_lines(path):
-        if item.startswith("process:"):
-            processes.add(item[len("process:"):].strip())
-        elif item.startswith("package:"):
-            packages.add(item[len("package:"):].strip())
-    return processes, packages
+def candidates_for(host):
+    labels = host.removeprefix("+.").split(".")
+    keys = set(labels)
+    for label in labels:
+        keys.update(label.split("-"))
+    found = keys.intersection(AUTO_AI_KEYWORDS)
+    if covered(host, {"+.labs.google", "+.labs.google.com"}):
+        found.add("labs.google")
+    # Additional service names from the Google API catalog. Keep them out
+    # of production until reviewed, including names in the googleapis zone.
+    if labels[-2:] == ["googleapis", "com"]:
+        found.update(keys.intersection({"discoveryengine", "cloudaicompanion", "dialogflow",
+                                        "modelarmor", "cloudai", "ml", "geminicloudassist"}))
+    return sorted(found)
 
 
-def is_auto_ai(host):
-    return any(kw in host for kw in AUTO_AI_KEYWORDS)
+def review(google, trusted, ignored, previous):
+    try:
+        catalog = discovery_hosts()
+        warning = ""
+    except (OSError, RuntimeError, ValueError, KeyError, TypeError, AttributeError) as exc:
+        print(f"Google Discovery unavailable: {exc}")
+        warning = "Google Discovery 不可用，保留上次来自此目录的候选。"
+        catalog = {r for r, entry in previous.items() if "discovery" in entry["sources"]}
+    result = {}
+    for rule in sorted(google | catalog):
+        if covered(rule, trusted) or covered(rule, ignored):
+            continue
+        matches = candidates_for(rule)
+        if matches:
+            origins = [name for name, items in (("google", google), ("discovery", catalog)) if rule in items]
+            result[rule] = {"sources": origins, "keywords": matches}
+    return result, warning
 
 
-def write_domain_outputs(name, domains, suffixes):
-    os.makedirs(OUT_MIHOMO, exist_ok=True)
-    os.makedirs(OUT_SINGBOX, exist_ok=True)
-    # Drop entries already covered by a parent suffix (mirrors MetaCubeX Polish()).
-    suffixes = {s for s in suffixes if not any(s.endswith("." + p) for p in suffixes if p != s)}
-    domains = {d for d in domains if d not in suffixes and not any(d.endswith("." + s) for s in suffixes)}
-    sorted_domains = sorted(domains)
+def compact(rules):
+    # Process parent suffixes first, so pruning needs no pairwise scans.
+    result = set()
+    for rule in sorted(rules, key=lambda r: (not r.startswith("+."), r.count("."))):
+        if not covered(rule, result):
+            result.add(rule)
+    return result
+
+
+def write_domain_outputs(name, rules):
+    sorted_domains = sorted(r for r in rules if not r.startswith("+."))
+    suffixes = {r[2:] for r in rules if r.startswith("+.")}
     sorted_suffixes = sorted(suffixes)
 
     lines = [f"+.{s}" for s in sorted_suffixes] + sorted_domains
     txt_path = f"{OUT_MIHOMO}/{name}.txt"
-    old_lines = load_lines(txt_path)
-    new_lines = set(lines)
-
-    with open(txt_path, "w", encoding="utf-8") as f:
+    with open(txt_path, "w", encoding="utf-8", newline="\n") as f:
         f.write("\n".join(lines) + "\n")
-    with open(f"{OUT_MIHOMO}/{name}.yaml", "w", encoding="utf-8") as f:
+    with open(f"{OUT_MIHOMO}/{name}.yaml", "w", encoding="utf-8", newline="\n") as f:
         f.write("payload:\n")
         for item in lines:
             f.write(f"  - '{item}'\n")
@@ -110,160 +111,140 @@ def write_domain_outputs(name, domains, suffixes):
     if sorted_suffixes:
         rule["domain_suffix"] = sorted_suffixes
     payload = {"version": 2, "rules": [rule]}
-    with open(f"{OUT_SINGBOX}/{name}.json", "w", encoding="utf-8") as f:
+    with open(f"{OUT_SINGBOX}/{name}.json", "w", encoding="utf-8", newline="\n") as f:
         json.dump(payload, f, ensure_ascii=False, indent=2)
-
-    return sorted(new_lines - old_lines), sorted(old_lines - new_lines)
 
 
 def write_app_outputs(name, processes, packages):
-    os.makedirs(OUT_MIHOMO, exist_ok=True)
-    os.makedirs(OUT_SINGBOX, exist_ok=True)
     sorted_proc = sorted(processes)
     sorted_pkg = sorted(packages)
 
     # Mihomo classical yaml (PROCESS-NAME 兼容桌面进程名与安卓包名)
     mihomo_lines = [f"PROCESS-NAME,{p}" for p in sorted_proc + sorted_pkg]
     yaml_path = f"{OUT_MIHOMO}/{name}.yaml"
-    old_lines = set()
-    if os.path.exists(yaml_path):
-        with open(yaml_path, "r", encoding="utf-8") as f:
-            for raw in f:
-                s = raw.strip()
-                if s.startswith("- "):
-                    old_lines.add(s[2:].strip().strip("'\""))
-    new_lines = set(mihomo_lines)
-
-    with open(yaml_path, "w", encoding="utf-8") as f:
+    with open(yaml_path, "w", encoding="utf-8", newline="\n") as f:
         f.write("payload:\n")
         for item in mihomo_lines:
             f.write(f"  - '{item}'\n")
 
     # sing-box rule-set source json (version 2)
-    rules = [] 
+    rules = []
     if sorted_proc:
         rules.append({"process_name": sorted_proc})
     if sorted_pkg:
         rules.append({"package_name": sorted_pkg})
-    payload = {"version": 2, "rules": rules} 
-    with open(f"{OUT_SINGBOX}/{name}.json", "w", encoding="utf-8") as f:
+    payload = {"version": 2, "rules": rules}
+    with open(f"{OUT_SINGBOX}/{name}.json", "w", encoding="utf-8", newline="\n") as f:
         json.dump(payload, f, ensure_ascii=False, indent=2)
 
-    return sorted(new_lines - old_lines), sorted(old_lines - new_lines)
+
+def read_previous(name, apps=False):
+    if not apps:
+        return load_lines(DIST / "mihomo" / (name + ".txt"))
+    data = json.loads((DIST / "singbox" / (name + ".json")).read_text(encoding="utf-8"))
+    return {kind + ":" + value
+            for entry in data["rules"]
+            for kind, key in (("process", "process_name"), ("package", "package_name"))
+            for value in entry.get(key, [])}
+
+
+def changes(old, new, apps=False):
+    added, removed = new - old, old - new
+    if apps:
+        return {"新增": sorted(added), "移除": sorted(removed)}
+    absorbed = {r for r in removed if covered(r, new)}
+    return {"新增覆盖": sorted(r for r in added if not covered(r, old)),
+            "失去完整覆盖": sorted(removed - absorbed),
+            "精简（仍被覆盖）": sorted(absorbed)}
+
+
 def main():
-    for old_file in (
-        f"{OUT_MIHOMO}/ai-google-openai.txt",
-        f"{OUT_MIHOMO}/ai-google-openai.yaml",
-        f"{OUT_MIHOMO}/ai-google-openai.mrs",
-        f"{OUT_MIHOMO}/ai-apps-process.yaml",
-        f"{OUT_SINGBOX}/ai-google-openai.json",
-        f"{OUT_SINGBOX}/ai-google-openai.srs",
-        f"{OUT_SINGBOX}/ai-apps-process.json",
-        f"{OUT_SINGBOX}/ai-apps-process.srs",
-    ):
-        if os.path.exists(old_file):
-            os.remove(old_file)
+    now = datetime.now(timezone.utc).isoformat(timespec="seconds")
+    previous = json.loads(TRACKING.read_text(encoding="utf-8")) if TRACKING.exists() else {}
+    revision, raw = geosites(previous.get("counts", {}))
+    counts = {name: len(items) for name, items in raw.items()}
 
-    g_ai_d, g_ai_s = fetch_yaml_domains("google-deepmind")
-    g_cus_d, g_cus_s = load_custom_domains("rules/google_ai_domains.txt")
-    google_d, google_s = fetch_yaml_domains("google")
+    def local(name):
+        path = "rules/" + name + ".txt"
+        raw[path] = {domain(x) for x in load_lines(path)}
+        if not raw[path]:
+            raise ValueError(f"Empty manual rules: {path}")
+        return raw[path]
 
-    oai_d, oai_s = fetch_yaml_domains("openai")
-    oai_cus_d, oai_cus_s = load_custom_domains("rules/openai_domains.txt")
-
-    g_apps_proc, g_apps_pkg = load_custom_apps("rules/google_ai_apps.txt")
-    oai_apps_proc, oai_apps_pkg = load_custom_apps("rules/openai_apps.txt")
-
-    base_google_ai_d = g_ai_d | g_cus_d
-    base_google_ai_s = g_ai_s | g_cus_s
-
-    auto_d = {d for d in google_d if d not in base_google_ai_d and is_auto_ai(d)}
-    auto_s = {s for s in google_s if s not in base_google_ai_s and is_auto_ai(s)}
-
-    google_ai_domains = base_google_ai_d | auto_d
-    google_ai_suffixes = base_google_ai_s | auto_s
-
-    openai_domains = oai_d | oai_cus_d
-    openai_suffixes = oai_s | oai_cus_s
-
-    other_domains = {
-        d for d in google_d
-        if d not in google_ai_domains and not any(d == s or d.endswith("." + s) for s in google_ai_suffixes)
+    ai = raw["google-deepmind"] | local("google_ai_domains")
+    ignored = {domain(x) for x in load_lines("rules/ignore_candidates.txt")}
+    pending, warning = review(raw["google"], ai, ignored, previous.get("pending", {}))
+    domains = {
+        "google-ai": ai,
+        "openai": raw["openai"] | local("openai_domains"),
+        "google-other": {r for r in raw["google"] if not covered(r, ai)},
+        "google-drive": local("google_drive_domains"),
+        **{name: raw[key] for name, key in EXTRA_DOMAIN_RULESETS.items()},
     }
-    other_suffixes = {
-        s for s in google_s
-        if s not in google_ai_suffixes and not any(s.endswith("." + a) for a in google_ai_suffixes)
+    inputs = {
+        "google-ai": ["google-deepmind", "rules/google_ai_domains.txt"],
+        "openai": ["openai", "rules/openai_domains.txt"],
+        "google-other": ["google"],
+        "google-drive": ["rules/google_drive_domains.txt"],
+        **{name: [key] for name, key in EXTRA_DOMAIN_RULESETS.items()},
+    }
+    apps = {name: app_list(name) for name in ("google-ai-apps", "openai-apps")}
+    for name, entries in apps.items():
+        key = "rules/" + name.replace("-", "_") + ".txt"
+        raw[key] = entries
+        inputs[name] = [key]
+
+    history = previous.get("first_seen", {})
+    sources = {}
+    diff = {}
+    output = {}
+    for name, items in (domains | apps).items():
+        rules = items if name in apps else compact(items)
+        output[name] = rules
+        old = read_previous(name, name in apps)
+        diff[name] = changes(old, rules, name in apps)
+        if name in domains and len(diff[name]["失去完整覆盖"]) > max(2, len(old) * 0.2):
+            raise ValueError(f"{name}: unexpected coverage loss, review upstream before publishing")
+        sources[name] = {}
+        for rule in sorted(rules):
+            sources[name][rule] = [key for key in inputs[name] if rule in raw[key]]
+            history.setdefault(name + "/" + rule, now)
+
+    before = set(previous.get("pending", {}))
+    resolved = before - pending.keys()
+    for rule in pending:
+        history.setdefault("candidate/" + rule, now)
+    diff["待审候选"] = {
+        "新增": sorted(set(pending) - before),
+        "已纳入正式组": sorted(r for r in resolved if covered(r, ai)),
+        "已排除": sorted(r for r in resolved if not covered(r, ai) and covered(r, ignored)),
+        "来源不再列出": sorted(r for r in resolved
+                             if not covered(r, ai) and not covered(r, ignored)),
     }
 
-    g_ai_add, g_ai_del = write_domain_outputs("google-ai", google_ai_domains, google_ai_suffixes)
-    oai_add, oai_del = write_domain_outputs("openai", openai_domains, openai_suffixes)
-    ot_add, ot_del = write_domain_outputs("google-other", other_domains, other_suffixes)
-    drive_domains, drive_suffixes = load_custom_domains("rules/google_drive_domains.txt")
-    if not (drive_domains or drive_suffixes):
-        raise ValueError("rules/google_drive_domains.txt must contain at least one domain")
-    service_changes = {
-        "google-drive": write_domain_outputs("google-drive", drive_domains, drive_suffixes),
-    }
-    for name, upstream in EXTRA_DOMAIN_RULESETS.items():
-        domains, suffixes = fetch_yaml_domains(upstream)
-        if not (domains or suffixes):
-            raise ValueError(f"Upstream ruleset {upstream} is empty")
-        service_changes[name] = write_domain_outputs(name, domains, suffixes)
-    g_app_add, g_app_del = write_app_outputs("google-ai-apps", g_apps_proc, g_apps_pkg)
-    oai_app_add, oai_app_del = write_app_outputs("openai-apps", oai_apps_proc, oai_apps_pkg)
+    # All required inputs have passed their guards before any subscription is written.
+    for name in domains:
+        write_domain_outputs(name, output[name])
+    for name, entries in apps.items():
+        write_app_outputs(name, {x[8:] for x in entries if x.startswith("process:")},
+                          {x[8:] for x in entries if x.startswith("package:")})
 
-    auto_list = sorted(auto_d | {f"+.{s}" for s in auto_s})
-    with open("dist/auto_discovered_ai.txt", "w", encoding="utf-8") as f:
-        f.write("\n".join(auto_list) + ("\n" if auto_list else ""))
-
-    changed = bool(
-        g_ai_add or g_ai_del or oai_add or oai_del or ot_add or ot_del or g_app_add or g_app_del or oai_app_add or oai_app_del
-        or any(added or removed for added, removed in service_changes.values())
-    )
-    now = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
-    report = [f"# 规则集变更报告 ({now})\n"]
-    report.append(f"- `google-ai`: 新增 {len(g_ai_add)} 条, 移除 {len(g_ai_del)} 条")
-    report.append(f"- `openai`: 新增 {len(oai_add)} 条, 移除 {len(oai_del)} 条")
-    report.append(f"- `google-other`: 新增 {len(ot_add)} 条, 移除 {len(ot_del)} 条")
-    for name, (added, removed) in service_changes.items():
-        report.append(f"- `{name}`: 新增 {len(added)} 条, 移除 {len(removed)} 条")
-    report.append(f"- `google-ai-apps`: 新增 {len(g_app_add)} 条, 移除 {len(g_app_del)} 条")
-    report.append(f"- `openai-apps`: 新增 {len(oai_app_add)} 条, 移除 {len(oai_app_del)} 条")
-    report.append(f"- 自动分析从 Google 上游新识别的 AI 域名: {len(auto_list)} 条\n")
-
-    def append_section(title, items):
-        if items:
-            report.append(f"## {title} ({len(items)})")
-            report.extend([f"- `{x}`" for x in items[:100]])
-            if len(items) > 100:
-                report.append(f"- ...其余 {len(items) - 100} 条略")
-            report.append("")
-
-    append_section("google-ai 新增", g_ai_add)
-    append_section("google-ai 移除", g_ai_del)
-    append_section("openai 新增", oai_add)
-    append_section("openai 移除", oai_del)
-    append_section("google-other 新增", ot_add)
-    append_section("google-other 移除", ot_del)
-    for name, (added, removed) in service_changes.items():
-        append_section(f"{name} 新增", added)
-        append_section(f"{name} 移除", removed)
-    append_section("google-ai-apps 新增", g_app_add)
-    append_section("google-ai-apps 移除", g_app_del)
-    append_section("openai-apps 新增", oai_app_add)
-    append_section("openai-apps 移除", oai_app_del)
-    append_section("自动识别的 AI 域名", auto_list)
-
-    with open("dist/latest_diff.md", "w", encoding="utf-8") as f:
-        f.write("\n".join(report))
-
-    gh_out = os.environ.get("GITHUB_OUTPUT")
-    if gh_out:
-        with open(gh_out, "a", encoding="utf-8") as f:
-            f.write(f"changed={'true' if changed else 'false'}\n")
+    (DIST / "auto_discovered_ai.txt").write_text("".join(x + "\n" for x in sorted(pending)), encoding="utf-8", newline="\n")
+    # Keep a stable public index. Revision and run time go in the run artifact
+    # and in the published snapshot only when tracked content changes.
+    tracking = dict(sources=sources, pending=pending, first_seen=history, counts=counts)
+    save(TRACKING, tracking)
+    save(WORK / "run.json", dict(time=now, revision=revision, counts=counts, retries=RETRIES,
+                                  candidates=len(pending), warning=warning, diff=diff,
+                                  contributions={name: {key: sum(key in src for src in rows.values())
+                                                        for key in inputs[name]}
+                                                 for name, rows in sources.items()}))
+    if warning:
+        print("::warning::" + warning)
 
 
 if __name__ == "__main__":
-    main()
-
-
+    try:
+        main()
+    finally:
+        save(WORK / "source-retries.json", RETRIES)

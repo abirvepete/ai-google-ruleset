@@ -42,7 +42,11 @@ Automatically generated Mihomo (`.mrs` / `.yaml`) and sing-box (`.srs` / `.json`
 
 ## Auto-Update & Email Notifications
 
-- **Auto-analysis & update**: Runs daily at 04:00 UTC (or manually triggered via `Build Rulesets` in the Actions tab). Automatically fetches upstream rules, identifies newly added AI domains, compiles `.mrs` / `.yaml` / `.srs` / `.json` artifacts along with `dist/latest_diff.md`, and commits them to `dist/`.
+- The daily 04:00 UTC job and manual `Build Rulesets` runs fetch six geosite lists at one MetaCubeX revision. Trusted lists and existing manual rules still drive the same subscription paths. Invalid or sharply reduced inputs stop publication. Downloads retry up to three times. Compiler archives are pinned by URL and SHA-256 in [sources.py](scripts/sources.py).
+- The [Google API Discovery directory](https://developers.google.com/discovery/v1/reference/apis/list) and the generic Google list supply review hints. Matching a keyword alone never adds an AI route. If the optional directory is unavailable, its previous candidates are retained.
+- Review `dist/auto_discovered_ai.txt` and the source and keyword evidence in `dist/sources.json`. Add approved hosts to [google_ai_domains.txt](rules/google_ai_domains.txt) or suppress suggestions in [ignore_candidates.txt](rules/ignore_candidates.txt). A bare name matches one host. A `+.` prefix includes its subdomains. Suppression does not remove trusted rules.
+- Publication checks all formats after compilation and verification. Reports distinguish lost coverage from redundant rows. Review-only changes can update the index without a subscription change. A new timestamp alone does not create a commit. `dist/snapshot.json` identifies the last published inputs and compiler pins. First-seen times start when tracking begins.
+- Actions retains run metrics for 30 days, including source counts, retries, group contributions and candidate deltas. A separate incident issue records build failure and closes on recovery. See [maintenance notes in Chinese](.README.zh-CN.md#维护与故障处理).
 - **Email notifications**:
   1. **GitHub Issue notifications (out-of-the-box)**: Automatically creates an Issue when ruleset changes are detected, triggering GitHub's native email notifications.
   2. **Custom SMTP email notifications (optional)**: Configure `MAIL_SERVER`, `MAIL_PORT`, `MAIL_USERNAME`, `MAIL_PASSWORD`, and `MAIL_TO` in repository Secrets to enable.
