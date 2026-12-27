@@ -1,0 +1,4373 @@
+{
+  "counts": {
+    "github": 64,
+    "google": 969,
+    "google-deepmind": 61,
+    "openai": 29,
+    "telegram": 21,
+    "twitter": 24
+  },
+  "first_seen": {
+    "candidate/dialogflow.googleapis.com": "2026-12-27T20:43:10+00:00",
+    "candidate/discoveryengine.googleapis.com": "2026-12-27T20:43:10+00:00",
+    "candidate/ml.googleapis.com": "2026-12-27T20:43:10+00:00",
+    "github/+.atom.io": "2026-12-27T20:43:10+00:00",
+    "github/+.dependabot.com": "2026-12-27T20:43:10+00:00",
+    "github/+.gh.io": "2026-12-27T20:43:10+00:00",
+    "github/+.ghcr.io": "2026-12-27T20:43:10+00:00",
+    "github/+.ghe.com": "2026-12-27T20:43:10+00:00",
+    "github/+.git.io": "2026-12-27T20:43:10+00:00",
+    "github/+.github.ai": "2026-12-27T20:43:10+00:00",
+    "github/+.github.blog": "2026-12-27T20:43:10+00:00",
+    "github/+.github.career": "2026-12-27T20:43:10+00:00",
+    "github/+.github.com": "2026-12-27T20:43:10+00:00",
+    "github/+.github.community": "2026-12-27T20:43:10+00:00",
+    "github/+.github.dev": "2026-12-27T20:43:10+00:00",
+    "github/+.github.io": "2026-12-27T20:43:10+00:00",
+    "github/+.githubapp.com": "2026-12-27T20:43:10+00:00",
+    "github/+.githubassets.com": "2026-12-27T20:43:10+00:00",
+    "github/+.githubcopilot.com": "2026-12-27T20:43:10+00:00",
+    "github/+.githubhackathon.com": "2026-12-27T20:43:10+00:00",
+    "github/+.githubnext.com": "2026-12-27T20:43:10+00:00",
+    "github/+.githubpreview.dev": "2026-12-27T20:43:10+00:00",
+    "github/+.githubstatus.com": "2026-12-27T20:43:10+00:00",
+    "github/+.githubsupport.com": "2026-12-27T20:43:10+00:00",
+    "github/+.githubuniverse.com": "2026-12-27T20:43:10+00:00",
+    "github/+.githubusercontent.com": "2026-12-27T20:43:10+00:00",
+    "github/+.myoctocat.com": "2026-12-27T20:43:10+00:00",
+    "github/+.npm.community": "2026-12-27T20:43:10+00:00",
+    "github/+.npmjs.com": "2026-12-27T20:43:10+00:00",
+    "github/+.npmjs.org": "2026-12-27T20:43:10+00:00",
+    "github/+.octocaptcha.com": "2026-12-27T20:43:10+00:00",
+    "github/+.opensource.guide": "2026-12-27T20:43:10+00:00",
+    "github/+.repo.new": "2026-12-27T20:43:10+00:00",
+    "github/+.thegithubshop.com": "2026-12-27T20:43:10+00:00",
+    "github/copilotprodattachments.blob.core.windows.net": "2026-12-27T20:43:10+00:00",
+    "github/github-api.arkoselabs.com": "2026-12-27T20:43:10+00:00",
+    "github/github-cloud.s3.amazonaws.com": "2026-12-27T20:43:10+00:00",
+    "github/github-production-release-asset-2e65be.s3.amazonaws.com": "2026-12-27T20:43:10+00:00",
+    "github/github-production-repository-file-5c1aeb.s3.amazonaws.com": "2026-12-27T20:43:10+00:00",
+    "github/github-production-repository-image-32fea6.s3.amazonaws.com": "2026-12-27T20:43:10+00:00",
+    "github/github-production-upload-manifest-file-7fdce7.s3.amazonaws.com": "2026-12-27T20:43:10+00:00",
+    "github/github-production-user-asset-6210df.s3.amazonaws.com": "2026-12-27T20:43:10+00:00",
+    "github/production-copilot-host-westus.webpubsub.azure.com": "2026-12-27T20:43:10+00:00",
+    "github/productionresultssa0.blob.core.windows.net": "2026-12-27T20:43:10+00:00",
+    "github/productionresultssa1.blob.core.windows.net": "2026-12-27T20:43:10+00:00",
+    "github/productionresultssa10.blob.core.windows.net": "2026-12-27T20:43:10+00:00",
+    "github/productionresultssa11.blob.core.windows.net": "2026-12-27T20:43:10+00:00",
+    "github/productionresultssa12.blob.core.windows.net": "2026-12-27T20:43:10+00:00",
+    "github/productionresultssa13.blob.core.windows.net": "2026-12-27T20:43:10+00:00",
+    "github/productionresultssa14.blob.core.windows.net": "2026-12-27T20:43:10+00:00",
+    "github/productionresultssa15.blob.core.windows.net": "2026-12-27T20:43:10+00:00",
+    "github/productionresultssa16.blob.core.windows.net": "2026-12-27T20:43:10+00:00",
+    "github/productionresultssa17.blob.core.windows.net": "2026-12-27T20:43:10+00:00",
+    "github/productionresultssa18.blob.core.windows.net": "2026-12-27T20:43:10+00:00",
+    "github/productionresultssa19.blob.core.windows.net": "2026-12-27T20:43:10+00:00",
+    "github/productionresultssa2.blob.core.windows.net": "2026-12-27T20:43:10+00:00",
+    "github/productionresultssa3.blob.core.windows.net": "2026-12-27T20:43:10+00:00",
+    "github/productionresultssa4.blob.core.windows.net": "2026-12-27T20:43:10+00:00",
+    "github/productionresultssa5.blob.core.windows.net": "2026-12-27T20:43:10+00:00",
+    "github/productionresultssa6.blob.core.windows.net": "2026-12-27T20:43:10+00:00",
+    "github/productionresultssa7.blob.core.windows.net": "2026-12-27T20:43:10+00:00",
+    "github/productionresultssa8.blob.core.windows.net": "2026-12-27T20:43:10+00:00",
+    "github/productionresultssa9.blob.core.windows.net": "2026-12-27T20:43:10+00:00",
+    "google-ai-apps/package:com.google.android.apps.bard": "2026-12-27T20:43:10+00:00",
+    "google-ai-apps/package:com.google.android.apps.labs.language.tailwind": "2026-12-27T20:43:10+00:00",
+    "google-ai-apps/process:Antigravity": "2026-12-27T20:43:10+00:00",
+    "google-ai-apps/process:Antigravity.exe": "2026-12-27T20:43:10+00:00",
+    "google-ai-apps/process:Gemini.exe": "2026-12-27T20:43:10+00:00",
+    "google-ai-apps/process:language_server": "2026-12-27T20:43:10+00:00",
+    "google-ai-apps/process:language_server.exe": "2026-12-27T20:43:10+00:00",
+    "google-ai/+.ai.dev": "2026-12-27T20:43:10+00:00",
+    "google-ai/+.ai.google.dev": "2026-12-27T20:43:10+00:00",
+    "google-ai/+.ai.studio": "2026-12-27T20:43:10+00:00",
+    "google-ai/+.aistudio.google.com": "2026-12-27T20:43:10+00:00",
+    "google-ai/+.antigravity-unleash.goog": "2026-12-27T20:43:10+00:00",
+    "google-ai/+.antigravity.google": "2026-12-27T20:43:10+00:00",
+    "google-ai/+.antigravity.google.com": "2026-12-27T20:43:10+00:00",
+    "google-ai/+.bard.google.com": "2026-12-27T20:43:10+00:00",
+    "google-ai/+.deepmind.com": "2026-12-27T20:43:10+00:00",
+    "google-ai/+.deepmind.google": "2026-12-27T20:43:10+00:00",
+    "google-ai/+.flow.google": "2026-12-27T20:43:10+00:00",
+    "google-ai/+.flow.google.com": "2026-12-27T20:43:10+00:00",
+    "google-ai/+.g.ai": "2026-12-27T20:43:10+00:00",
+    "google-ai/+.gemini.google": "2026-12-27T20:43:10+00:00",
+    "google-ai/+.gemini.google.com": "2026-12-27T20:43:10+00:00",
+    "google-ai/+.gemini.gstatic.com": "2026-12-27T20:43:10+00:00",
+    "google-ai/+.gemma.ai": "2026-12-27T20:43:10+00:00",
+    "google-ai/+.generativeai.google": "2026-12-27T20:43:10+00:00",
+    "google-ai/+.jules.google": "2026-12-27T20:43:10+00:00",
+    "google-ai/+.jules.google.com": "2026-12-27T20:43:10+00:00",
+    "google-ai/+.labs.google": "2026-12-27T20:43:10+00:00",
+    "google-ai/+.labs.google.com": "2026-12-27T20:43:10+00:00",
+    "google-ai/+.makersuite.google.com": "2026-12-27T20:43:10+00:00",
+    "google-ai/+.notebook.google": "2026-12-27T20:43:10+00:00",
+    "google-ai/+.notebook.google.com": "2026-12-27T20:43:10+00:00",
+    "google-ai/+.notebooklm.google": "2026-12-27T20:43:10+00:00",
+    "google-ai/+.notebooklm.google.com": "2026-12-27T20:43:10+00:00",
+    "google-ai/+.opal.google": "2026-12-27T20:43:10+00:00",
+    "google-ai/+.opal.google.com": "2026-12-27T20:43:10+00:00",
+    "google-ai/+.stitch.withgoogle.com": "2026-12-27T20:43:10+00:00",
+    "google-ai/accounts.google.com": "2026-12-27T20:43:10+00:00",
+    "google-ai/aicode.clients.google.com": "2026-12-27T20:43:10+00:00",
+    "google-ai/aicode.clients6.google.com": "2026-12-27T20:43:10+00:00",
+    "google-ai/aicode.googleapis.com": "2026-12-27T20:43:10+00:00",
+    "google-ai/aida.googleapis.com": "2026-12-27T20:43:10+00:00",
+    "google-ai/aiplatform.googleapis.com": "2026-12-27T20:43:10+00:00",
+    "google-ai/aisandbox-pa.googleapis.com": "2026-12-27T20:43:10+00:00",
+    "google-ai/alkalicore-pa.clients.google.com": "2026-12-27T20:43:10+00:00",
+    "google-ai/alkalicore-pa.clients6.google.com": "2026-12-27T20:43:10+00:00",
+    "google-ai/alkalimakersuite-pa.clients.google.com": "2026-12-27T20:43:10+00:00",
+    "google-ai/alkalimakersuite-pa.clients6.google.com": "2026-12-27T20:43:10+00:00",
+    "google-ai/alkalimakersuiteapplets.pa.clients.google.com": "2026-12-27T20:43:10+00:00",
+    "google-ai/alkalimakersuiteapplets.pa.clients6.google.com": "2026-12-27T20:43:10+00:00",
+    "google-ai/antigravity-cli-auto-updater-974169037036.us-central1.run.app": "2026-12-27T20:43:10+00:00",
+    "google-ai/antigravity-hub-auto-updater-974169037036.us-central1.run.app": "2026-12-27T20:43:10+00:00",
+    "google-ai/antigravity-pa.googleapis.com": "2026-12-27T20:43:10+00:00",
+    "google-ai/antigravity.googleapis.com": "2026-12-27T20:43:10+00:00",
+    "google-ai/antigravity.static.usercontent.goog": "2026-12-27T20:43:10+00:00",
+    "google-ai/appsgenaiserver-pa.clients.google.com": "2026-12-27T20:43:10+00:00",
+    "google-ai/appsgenaiserver-pa.clients6.google.com": "2026-12-27T20:43:10+00:00",
+    "google-ai/appsgenaiserver-pa.googleapis.com": "2026-12-27T20:43:10+00:00",
+    "google-ai/cloudaicompanion.googleapis.com": "2026-12-27T20:43:10+00:00",
+    "google-ai/cloudcode-pa.googleapis.com": "2026-12-27T20:43:10+00:00",
+    "google-ai/daily-cloudcode-pa.googleapis.com": "2026-12-27T20:43:10+00:00",
+    "google-ai/geller-pa.googleapis.com": "2026-12-27T20:43:10+00:00",
+    "google-ai/geminiweb-pa.clients.google.com": "2026-12-27T20:43:10+00:00",
+    "google-ai/geminiweb-pa.clients6.google.com": "2026-12-27T20:43:10+00:00",
+    "google-ai/generativelanguage.googleapis.com": "2026-12-27T20:43:10+00:00",
+    "google-ai/labstailwind.pa.googleapis.com": "2026-12-27T20:43:10+00:00",
+    "google-ai/myaccount.google.com": "2026-12-27T20:43:10+00:00",
+    "google-ai/notebooklm-pa.googleapis.com": "2026-12-27T20:43:10+00:00",
+    "google-ai/notebooklm.googleapis.com": "2026-12-27T20:43:10+00:00",
+    "google-ai/oauth2.googleapis.com": "2026-12-27T20:43:10+00:00",
+    "google-ai/proactivebackend-pa.googleapis.com": "2026-12-27T20:43:10+00:00",
+    "google-ai/robinfrontend-pa.googleapis.com": "2026-12-27T20:43:10+00:00",
+    "google-ai/webchannel-alkalimakersuite-pa.clients.google.com": "2026-12-27T20:43:10+00:00",
+    "google-ai/webchannel-alkalimakersuite-pa.clients6.google.com": "2026-12-27T20:43:10+00:00",
+    "google-drive/+.docs.google.com": "2026-12-27T20:43:10+00:00",
+    "google-drive/+.docs.googleapis.com": "2026-12-27T20:43:10+00:00",
+    "google-drive/+.docs.googleusercontent.com": "2026-12-27T20:43:10+00:00",
+    "google-drive/+.drive.google.com": "2026-12-27T20:43:10+00:00",
+    "google-drive/+.drive.googleapis.com": "2026-12-27T20:43:10+00:00",
+    "google-drive/+.drive.googleusercontent.com": "2026-12-27T20:43:10+00:00",
+    "google-drive/+.drive.usercontent.google.com": "2026-12-27T20:43:10+00:00",
+    "google-drive/+.drivefrontend-pa.googleapis.com": "2026-12-27T20:43:10+00:00",
+    "google-drive/+.drivefs.googleapis.com": "2026-12-27T20:43:10+00:00",
+    "google-drive/+.googledrive.com": "2026-12-27T20:43:10+00:00",
+    "google-drive/+.sheets.google.com": "2026-12-27T20:43:10+00:00",
+    "google-drive/+.sheets.googleapis.com": "2026-12-27T20:43:10+00:00",
+    "google-drive/+.slides.google.com": "2026-12-27T20:43:10+00:00",
+    "google-drive/+.slides.googleapis.com": "2026-12-27T20:43:10+00:00",
+    "google-drive/drive-data-export-eu.usercontent.google.com": "2026-12-27T20:43:10+00:00",
+    "google-drive/drive-data-export.usercontent.google.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.0emm.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.1e100.net": "2026-12-27T20:43:10+00:00",
+    "google-other/+.1ucrs.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.265.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.2mdn-cn.net": "2026-12-27T20:43:10+00:00",
+    "google-other/+.2mdn.net": "2026-12-27T20:43:10+00:00",
+    "google-other/+.466453.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.actifio.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.adgoogle.net": "2026-12-27T20:43:10+00:00",
+    "google-other/+.admeld.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.admob-cn.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.admob.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.adsense.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.adsensecustomsearchads.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.adsenseformobileapps.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.advertisercommunity.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.advertiserscommunity.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.adwords-community.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.adwords.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.adwordsexpress.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.android": "2026-12-27T20:43:10+00:00",
+    "google-other/+.android.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.androidify.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.angulardart.org": "2026-12-27T20:43:10+00:00",
+    "google-other/+.api.ai": "2026-12-27T20:43:10+00:00",
+    "google-other/+.apigee.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.app-ads-services.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.app-analytics-services-att.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.app-analytics-services.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.app-measurement-cn.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.app-measurement.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.appbridge.ca": "2026-12-27T20:43:10+00:00",
+    "google-other/+.appbridge.io": "2026-12-27T20:43:10+00:00",
+    "google-other/+.appbridge.it": "2026-12-27T20:43:10+00:00",
+    "google-other/+.appspot.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.apture.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.area120.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.asp-cc.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.autodraw.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.bandpage.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.baselinestudy.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.baselinestudy.org": "2026-12-27T20:43:10+00:00",
+    "google-other/+.bazel.build": "2026-12-27T20:43:10+00:00",
+    "google-other/+.bdn.dev": "2026-12-27T20:43:10+00:00",
+    "google-other/+.beatthatquote.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.blink.org": "2026-12-27T20:43:10+00:00",
+    "google-other/+.blogblog.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.blogger.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.blogspot.ae": "2026-12-27T20:43:10+00:00",
+    "google-other/+.blogspot.al": "2026-12-27T20:43:10+00:00",
+    "google-other/+.blogspot.am": "2026-12-27T20:43:10+00:00",
+    "google-other/+.blogspot.ba": "2026-12-27T20:43:10+00:00",
+    "google-other/+.blogspot.be": "2026-12-27T20:43:10+00:00",
+    "google-other/+.blogspot.bg": "2026-12-27T20:43:10+00:00",
+    "google-other/+.blogspot.bj": "2026-12-27T20:43:10+00:00",
+    "google-other/+.blogspot.ca": "2026-12-27T20:43:10+00:00",
+    "google-other/+.blogspot.cf": "2026-12-27T20:43:10+00:00",
+    "google-other/+.blogspot.ch": "2026-12-27T20:43:10+00:00",
+    "google-other/+.blogspot.cl": "2026-12-27T20:43:10+00:00",
+    "google-other/+.blogspot.co.at": "2026-12-27T20:43:10+00:00",
+    "google-other/+.blogspot.co.id": "2026-12-27T20:43:10+00:00",
+    "google-other/+.blogspot.co.il": "2026-12-27T20:43:10+00:00",
+    "google-other/+.blogspot.co.ke": "2026-12-27T20:43:10+00:00",
+    "google-other/+.blogspot.co.nz": "2026-12-27T20:43:10+00:00",
+    "google-other/+.blogspot.co.uk": "2026-12-27T20:43:10+00:00",
+    "google-other/+.blogspot.co.za": "2026-12-27T20:43:10+00:00",
+    "google-other/+.blogspot.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.blogspot.com.ar": "2026-12-27T20:43:10+00:00",
+    "google-other/+.blogspot.com.au": "2026-12-27T20:43:10+00:00",
+    "google-other/+.blogspot.com.br": "2026-12-27T20:43:10+00:00",
+    "google-other/+.blogspot.com.by": "2026-12-27T20:43:10+00:00",
+    "google-other/+.blogspot.com.co": "2026-12-27T20:43:10+00:00",
+    "google-other/+.blogspot.com.cy": "2026-12-27T20:43:10+00:00",
+    "google-other/+.blogspot.com.ee": "2026-12-27T20:43:10+00:00",
+    "google-other/+.blogspot.com.eg": "2026-12-27T20:43:10+00:00",
+    "google-other/+.blogspot.com.es": "2026-12-27T20:43:10+00:00",
+    "google-other/+.blogspot.com.mt": "2026-12-27T20:43:10+00:00",
+    "google-other/+.blogspot.com.ng": "2026-12-27T20:43:10+00:00",
+    "google-other/+.blogspot.com.tr": "2026-12-27T20:43:10+00:00",
+    "google-other/+.blogspot.com.uy": "2026-12-27T20:43:10+00:00",
+    "google-other/+.blogspot.cv": "2026-12-27T20:43:10+00:00",
+    "google-other/+.blogspot.cz": "2026-12-27T20:43:10+00:00",
+    "google-other/+.blogspot.de": "2026-12-27T20:43:10+00:00",
+    "google-other/+.blogspot.dk": "2026-12-27T20:43:10+00:00",
+    "google-other/+.blogspot.fi": "2026-12-27T20:43:10+00:00",
+    "google-other/+.blogspot.fr": "2026-12-27T20:43:10+00:00",
+    "google-other/+.blogspot.gr": "2026-12-27T20:43:10+00:00",
+    "google-other/+.blogspot.hk": "2026-12-27T20:43:10+00:00",
+    "google-other/+.blogspot.hr": "2026-12-27T20:43:10+00:00",
+    "google-other/+.blogspot.hu": "2026-12-27T20:43:10+00:00",
+    "google-other/+.blogspot.ie": "2026-12-27T20:43:10+00:00",
+    "google-other/+.blogspot.in": "2026-12-27T20:43:10+00:00",
+    "google-other/+.blogspot.is": "2026-12-27T20:43:10+00:00",
+    "google-other/+.blogspot.it": "2026-12-27T20:43:10+00:00",
+    "google-other/+.blogspot.jp": "2026-12-27T20:43:10+00:00",
+    "google-other/+.blogspot.kr": "2026-12-27T20:43:10+00:00",
+    "google-other/+.blogspot.li": "2026-12-27T20:43:10+00:00",
+    "google-other/+.blogspot.lt": "2026-12-27T20:43:10+00:00",
+    "google-other/+.blogspot.lu": "2026-12-27T20:43:10+00:00",
+    "google-other/+.blogspot.md": "2026-12-27T20:43:10+00:00",
+    "google-other/+.blogspot.mk": "2026-12-27T20:43:10+00:00",
+    "google-other/+.blogspot.mx": "2026-12-27T20:43:10+00:00",
+    "google-other/+.blogspot.my": "2026-12-27T20:43:10+00:00",
+    "google-other/+.blogspot.nl": "2026-12-27T20:43:10+00:00",
+    "google-other/+.blogspot.no": "2026-12-27T20:43:10+00:00",
+    "google-other/+.blogspot.pe": "2026-12-27T20:43:10+00:00",
+    "google-other/+.blogspot.pt": "2026-12-27T20:43:10+00:00",
+    "google-other/+.blogspot.qa": "2026-12-27T20:43:10+00:00",
+    "google-other/+.blogspot.re": "2026-12-27T20:43:10+00:00",
+    "google-other/+.blogspot.ro": "2026-12-27T20:43:10+00:00",
+    "google-other/+.blogspot.rs": "2026-12-27T20:43:10+00:00",
+    "google-other/+.blogspot.ru": "2026-12-27T20:43:10+00:00",
+    "google-other/+.blogspot.se": "2026-12-27T20:43:10+00:00",
+    "google-other/+.blogspot.sg": "2026-12-27T20:43:10+00:00",
+    "google-other/+.blogspot.si": "2026-12-27T20:43:10+00:00",
+    "google-other/+.blogspot.sk": "2026-12-27T20:43:10+00:00",
+    "google-other/+.blogspot.sn": "2026-12-27T20:43:10+00:00",
+    "google-other/+.blogspot.td": "2026-12-27T20:43:10+00:00",
+    "google-other/+.blogspot.tw": "2026-12-27T20:43:10+00:00",
+    "google-other/+.blogspot.ug": "2026-12-27T20:43:10+00:00",
+    "google-other/+.blogspot.vn": "2026-12-27T20:43:10+00:00",
+    "google-other/+.brocaproject.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.brotli.org": "2026-12-27T20:43:10+00:00",
+    "google-other/+.bumpshare.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.bumptop.ca": "2026-12-27T20:43:10+00:00",
+    "google-other/+.bumptop.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.bumptop.net": "2026-12-27T20:43:10+00:00",
+    "google-other/+.bumptop.org": "2026-12-27T20:43:10+00:00",
+    "google-other/+.bumptunes.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.campuslondon.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.certificate-transparency.org": "2026-12-27T20:43:10+00:00",
+    "google-other/+.charlestonroadregistry.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.chrome": "2026-12-27T20:43:10+00:00",
+    "google-other/+.chrome.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.chromebook.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.chromecast.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.chromeos.dev": "2026-12-27T20:43:10+00:00",
+    "google-other/+.chromestatus.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.chromium.org": "2026-12-27T20:43:10+00:00",
+    "google-other/+.chronicle.security": "2026-12-27T20:43:10+00:00",
+    "google-other/+.chroniclesec.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.cloudburstresearch.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.cloudfunctions.net": "2026-12-27T20:43:10+00:00",
+    "google-other/+.cloudproxy.app": "2026-12-27T20:43:10+00:00",
+    "google-other/+.cloudrobotics.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.cobrasearch.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.codespot.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.conscrypt.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.conscrypt.org": "2026-12-27T20:43:10+00:00",
+    "google-other/+.cookiechoices.org": "2026-12-27T20:43:10+00:00",
+    "google-other/+.coova.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.coova.net": "2026-12-27T20:43:10+00:00",
+    "google-other/+.coova.org": "2026-12-27T20:43:10+00:00",
+    "google-other/+.crashlytics.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.crossmediapanel.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.crr.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.cs4hs.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.dart.dev": "2026-12-27T20:43:10+00:00",
+    "google-other/+.dartlang.org": "2026-12-27T20:43:10+00:00",
+    "google-other/+.dartpad.dev": "2026-12-27T20:43:10+00:00",
+    "google-other/+.dartsearch.net": "2026-12-27T20:43:10+00:00",
+    "google-other/+.dataliberation.org": "2026-12-27T20:43:10+00:00",
+    "google-other/+.dclk": "2026-12-27T20:43:10+00:00",
+    "google-other/+.debug.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.debugproject.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.deps.dev": "2026-12-27T20:43:10+00:00",
+    "google-other/+.deps.info": "2026-12-27T20:43:10+00:00",
+    "google-other/+.devsitetest.how": "2026-12-27T20:43:10+00:00",
+    "google-other/+.dialogflow.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.digitalassetlinks.org": "2026-12-27T20:43:10+00:00",
+    "google-other/+.docs.new": "2026-12-27T20:43:10+00:00",
+    "google-other/+.doubleclick-cn.net": "2026-12-27T20:43:10+00:00",
+    "google-other/+.doubleclick.cn": "2026-12-27T20:43:10+00:00",
+    "google-other/+.doubleclick.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.doubleclick.ne.jp": "2026-12-27T20:43:10+00:00",
+    "google-other/+.doubleclick.net": "2026-12-27T20:43:10+00:00",
+    "google-other/+.episodic.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.fastlane.ci": "2026-12-27T20:43:10+00:00",
+    "google-other/+.fastlane.tools": "2026-12-27T20:43:10+00:00",
+    "google-other/+.feedburner.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.fflick.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.financeleadsonline.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.firebase.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.firebase.dev": "2026-12-27T20:43:10+00:00",
+    "google-other/+.firebase.io": "2026-12-27T20:43:10+00:00",
+    "google-other/+.firebaseapp.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.firebaseio.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.fitbit.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.flutter.dev": "2026-12-27T20:43:10+00:00",
+    "google-other/+.flutterapp.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.foofle.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.froogle.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.fuchsia.dev": "2026-12-27T20:43:10+00:00",
+    "google-other/+.g-tun.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.g.cn": "2026-12-27T20:43:10+00:00",
+    "google-other/+.g.co": "2026-12-27T20:43:10+00:00",
+    "google-other/+.g.dev": "2026-12-27T20:43:10+00:00",
+    "google-other/+.g.page": "2026-12-27T20:43:10+00:00",
+    "google-other/+.gateway.dev": "2026-12-27T20:43:10+00:00",
+    "google-other/+.gbiz": "2026-12-27T20:43:10+00:00",
+    "google-other/+.gcr.io": "2026-12-27T20:43:10+00:00",
+    "google-other/+.gerritcodereview.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.get.app": "2026-12-27T20:43:10+00:00",
+    "google-other/+.get.dev": "2026-12-27T20:43:10+00:00",
+    "google-other/+.get.how": "2026-12-27T20:43:10+00:00",
+    "google-other/+.get.new": "2026-12-27T20:43:10+00:00",
+    "google-other/+.get.page": "2026-12-27T20:43:10+00:00",
+    "google-other/+.get.rsvp": "2026-12-27T20:43:10+00:00",
+    "google-other/+.getbumptop.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.ggoogle.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.ggpht.cn": "2026-12-27T20:43:10+00:00",
+    "google-other/+.ggpht.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.gipscorp.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.gkecnapps.cn": "2026-12-27T20:43:10+00:00",
+    "google-other/+.gle": "2026-12-27T20:43:10+00:00",
+    "google-other/+.globaledu.org": "2026-12-27T20:43:10+00:00",
+    "google-other/+.gmail": "2026-12-27T20:43:10+00:00",
+    "google-other/+.gmail.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.gmodules.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.go-lang.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.go-lang.net": "2026-12-27T20:43:10+00:00",
+    "google-other/+.go-lang.org": "2026-12-27T20:43:10+00:00",
+    "google-other/+.go.dev": "2026-12-27T20:43:10+00:00",
+    "google-other/+.godoc.org": "2026-12-27T20:43:10+00:00",
+    "google-other/+.gogle.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.gogole.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.golang.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.golang.net": "2026-12-27T20:43:10+00:00",
+    "google-other/+.golang.org": "2026-12-27T20:43:10+00:00",
+    "google-other/+.gonglchuangl.net": "2026-12-27T20:43:10+00:00",
+    "google-other/+.goo.gl": "2026-12-27T20:43:10+00:00",
+    "google-other/+.goog": "2026-12-27T20:43:10+00:00",
+    "google-other/+.googel.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.googil.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.googl.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google-access.net": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google-analytics-cn.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google-analytics.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google-syndication.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.ad": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.ae": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.al": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.am": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.as": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.at": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.az": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.ba": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.be": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.berlin": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.bf": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.bg": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.bi": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.bj": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.bs": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.bt": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.by": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.ca": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.cat": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.cd": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.cf": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.cg": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.ch": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.ci": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.cl": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.cm": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.cn": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.co": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.co.ao": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.co.bw": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.co.ck": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.co.cr": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.co.id": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.co.il": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.co.in": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.co.jp": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.co.ke": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.co.kr": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.co.ls": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.co.ma": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.co.mz": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.co.nz": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.co.th": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.co.tz": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.co.ug": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.co.uk": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.co.uz": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.co.ve": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.co.vi": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.co.za": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.co.zm": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.co.zw": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.com.af": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.com.ag": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.com.ai": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.com.ar": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.com.au": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.com.bd": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.com.bh": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.com.bn": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.com.bo": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.com.br": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.com.bz": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.com.co": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.com.cu": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.com.cy": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.com.do": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.com.ec": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.com.eg": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.com.et": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.com.fj": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.com.gh": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.com.gi": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.com.gt": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.com.hk": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.com.jm": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.com.kh": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.com.kw": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.com.lb": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.com.ly": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.com.mm": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.com.mt": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.com.mx": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.com.my": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.com.na": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.com.ng": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.com.ni": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.com.np": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.com.om": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.com.pa": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.com.pe": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.com.pg": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.com.ph": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.com.pk": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.com.pr": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.com.py": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.com.qa": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.com.sa": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.com.sb": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.com.sg": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.com.sl": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.com.sv": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.com.tj": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.com.tr": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.com.tw": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.com.ua": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.com.uy": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.com.vc": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.com.vn": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.cv": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.cz": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.de": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.dev": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.dj": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.dk": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.dm": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.dz": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.ee": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.es": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.fi": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.fm": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.fr": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.ga": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.ge": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.gg": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.gl": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.gm": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.gr": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.gy": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.hn": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.hr": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.ht": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.hu": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.ie": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.im": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.iq": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.is": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.it": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.je": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.jo": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.kg": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.ki": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.kz": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.la": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.li": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.lk": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.lt": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.lu": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.lv": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.md": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.me": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.mg": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.mk": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.ml": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.mn": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.ms": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.mu": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.mv": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.mw": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.ne": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.net": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.nl": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.no": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.nr": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.nu": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.org": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.pl": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.pn": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.ps": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.pt": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.ro": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.rs": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.ru": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.rw": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.sc": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.se": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.sh": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.si": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.sk": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.sm": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.sn": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.so": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.sr": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.st": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.td": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.tg": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.tl": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.tm": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.tn": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.to": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.tt": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.ventures": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.vg": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.vu": "2026-12-27T20:43:10+00:00",
+    "google-other/+.google.ws": "2026-12-27T20:43:10+00:00",
+    "google-other/+.googleacquisitionmigration.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.googleadapis.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.googleads-cn.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.googleads.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.googleadservices-cn.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.googleadservices.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.googleadsserving.cn": "2026-12-27T20:43:10+00:00",
+    "google-other/+.googleanalytics.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.googleapis.cn": "2026-12-27T20:43:10+00:00",
+    "google-other/+.googleapis.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.googleapps.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.googlearth.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.googleblog.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.googlebot.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.googlecapital.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.googlecert.net": "2026-12-27T20:43:10+00:00",
+    "google-other/+.googlecnapps.cn": "2026-12-27T20:43:10+00:00",
+    "google-other/+.googlecode.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.googlecommerce.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.googlecompare.co.uk": "2026-12-27T20:43:10+00:00",
+    "google-other/+.googledanmark.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.googledomains.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.googledrive.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.googlee.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.googleearth.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.googlefiber.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.googlefiber.net": "2026-12-27T20:43:10+00:00",
+    "google-other/+.googlefinland.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.googlemail.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.googlemaps.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.googleoptimize-cn.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.googleoptimize.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.googlepagecreator.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.googlephotos.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.googleplay.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.googleplus.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.googlesource.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.googlestore.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.googlesverige.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.googlesyndication-cn.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.googlesyndication.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.googletagmanager-cn.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.googletagmanager.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.googletagservices-cn.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.googletagservices.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.googletraveladservices-cn.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.googletraveladservices.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.googleusercontent.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.googlevads-cn.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.googleventures.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.googlevideo.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.googlezip.net": "2026-12-27T20:43:10+00:00",
+    "google-other/+.googlr.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.goolge.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.gooogle.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.gridaware.app": "2026-12-27T20:43:10+00:00",
+    "google-other/+.gsrc.io": "2026-12-27T20:43:10+00:00",
+    "google-other/+.gstatic.cn": "2026-12-27T20:43:10+00:00",
+    "google-other/+.gstatic.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.gstaticcnapps.cn": "2026-12-27T20:43:10+00:00",
+    "google-other/+.gsuite.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.guge": "2026-12-27T20:43:10+00:00",
+    "google-other/+.gvt0.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.gvt1-cn.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.gvt1.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.gvt2-cn.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.gvt2.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.gvt3.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.gvt5.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.gvt6.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.gvt7.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.gvt9.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.hangout": "2026-12-27T20:43:10+00:00",
+    "google-other/+.haplorrhini.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.hdrplusdata.org": "2026-12-27T20:43:10+00:00",
+    "google-other/+.hey.boo": "2026-12-27T20:43:10+00:00",
+    "google-other/+.hindiweb.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.howtogetmo.co.uk": "2026-12-27T20:43:10+00:00",
+    "google-other/+.html5rocks.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.hwgo.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.iam.soy": "2026-12-27T20:43:10+00:00",
+    "google-other/+.iamremarkable.org": "2026-12-27T20:43:10+00:00",
+    "google-other/+.idx.dev": "2026-12-27T20:43:10+00:00",
+    "google-other/+.igoogle.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.impermium.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.itasoftware.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.j2objc.org": "2026-12-27T20:43:10+00:00",
+    "google-other/+.jibemobile.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.kaggle.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.kaggle.io": "2026-12-27T20:43:10+00:00",
+    "google-other/+.kaggle.net": "2026-12-27T20:43:10+00:00",
+    "google-other/+.kaggleusercontent.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.keyhole.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.keytransparency.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.keytransparency.foo": "2026-12-27T20:43:10+00:00",
+    "google-other/+.keytransparency.org": "2026-12-27T20:43:10+00:00",
+    "google-other/+.lanternal.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.like.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.madewithcode.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.material.io": "2026-12-27T20:43:10+00:00",
+    "google-other/+.mdialog.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.meet.new": "2026-12-27T20:43:10+00:00",
+    "google-other/+.mfg-inspector.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.mobileview.page": "2026-12-27T20:43:10+00:00",
+    "google-other/+.moodstocks.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.near.by": "2026-12-27T20:43:10+00:00",
+    "google-other/+.nest.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.new.day": "2026-12-27T20:43:10+00:00",
+    "google-other/+.nexus": "2026-12-27T20:43:10+00:00",
+    "google-other/+.nomulus.foo": "2026-12-27T20:43:10+00:00",
+    "google-other/+.oauthz.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.on.here": "2026-12-27T20:43:10+00:00",
+    "google-other/+.on2.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.onefifteen.net": "2026-12-27T20:43:10+00:00",
+    "google-other/+.onefifteen.org": "2026-12-27T20:43:10+00:00",
+    "google-other/+.oneworldmanystories.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.opensourceinsight.dev": "2026-12-27T20:43:10+00:00",
+    "google-other/+.opensourceinsights.dev": "2026-12-27T20:43:10+00:00",
+    "google-other/+.openthread.io": "2026-12-27T20:43:10+00:00",
+    "google-other/+.openweave.io": "2026-12-27T20:43:10+00:00",
+    "google-other/+.openxla.org": "2026-12-27T20:43:10+00:00",
+    "google-other/+.orbitera.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.page.link": "2026-12-27T20:43:10+00:00",
+    "google-other/+.pagespeedmobilizer.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.pageview.mobi": "2026-12-27T20:43:10+00:00",
+    "google-other/+.panoramio.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.partylikeits1986.org": "2026-12-27T20:43:10+00:00",
+    "google-other/+.paxlicense.org": "2026-12-27T20:43:10+00:00",
+    "google-other/+.picasa.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.picasaweb.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.picasaweb.net": "2026-12-27T20:43:10+00:00",
+    "google-other/+.picasaweb.org": "2026-12-27T20:43:10+00:00",
+    "google-other/+.picnik.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.pittpatt.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.pixate.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.polymer-project.org": "2026-12-27T20:43:10+00:00",
+    "google-other/+.polymerproject.org": "2026-12-27T20:43:10+00:00",
+    "google-other/+.postini.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.privacysandbox.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.projectara.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.projectbaseline.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.pub.dev": "2026-12-27T20:43:10+00:00",
+    "google-other/+.publishproxy.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.questvisual.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.quickoffice.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.quiksee.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.revolv.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.ridepenguin.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.run.app": "2026-12-27T20:43:10+00:00",
+    "google-other/+.savethedate.foo": "2026-12-27T20:43:10+00:00",
+    "google-other/+.saynow.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.schemer.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.screenwisetrends.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.screenwisetrendspanel.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.sheets.new": "2026-12-27T20:43:10+00:00",
+    "google-other/+.slides.new": "2026-12-27T20:43:10+00:00",
+    "google-other/+.snapseed.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.solveforx.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.stadia.dev": "2026-12-27T20:43:10+00:00",
+    "google-other/+.stcroixmosquito.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.stcroixmosquitoproject.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.studywatchbyverily.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.studywatchbyverily.org": "2026-12-27T20:43:10+00:00",
+    "google-other/+.stxmosquito.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.stxmosquitoproject.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.stxmosquitoproject.net": "2026-12-27T20:43:10+00:00",
+    "google-other/+.stxmosquitoproject.org": "2026-12-27T20:43:10+00:00",
+    "google-other/+.synergyse.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.tenor.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.tensorflow.org": "2026-12-27T20:43:10+00:00",
+    "google-other/+.tfhub.dev": "2026-12-27T20:43:10+00:00",
+    "google-other/+.thecleversense.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.thegooglestore.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.thinkquarterly.co.uk": "2026-12-27T20:43:10+00:00",
+    "google-other/+.thinkquarterly.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.thinkwithgoogle.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.tiltbrush.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.txcloud.net": "2026-12-27T20:43:10+00:00",
+    "google-other/+.txvia.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.unfiltered.news": "2026-12-27T20:43:10+00:00",
+    "google-other/+.urchin.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.useplannr.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.usvimosquito.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.usvimosquitoproject.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.v8.dev": "2026-12-27T20:43:10+00:00",
+    "google-other/+.v8project.org": "2026-12-27T20:43:10+00:00",
+    "google-other/+.velostrata.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.verilylifesciences.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.verilystudyhub.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.verilystudywatch.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.verilystudywatch.org": "2026-12-27T20:43:10+00:00",
+    "google-other/+.wallet.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.waze.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.web.app": "2026-12-27T20:43:10+00:00",
+    "google-other/+.web.dev": "2026-12-27T20:43:10+00:00",
+    "google-other/+.webappfieldguide.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.webmproject.org": "2026-12-27T20:43:10+00:00",
+    "google-other/+.webpkgcache.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.webrtc.org": "2026-12-27T20:43:10+00:00",
+    "google-other/+.weltweitwachsen.de": "2026-12-27T20:43:10+00:00",
+    "google-other/+.whatbrowser.org": "2026-12-27T20:43:10+00:00",
+    "google-other/+.whats.new": "2026-12-27T20:43:10+00:00",
+    "google-other/+.widevine.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.withgoogle.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.withyoutube.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.womenwill.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.womenwill.com.br": "2026-12-27T20:43:10+00:00",
+    "google-other/+.womenwill.id": "2026-12-27T20:43:10+00:00",
+    "google-other/+.womenwill.in": "2026-12-27T20:43:10+00:00",
+    "google-other/+.womenwill.mx": "2026-12-27T20:43:10+00:00",
+    "google-other/+.x.company": "2026-12-27T20:43:10+00:00",
+    "google-other/+.x.team": "2026-12-27T20:43:10+00:00",
+    "google-other/+.xn--9kr7l.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.xn--9trs65b.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.xn--flw351e": "2026-12-27T20:43:10+00:00",
+    "google-other/+.xn--flw351e.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.xn--ggle-55da.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.xn--gogl-0nd52e.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.xn--gogl-1nd42e.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.xn--ngstr-lra8j.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.xn--p8j9a0d9c9a.xn--q9jyb4c": "2026-12-27T20:43:10+00:00",
+    "google-other/+.xn--qcka1pmc": "2026-12-27T20:43:10+00:00",
+    "google-other/+.xplr.co": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtu.be": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube-3rd-party.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube-nocookie.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.ae": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.al": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.am": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.at": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.az": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.ba": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.be": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.bg": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.bh": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.bo": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.by": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.ca": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.cat": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.ch": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.cl": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.co": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.co.ae": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.co.at": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.co.cr": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.co.hu": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.co.id": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.co.il": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.co.in": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.co.jp": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.co.ke": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.co.kr": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.co.ma": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.co.nz": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.co.th": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.co.tz": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.co.ug": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.co.uk": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.co.ve": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.co.za": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.co.zw": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.com.ar": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.com.au": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.com.az": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.com.bd": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.com.bh": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.com.bo": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.com.br": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.com.by": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.com.co": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.com.do": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.com.ec": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.com.ee": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.com.eg": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.com.es": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.com.gh": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.com.gr": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.com.gt": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.com.hk": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.com.hn": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.com.hr": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.com.jm": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.com.jo": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.com.kw": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.com.lb": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.com.lv": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.com.ly": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.com.mk": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.com.mt": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.com.mx": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.com.my": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.com.ng": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.com.ni": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.com.om": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.com.pa": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.com.pe": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.com.ph": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.com.pk": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.com.pt": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.com.py": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.com.qa": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.com.ro": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.com.sa": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.com.sg": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.com.sv": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.com.tn": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.com.tr": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.com.tw": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.com.ua": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.com.uy": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.com.ve": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.cr": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.cz": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.de": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.dk": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.ee": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.es": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.fi": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.fr": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.ge": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.gr": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.gt": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.hk": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.hr": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.hu": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.ie": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.in": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.iq": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.is": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.it": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.jo": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.jp": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.kr": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.kz": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.la": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.lk": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.lt": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.lu": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.lv": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.ly": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.ma": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.md": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.me": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.mk": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.mn": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.mx": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.my": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.ng": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.ni": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.nl": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.no": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.pa": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.pe": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.ph": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.pk": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.pl": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.pr": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.pt": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.qa": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.ro": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.rs": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.ru": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.sa": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.se": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.sg": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.si": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.sk": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.sn": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.soy": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.sv": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.tn": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.tv": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.ua": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.ug": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.uy": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.vn": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtubeeducation.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtubefanfest.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtubegaming.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtubego.co.id": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtubego.co.in": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtubego.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtubego.com.br": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtubego.id": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtubego.in": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtubekids.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtubemobilesupport.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.yt.be": "2026-12-27T20:43:10+00:00",
+    "google-other/+.ytimg.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.zukunftswerkstatt.de": "2026-12-27T20:43:10+00:00",
+    "google-other/apps5.oingo.com": "2026-12-27T20:43:10+00:00",
+    "google-other/avail.googleflights.net": "2026-12-27T20:43:10+00:00",
+    "google-other/clickserve.cc-dt.com": "2026-12-27T20:43:10+00:00",
+    "google-other/dartsearch-cn.net": "2026-12-27T20:43:10+00:00",
+    "google-other/gongyichuangyi.net": "2026-12-27T20:43:10+00:00",
+    "google-other/google-ohttp-relay-safebrowsing.fastly-edge.com": "2026-12-27T20:43:10+00:00",
+    "google-other/googleapis-cn.com": "2026-12-27T20:43:10+00:00",
+    "google-other/googleapps-cn.com": "2026-12-27T20:43:10+00:00",
+    "google-other/googleflights-cn.net": "2026-12-27T20:43:10+00:00",
+    "google-other/gstatic-cn.com": "2026-12-27T20:43:10+00:00",
+    "google-other/gtm.oasisfeng.com": "2026-12-27T20:43:10+00:00",
+    "google-other/qiao-cn.com": "2026-12-27T20:43:10+00:00",
+    "google-other/qpx.googleflights.net": "2026-12-27T20:43:10+00:00",
+    "google-other/recaptcha-cn.net": "2026-12-27T20:43:10+00:00",
+    "google-other/recaptcha.net": "2026-12-27T20:43:10+00:00",
+    "google-other/www.destinationurl.com": "2026-12-27T20:43:10+00:00",
+    "google-other/www.pxcc.com": "2026-12-27T20:43:10+00:00",
+    "google-other/www.recaptcha-cn.net": "2026-12-27T20:43:10+00:00",
+    "google-other/www.recaptcha.net": "2026-12-27T20:43:10+00:00",
+    "openai-apps/package:com.openai.chatgpt": "2026-12-27T20:43:10+00:00",
+    "openai-apps/process:ChatGPT": "2026-12-27T20:43:10+00:00",
+    "openai-apps/process:ChatGPT.exe": "2026-12-27T20:43:10+00:00",
+    "openai/+.chat.com": "2026-12-27T20:43:10+00:00",
+    "openai/+.chatgpt.com": "2026-12-27T20:43:10+00:00",
+    "openai/+.chatgpt.livekit.cloud": "2026-12-27T20:43:10+00:00",
+    "openai/+.chatgpt.site": "2026-12-27T20:43:10+00:00",
+    "openai/+.crixet.com": "2026-12-27T20:43:10+00:00",
+    "openai/+.host.livekit.cloud": "2026-12-27T20:43:10+00:00",
+    "openai/+.oaistatic.com": "2026-12-27T20:43:10+00:00",
+    "openai/+.oaistatsig.com": "2026-12-27T20:43:10+00:00",
+    "openai/+.oaiusercontent.com": "2026-12-27T20:43:10+00:00",
+    "openai/+.openai.com": "2026-12-27T20:43:10+00:00",
+    "openai/+.openai.com.cdn.cloudflare.net": "2026-12-27T20:43:10+00:00",
+    "openai/+.openai.org": "2026-12-27T20:43:10+00:00",
+    "openai/+.openaifoundation.org": "2026-12-27T20:43:10+00:00",
+    "openai/+.openaimerge.com": "2026-12-27T20:43:10+00:00",
+    "openai/+.searchgpt.com": "2026-12-27T20:43:10+00:00",
+    "openai/+.sora.com": "2026-12-27T20:43:10+00:00",
+    "openai/+.turn.livekit.cloud": "2026-12-27T20:43:10+00:00",
+    "openai/browser-intake-datadoghq.com": "2026-12-27T20:43:10+00:00",
+    "openai/o207216.ingest.sentry.io": "2026-12-27T20:43:10+00:00",
+    "openai/o207216.ingest.us.sentry.io": "2026-12-27T20:43:10+00:00",
+    "openai/o33249.ingest.sentry.io": "2026-12-27T20:43:10+00:00",
+    "openai/o33249.ingest.us.sentry.io": "2026-12-27T20:43:10+00:00",
+    "openai/openai.qualtrics.com": "2026-12-27T20:43:10+00:00",
+    "openai/openaiapi-site.azureedge.net": "2026-12-27T20:43:10+00:00",
+    "openai/openaiassets.blob.core.windows.net": "2026-12-27T20:43:10+00:00",
+    "openai/openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net": "2026-12-27T20:43:10+00:00",
+    "openai/openaicom.imgix.net": "2026-12-27T20:43:10+00:00",
+    "openai/openaicomproductionae4b.blob.core.windows.net": "2026-12-27T20:43:10+00:00",
+    "openai/production-openaicom-storage.azureedge.net": "2026-12-27T20:43:10+00:00",
+    "telegram/+.cdn-telegram.org": "2026-12-27T20:43:10+00:00",
+    "telegram/+.comments.app": "2026-12-27T20:43:10+00:00",
+    "telegram/+.contest.com": "2026-12-27T20:43:10+00:00",
+    "telegram/+.fragment.com": "2026-12-27T20:43:10+00:00",
+    "telegram/+.graph.org": "2026-12-27T20:43:10+00:00",
+    "telegram/+.quiz.directory": "2026-12-27T20:43:10+00:00",
+    "telegram/+.t.me": "2026-12-27T20:43:10+00:00",
+    "telegram/+.tdesktop.com": "2026-12-27T20:43:10+00:00",
+    "telegram/+.telega.one": "2026-12-27T20:43:10+00:00",
+    "telegram/+.telegra.ph": "2026-12-27T20:43:10+00:00",
+    "telegram/+.telegram-cdn.org": "2026-12-27T20:43:10+00:00",
+    "telegram/+.telegram.dog": "2026-12-27T20:43:10+00:00",
+    "telegram/+.telegram.me": "2026-12-27T20:43:10+00:00",
+    "telegram/+.telegram.org": "2026-12-27T20:43:10+00:00",
+    "telegram/+.telegram.space": "2026-12-27T20:43:10+00:00",
+    "telegram/+.telesco.pe": "2026-12-27T20:43:10+00:00",
+    "telegram/+.tg.dev": "2026-12-27T20:43:10+00:00",
+    "telegram/+.ton.org": "2026-12-27T20:43:10+00:00",
+    "telegram/+.toncenter.com": "2026-12-27T20:43:10+00:00",
+    "telegram/+.tx.me": "2026-12-27T20:43:10+00:00",
+    "telegram/+.usercontent.dev": "2026-12-27T20:43:10+00:00",
+    "x/+.ads-twitter.com": "2026-12-27T20:43:10+00:00",
+    "x/+.cms-twdigitalassets.com": "2026-12-27T20:43:10+00:00",
+    "x/+.periscope.tv": "2026-12-27T20:43:10+00:00",
+    "x/+.pscp.tv": "2026-12-27T20:43:10+00:00",
+    "x/+.t.co": "2026-12-27T20:43:10+00:00",
+    "x/+.tellapart.com": "2026-12-27T20:43:10+00:00",
+    "x/+.tweetdeck.com": "2026-12-27T20:43:10+00:00",
+    "x/+.twimg.com": "2026-12-27T20:43:10+00:00",
+    "x/+.twitpic.com": "2026-12-27T20:43:10+00:00",
+    "x/+.twitter.biz": "2026-12-27T20:43:10+00:00",
+    "x/+.twitter.com": "2026-12-27T20:43:10+00:00",
+    "x/+.twitter.jp": "2026-12-27T20:43:10+00:00",
+    "x/+.twitter.map.fastly.net": "2026-12-27T20:43:10+00:00",
+    "x/+.twittercommunity.com": "2026-12-27T20:43:10+00:00",
+    "x/+.twitterflightschool.com": "2026-12-27T20:43:10+00:00",
+    "x/+.twitterinc.com": "2026-12-27T20:43:10+00:00",
+    "x/+.twitteroauth.com": "2026-12-27T20:43:10+00:00",
+    "x/+.twitterstat.us": "2026-12-27T20:43:10+00:00",
+    "x/+.twtrdns.net": "2026-12-27T20:43:10+00:00",
+    "x/+.twttr.com": "2026-12-27T20:43:10+00:00",
+    "x/+.twttr.net": "2026-12-27T20:43:10+00:00",
+    "x/+.twvid.com": "2026-12-27T20:43:10+00:00",
+    "x/+.vine.co": "2026-12-27T20:43:10+00:00",
+    "x/+.x.com": "2026-12-27T20:43:10+00:00"
+  },
+  "pending": {
+    "dialogflow.googleapis.com": {
+      "keywords": [
+        "dialogflow"
+      ],
+      "sources": [
+        "discovery"
+      ]
+    },
+    "discoveryengine.googleapis.com": {
+      "keywords": [
+        "discoveryengine"
+      ],
+      "sources": [
+        "discovery"
+      ]
+    },
+    "ml.googleapis.com": {
+      "keywords": [
+        "ml"
+      ],
+      "sources": [
+        "discovery"
+      ]
+    }
+  },
+  "sources": {
+    "github": {
+      "+.atom.io": [
+        "github"
+      ],
+      "+.dependabot.com": [
+        "github"
+      ],
+      "+.gh.io": [
+        "github"
+      ],
+      "+.ghcr.io": [
+        "github"
+      ],
+      "+.ghe.com": [
+        "github"
+      ],
+      "+.git.io": [
+        "github"
+      ],
+      "+.github.ai": [
+        "github"
+      ],
+      "+.github.blog": [
+        "github"
+      ],
+      "+.github.career": [
+        "github"
+      ],
+      "+.github.com": [
+        "github"
+      ],
+      "+.github.community": [
+        "github"
+      ],
+      "+.github.dev": [
+        "github"
+      ],
+      "+.github.io": [
+        "github"
+      ],
+      "+.githubapp.com": [
+        "github"
+      ],
+      "+.githubassets.com": [
+        "github"
+      ],
+      "+.githubcopilot.com": [
+        "github"
+      ],
+      "+.githubhackathon.com": [
+        "github"
+      ],
+      "+.githubnext.com": [
+        "github"
+      ],
+      "+.githubpreview.dev": [
+        "github"
+      ],
+      "+.githubstatus.com": [
+        "github"
+      ],
+      "+.githubsupport.com": [
+        "github"
+      ],
+      "+.githubuniverse.com": [
+        "github"
+      ],
+      "+.githubusercontent.com": [
+        "github"
+      ],
+      "+.myoctocat.com": [
+        "github"
+      ],
+      "+.npm.community": [
+        "github"
+      ],
+      "+.npmjs.com": [
+        "github"
+      ],
+      "+.npmjs.org": [
+        "github"
+      ],
+      "+.octocaptcha.com": [
+        "github"
+      ],
+      "+.opensource.guide": [
+        "github"
+      ],
+      "+.repo.new": [
+        "github"
+      ],
+      "+.thegithubshop.com": [
+        "github"
+      ],
+      "copilotprodattachments.blob.core.windows.net": [
+        "github"
+      ],
+      "github-api.arkoselabs.com": [
+        "github"
+      ],
+      "github-cloud.s3.amazonaws.com": [
+        "github"
+      ],
+      "github-production-release-asset-2e65be.s3.amazonaws.com": [
+        "github"
+      ],
+      "github-production-repository-file-5c1aeb.s3.amazonaws.com": [
+        "github"
+      ],
+      "github-production-repository-image-32fea6.s3.amazonaws.com": [
+        "github"
+      ],
+      "github-production-upload-manifest-file-7fdce7.s3.amazonaws.com": [
+        "github"
+      ],
+      "github-production-user-asset-6210df.s3.amazonaws.com": [
+        "github"
+      ],
+      "production-copilot-host-westus.webpubsub.azure.com": [
+        "github"
+      ],
+      "productionresultssa0.blob.core.windows.net": [
+        "github"
+      ],
+      "productionresultssa1.blob.core.windows.net": [
+        "github"
+      ],
+      "productionresultssa10.blob.core.windows.net": [
+        "github"
+      ],
+      "productionresultssa11.blob.core.windows.net": [
+        "github"
+      ],
+      "productionresultssa12.blob.core.windows.net": [
+        "github"
+      ],
+      "productionresultssa13.blob.core.windows.net": [
+        "github"
+      ],
+      "productionresultssa14.blob.core.windows.net": [
+        "github"
+      ],
+      "productionresultssa15.blob.core.windows.net": [
+        "github"
+      ],
+      "productionresultssa16.blob.core.windows.net": [
+        "github"
+      ],
+      "productionresultssa17.blob.core.windows.net": [
+        "github"
+      ],
+      "productionresultssa18.blob.core.windows.net": [
+        "github"
+      ],
+      "productionresultssa19.blob.core.windows.net": [
+        "github"
+      ],
+      "productionresultssa2.blob.core.windows.net": [
+        "github"
+      ],
+      "productionresultssa3.blob.core.windows.net": [
+        "github"
+      ],
+      "productionresultssa4.blob.core.windows.net": [
+        "github"
+      ],
+      "productionresultssa5.blob.core.windows.net": [
+        "github"
+      ],
+      "productionresultssa6.blob.core.windows.net": [
+        "github"
+      ],
+      "productionresultssa7.blob.core.windows.net": [
+        "github"
+      ],
+      "productionresultssa8.blob.core.windows.net": [
+        "github"
+      ],
+      "productionresultssa9.blob.core.windows.net": [
+        "github"
+      ]
+    },
+    "google-ai": {
+      "+.ai.dev": [
+        "google-deepmind"
+      ],
+      "+.ai.google.dev": [
+        "google-deepmind"
+      ],
+      "+.ai.studio": [
+        "google-deepmind"
+      ],
+      "+.aistudio.google.com": [
+        "google-deepmind"
+      ],
+      "+.antigravity-unleash.goog": [
+        "google-deepmind",
+        "rules/google_ai_domains.txt"
+      ],
+      "+.antigravity.google": [
+        "google-deepmind",
+        "rules/google_ai_domains.txt"
+      ],
+      "+.antigravity.google.com": [
+        "google-deepmind",
+        "rules/google_ai_domains.txt"
+      ],
+      "+.bard.google.com": [
+        "google-deepmind"
+      ],
+      "+.deepmind.com": [
+        "google-deepmind"
+      ],
+      "+.deepmind.google": [
+        "google-deepmind"
+      ],
+      "+.flow.google": [
+        "google-deepmind"
+      ],
+      "+.flow.google.com": [
+        "google-deepmind"
+      ],
+      "+.g.ai": [
+        "google-deepmind"
+      ],
+      "+.gemini.google": [
+        "google-deepmind"
+      ],
+      "+.gemini.google.com": [
+        "google-deepmind"
+      ],
+      "+.gemini.gstatic.com": [
+        "google-deepmind"
+      ],
+      "+.gemma.ai": [
+        "google-deepmind"
+      ],
+      "+.generativeai.google": [
+        "google-deepmind",
+        "rules/google_ai_domains.txt"
+      ],
+      "+.jules.google": [
+        "google-deepmind"
+      ],
+      "+.jules.google.com": [
+        "google-deepmind"
+      ],
+      "+.labs.google": [
+        "google-deepmind"
+      ],
+      "+.labs.google.com": [
+        "google-deepmind"
+      ],
+      "+.makersuite.google.com": [
+        "google-deepmind"
+      ],
+      "+.notebook.google": [
+        "google-deepmind"
+      ],
+      "+.notebook.google.com": [
+        "google-deepmind"
+      ],
+      "+.notebooklm.google": [
+        "google-deepmind"
+      ],
+      "+.notebooklm.google.com": [
+        "google-deepmind"
+      ],
+      "+.opal.google": [
+        "google-deepmind"
+      ],
+      "+.opal.google.com": [
+        "google-deepmind"
+      ],
+      "+.stitch.withgoogle.com": [
+        "google-deepmind"
+      ],
+      "accounts.google.com": [
+        "rules/google_ai_domains.txt"
+      ],
+      "aicode.clients.google.com": [
+        "google-deepmind"
+      ],
+      "aicode.clients6.google.com": [
+        "google-deepmind"
+      ],
+      "aicode.googleapis.com": [
+        "google-deepmind",
+        "rules/google_ai_domains.txt"
+      ],
+      "aida.googleapis.com": [
+        "google-deepmind"
+      ],
+      "aiplatform.googleapis.com": [
+        "rules/google_ai_domains.txt"
+      ],
+      "aisandbox-pa.googleapis.com": [
+        "google-deepmind"
+      ],
+      "alkalicore-pa.clients.google.com": [
+        "google-deepmind"
+      ],
+      "alkalicore-pa.clients6.google.com": [
+        "google-deepmind"
+      ],
+      "alkalimakersuite-pa.clients.google.com": [
+        "google-deepmind"
+      ],
+      "alkalimakersuite-pa.clients6.google.com": [
+        "google-deepmind",
+        "rules/google_ai_domains.txt"
+      ],
+      "alkalimakersuiteapplets.pa.clients.google.com": [
+        "google-deepmind"
+      ],
+      "alkalimakersuiteapplets.pa.clients6.google.com": [
+        "google-deepmind"
+      ],
+      "antigravity-cli-auto-updater-974169037036.us-central1.run.app": [
+        "rules/google_ai_domains.txt"
+      ],
+      "antigravity-hub-auto-updater-974169037036.us-central1.run.app": [
+        "rules/google_ai_domains.txt"
+      ],
+      "antigravity-pa.googleapis.com": [
+        "google-deepmind"
+      ],
+      "antigravity.googleapis.com": [
+        "google-deepmind"
+      ],
+      "antigravity.static.usercontent.goog": [
+        "google-deepmind"
+      ],
+      "appsgenaiserver-pa.clients.google.com": [
+        "google-deepmind"
+      ],
+      "appsgenaiserver-pa.clients6.google.com": [
+        "google-deepmind"
+      ],
+      "appsgenaiserver-pa.googleapis.com": [
+        "google-deepmind"
+      ],
+      "cloudaicompanion.googleapis.com": [
+        "google-deepmind"
+      ],
+      "cloudcode-pa.googleapis.com": [
+        "google-deepmind",
+        "rules/google_ai_domains.txt"
+      ],
+      "daily-cloudcode-pa.googleapis.com": [
+        "google-deepmind",
+        "rules/google_ai_domains.txt"
+      ],
+      "geller-pa.googleapis.com": [
+        "google-deepmind"
+      ],
+      "geminiweb-pa.clients.google.com": [
+        "google-deepmind"
+      ],
+      "geminiweb-pa.clients6.google.com": [
+        "google-deepmind"
+      ],
+      "generativelanguage.googleapis.com": [
+        "google-deepmind",
+        "rules/google_ai_domains.txt"
+      ],
+      "labstailwind.pa.googleapis.com": [
+        "google-deepmind"
+      ],
+      "myaccount.google.com": [
+        "rules/google_ai_domains.txt"
+      ],
+      "notebooklm-pa.googleapis.com": [
+        "google-deepmind"
+      ],
+      "notebooklm.googleapis.com": [
+        "google-deepmind"
+      ],
+      "oauth2.googleapis.com": [
+        "rules/google_ai_domains.txt"
+      ],
+      "proactivebackend-pa.googleapis.com": [
+        "google-deepmind",
+        "rules/google_ai_domains.txt"
+      ],
+      "robinfrontend-pa.googleapis.com": [
+        "google-deepmind"
+      ],
+      "webchannel-alkalimakersuite-pa.clients.google.com": [
+        "google-deepmind"
+      ],
+      "webchannel-alkalimakersuite-pa.clients6.google.com": [
+        "google-deepmind",
+        "rules/google_ai_domains.txt"
+      ]
+    },
+    "google-ai-apps": {
+      "package:com.google.android.apps.bard": [
+        "rules/google_ai_apps.txt"
+      ],
+      "package:com.google.android.apps.labs.language.tailwind": [
+        "rules/google_ai_apps.txt"
+      ],
+      "process:Antigravity": [
+        "rules/google_ai_apps.txt"
+      ],
+      "process:Antigravity.exe": [
+        "rules/google_ai_apps.txt"
+      ],
+      "process:Gemini.exe": [
+        "rules/google_ai_apps.txt"
+      ],
+      "process:language_server": [
+        "rules/google_ai_apps.txt"
+      ],
+      "process:language_server.exe": [
+        "rules/google_ai_apps.txt"
+      ]
+    },
+    "google-drive": {
+      "+.docs.google.com": [
+        "rules/google_drive_domains.txt"
+      ],
+      "+.docs.googleapis.com": [
+        "rules/google_drive_domains.txt"
+      ],
+      "+.docs.googleusercontent.com": [
+        "rules/google_drive_domains.txt"
+      ],
+      "+.drive.google.com": [
+        "rules/google_drive_domains.txt"
+      ],
+      "+.drive.googleapis.com": [
+        "rules/google_drive_domains.txt"
+      ],
+      "+.drive.googleusercontent.com": [
+        "rules/google_drive_domains.txt"
+      ],
+      "+.drive.usercontent.google.com": [
+        "rules/google_drive_domains.txt"
+      ],
+      "+.drivefrontend-pa.googleapis.com": [
+        "rules/google_drive_domains.txt"
+      ],
+      "+.drivefs.googleapis.com": [
+        "rules/google_drive_domains.txt"
+      ],
+      "+.googledrive.com": [
+        "rules/google_drive_domains.txt"
+      ],
+      "+.sheets.google.com": [
+        "rules/google_drive_domains.txt"
+      ],
+      "+.sheets.googleapis.com": [
+        "rules/google_drive_domains.txt"
+      ],
+      "+.slides.google.com": [
+        "rules/google_drive_domains.txt"
+      ],
+      "+.slides.googleapis.com": [
+        "rules/google_drive_domains.txt"
+      ],
+      "drive-data-export-eu.usercontent.google.com": [
+        "rules/google_drive_domains.txt"
+      ],
+      "drive-data-export.usercontent.google.com": [
+        "rules/google_drive_domains.txt"
+      ]
+    },
+    "google-other": {
+      "+.0emm.com": [
+        "google"
+      ],
+      "+.1e100.net": [
+        "google"
+      ],
+      "+.1ucrs.com": [
+        "google"
+      ],
+      "+.265.com": [
+        "google"
+      ],
+      "+.2mdn-cn.net": [
+        "google"
+      ],
+      "+.2mdn.net": [
+        "google"
+      ],
+      "+.466453.com": [
+        "google"
+      ],
+      "+.actifio.com": [
+        "google"
+      ],
+      "+.adgoogle.net": [
+        "google"
+      ],
+      "+.admeld.com": [
+        "google"
+      ],
+      "+.admob-cn.com": [
+        "google"
+      ],
+      "+.admob.com": [
+        "google"
+      ],
+      "+.adsense.com": [
+        "google"
+      ],
+      "+.adsensecustomsearchads.com": [
+        "google"
+      ],
+      "+.adsenseformobileapps.com": [
+        "google"
+      ],
+      "+.advertisercommunity.com": [
+        "google"
+      ],
+      "+.advertiserscommunity.com": [
+        "google"
+      ],
+      "+.adwords-community.com": [
+        "google"
+      ],
+      "+.adwords.com": [
+        "google"
+      ],
+      "+.adwordsexpress.com": [
+        "google"
+      ],
+      "+.android": [
+        "google"
+      ],
+      "+.android.com": [
+        "google"
+      ],
+      "+.androidify.com": [
+        "google"
+      ],
+      "+.angulardart.org": [
+        "google"
+      ],
+      "+.api.ai": [
+        "google"
+      ],
+      "+.apigee.com": [
+        "google"
+      ],
+      "+.app-ads-services.com": [
+        "google"
+      ],
+      "+.app-analytics-services-att.com": [
+        "google"
+      ],
+      "+.app-analytics-services.com": [
+        "google"
+      ],
+      "+.app-measurement-cn.com": [
+        "google"
+      ],
+      "+.app-measurement.com": [
+        "google"
+      ],
+      "+.appbridge.ca": [
+        "google"
+      ],
+      "+.appbridge.io": [
+        "google"
+      ],
+      "+.appbridge.it": [
+        "google"
+      ],
+      "+.appspot.com": [
+        "google"
+      ],
+      "+.apture.com": [
+        "google"
+      ],
+      "+.area120.com": [
+        "google"
+      ],
+      "+.asp-cc.com": [
+        "google"
+      ],
+      "+.autodraw.com": [
+        "google"
+      ],
+      "+.bandpage.com": [
+        "google"
+      ],
+      "+.baselinestudy.com": [
+        "google"
+      ],
+      "+.baselinestudy.org": [
+        "google"
+      ],
+      "+.bazel.build": [
+        "google"
+      ],
+      "+.bdn.dev": [
+        "google"
+      ],
+      "+.beatthatquote.com": [
+        "google"
+      ],
+      "+.blink.org": [
+        "google"
+      ],
+      "+.blogblog.com": [
+        "google"
+      ],
+      "+.blogger.com": [
+        "google"
+      ],
+      "+.blogspot.ae": [
+        "google"
+      ],
+      "+.blogspot.al": [
+        "google"
+      ],
+      "+.blogspot.am": [
+        "google"
+      ],
+      "+.blogspot.ba": [
+        "google"
+      ],
+      "+.blogspot.be": [
+        "google"
+      ],
+      "+.blogspot.bg": [
+        "google"
+      ],
+      "+.blogspot.bj": [
+        "google"
+      ],
+      "+.blogspot.ca": [
+        "google"
+      ],
+      "+.blogspot.cf": [
+        "google"
+      ],
+      "+.blogspot.ch": [
+        "google"
+      ],
+      "+.blogspot.cl": [
+        "google"
+      ],
+      "+.blogspot.co.at": [
+        "google"
+      ],
+      "+.blogspot.co.id": [
+        "google"
+      ],
+      "+.blogspot.co.il": [
+        "google"
+      ],
+      "+.blogspot.co.ke": [
+        "google"
+      ],
+      "+.blogspot.co.nz": [
+        "google"
+      ],
+      "+.blogspot.co.uk": [
+        "google"
+      ],
+      "+.blogspot.co.za": [
+        "google"
+      ],
+      "+.blogspot.com": [
+        "google"
+      ],
+      "+.blogspot.com.ar": [
+        "google"
+      ],
+      "+.blogspot.com.au": [
+        "google"
+      ],
+      "+.blogspot.com.br": [
+        "google"
+      ],
+      "+.blogspot.com.by": [
+        "google"
+      ],
+      "+.blogspot.com.co": [
+        "google"
+      ],
+      "+.blogspot.com.cy": [
+        "google"
+      ],
+      "+.blogspot.com.ee": [
+        "google"
+      ],
+      "+.blogspot.com.eg": [
+        "google"
+      ],
+      "+.blogspot.com.es": [
+        "google"
+      ],
+      "+.blogspot.com.mt": [
+        "google"
+      ],
+      "+.blogspot.com.ng": [
+        "google"
+      ],
+      "+.blogspot.com.tr": [
+        "google"
+      ],
+      "+.blogspot.com.uy": [
+        "google"
+      ],
+      "+.blogspot.cv": [
+        "google"
+      ],
+      "+.blogspot.cz": [
+        "google"
+      ],
+      "+.blogspot.de": [
+        "google"
+      ],
+      "+.blogspot.dk": [
+        "google"
+      ],
+      "+.blogspot.fi": [
+        "google"
+      ],
+      "+.blogspot.fr": [
+        "google"
+      ],
+      "+.blogspot.gr": [
+        "google"
+      ],
+      "+.blogspot.hk": [
+        "google"
+      ],
+      "+.blogspot.hr": [
+        "google"
+      ],
+      "+.blogspot.hu": [
+        "google"
+      ],
+      "+.blogspot.ie": [
+        "google"
+      ],
+      "+.blogspot.in": [
+        "google"
+      ],
+      "+.blogspot.is": [
+        "google"
+      ],
+      "+.blogspot.it": [
+        "google"
+      ],
+      "+.blogspot.jp": [
+        "google"
+      ],
+      "+.blogspot.kr": [
+        "google"
+      ],
+      "+.blogspot.li": [
+        "google"
+      ],
+      "+.blogspot.lt": [
+        "google"
+      ],
+      "+.blogspot.lu": [
+        "google"
+      ],
+      "+.blogspot.md": [
+        "google"
+      ],
+      "+.blogspot.mk": [
+        "google"
+      ],
+      "+.blogspot.mx": [
+        "google"
+      ],
+      "+.blogspot.my": [
+        "google"
+      ],
+      "+.blogspot.nl": [
+        "google"
+      ],
+      "+.blogspot.no": [
+        "google"
+      ],
+      "+.blogspot.pe": [
+        "google"
+      ],
+      "+.blogspot.pt": [
+        "google"
+      ],
+      "+.blogspot.qa": [
+        "google"
+      ],
+      "+.blogspot.re": [
+        "google"
+      ],
+      "+.blogspot.ro": [
+        "google"
+      ],
+      "+.blogspot.rs": [
+        "google"
+      ],
+      "+.blogspot.ru": [
+        "google"
+      ],
+      "+.blogspot.se": [
+        "google"
+      ],
+      "+.blogspot.sg": [
+        "google"
+      ],
+      "+.blogspot.si": [
+        "google"
+      ],
+      "+.blogspot.sk": [
+        "google"
+      ],
+      "+.blogspot.sn": [
+        "google"
+      ],
+      "+.blogspot.td": [
+        "google"
+      ],
+      "+.blogspot.tw": [
+        "google"
+      ],
+      "+.blogspot.ug": [
+        "google"
+      ],
+      "+.blogspot.vn": [
+        "google"
+      ],
+      "+.brocaproject.com": [
+        "google"
+      ],
+      "+.brotli.org": [
+        "google"
+      ],
+      "+.bumpshare.com": [
+        "google"
+      ],
+      "+.bumptop.ca": [
+        "google"
+      ],
+      "+.bumptop.com": [
+        "google"
+      ],
+      "+.bumptop.net": [
+        "google"
+      ],
+      "+.bumptop.org": [
+        "google"
+      ],
+      "+.bumptunes.com": [
+        "google"
+      ],
+      "+.campuslondon.com": [
+        "google"
+      ],
+      "+.certificate-transparency.org": [
+        "google"
+      ],
+      "+.charlestonroadregistry.com": [
+        "google"
+      ],
+      "+.chrome": [
+        "google"
+      ],
+      "+.chrome.com": [
+        "google"
+      ],
+      "+.chromebook.com": [
+        "google"
+      ],
+      "+.chromecast.com": [
+        "google"
+      ],
+      "+.chromeos.dev": [
+        "google"
+      ],
+      "+.chromestatus.com": [
+        "google"
+      ],
+      "+.chromium.org": [
+        "google"
+      ],
+      "+.chronicle.security": [
+        "google"
+      ],
+      "+.chroniclesec.com": [
+        "google"
+      ],
+      "+.cloudburstresearch.com": [
+        "google"
+      ],
+      "+.cloudfunctions.net": [
+        "google"
+      ],
+      "+.cloudproxy.app": [
+        "google"
+      ],
+      "+.cloudrobotics.com": [
+        "google"
+      ],
+      "+.cobrasearch.com": [
+        "google"
+      ],
+      "+.codespot.com": [
+        "google"
+      ],
+      "+.conscrypt.com": [
+        "google"
+      ],
+      "+.conscrypt.org": [
+        "google"
+      ],
+      "+.cookiechoices.org": [
+        "google"
+      ],
+      "+.coova.com": [
+        "google"
+      ],
+      "+.coova.net": [
+        "google"
+      ],
+      "+.coova.org": [
+        "google"
+      ],
+      "+.crashlytics.com": [
+        "google"
+      ],
+      "+.crossmediapanel.com": [
+        "google"
+      ],
+      "+.crr.com": [
+        "google"
+      ],
+      "+.cs4hs.com": [
+        "google"
+      ],
+      "+.dart.dev": [
+        "google"
+      ],
+      "+.dartlang.org": [
+        "google"
+      ],
+      "+.dartpad.dev": [
+        "google"
+      ],
+      "+.dartsearch.net": [
+        "google"
+      ],
+      "+.dataliberation.org": [
+        "google"
+      ],
+      "+.dclk": [
+        "google"
+      ],
+      "+.debug.com": [
+        "google"
+      ],
+      "+.debugproject.com": [
+        "google"
+      ],
+      "+.deps.dev": [
+        "google"
+      ],
+      "+.deps.info": [
+        "google"
+      ],
+      "+.devsitetest.how": [
+        "google"
+      ],
+      "+.dialogflow.com": [
+        "google"
+      ],
+      "+.digitalassetlinks.org": [
+        "google"
+      ],
+      "+.docs.new": [
+        "google"
+      ],
+      "+.doubleclick-cn.net": [
+        "google"
+      ],
+      "+.doubleclick.cn": [
+        "google"
+      ],
+      "+.doubleclick.com": [
+        "google"
+      ],
+      "+.doubleclick.ne.jp": [
+        "google"
+      ],
+      "+.doubleclick.net": [
+        "google"
+      ],
+      "+.episodic.com": [
+        "google"
+      ],
+      "+.fastlane.ci": [
+        "google"
+      ],
+      "+.fastlane.tools": [
+        "google"
+      ],
+      "+.feedburner.com": [
+        "google"
+      ],
+      "+.fflick.com": [
+        "google"
+      ],
+      "+.financeleadsonline.com": [
+        "google"
+      ],
+      "+.firebase.com": [
+        "google"
+      ],
+      "+.firebase.dev": [
+        "google"
+      ],
+      "+.firebase.io": [
+        "google"
+      ],
+      "+.firebaseapp.com": [
+        "google"
+      ],
+      "+.firebaseio.com": [
+        "google"
+      ],
+      "+.fitbit.com": [
+        "google"
+      ],
+      "+.flutter.dev": [
+        "google"
+      ],
+      "+.flutterapp.com": [
+        "google"
+      ],
+      "+.foofle.com": [
+        "google"
+      ],
+      "+.froogle.com": [
+        "google"
+      ],
+      "+.fuchsia.dev": [
+        "google"
+      ],
+      "+.g-tun.com": [
+        "google"
+      ],
+      "+.g.cn": [
+        "google"
+      ],
+      "+.g.co": [
+        "google"
+      ],
+      "+.g.dev": [
+        "google"
+      ],
+      "+.g.page": [
+        "google"
+      ],
+      "+.gateway.dev": [
+        "google"
+      ],
+      "+.gbiz": [
+        "google"
+      ],
+      "+.gcr.io": [
+        "google"
+      ],
+      "+.gerritcodereview.com": [
+        "google"
+      ],
+      "+.get.app": [
+        "google"
+      ],
+      "+.get.dev": [
+        "google"
+      ],
+      "+.get.how": [
+        "google"
+      ],
+      "+.get.new": [
+        "google"
+      ],
+      "+.get.page": [
+        "google"
+      ],
+      "+.get.rsvp": [
+        "google"
+      ],
+      "+.getbumptop.com": [
+        "google"
+      ],
+      "+.ggoogle.com": [
+        "google"
+      ],
+      "+.ggpht.cn": [
+        "google"
+      ],
+      "+.ggpht.com": [
+        "google"
+      ],
+      "+.gipscorp.com": [
+        "google"
+      ],
+      "+.gkecnapps.cn": [
+        "google"
+      ],
+      "+.gle": [
+        "google"
+      ],
+      "+.globaledu.org": [
+        "google"
+      ],
+      "+.gmail": [
+        "google"
+      ],
+      "+.gmail.com": [
+        "google"
+      ],
+      "+.gmodules.com": [
+        "google"
+      ],
+      "+.go-lang.com": [
+        "google"
+      ],
+      "+.go-lang.net": [
+        "google"
+      ],
+      "+.go-lang.org": [
+        "google"
+      ],
+      "+.go.dev": [
+        "google"
+      ],
+      "+.godoc.org": [
+        "google"
+      ],
+      "+.gogle.com": [
+        "google"
+      ],
+      "+.gogole.com": [
+        "google"
+      ],
+      "+.golang.com": [
+        "google"
+      ],
+      "+.golang.net": [
+        "google"
+      ],
+      "+.golang.org": [
+        "google"
+      ],
+      "+.gonglchuangl.net": [
+        "google"
+      ],
+      "+.goo.gl": [
+        "google"
+      ],
+      "+.goog": [
+        "google"
+      ],
+      "+.googel.com": [
+        "google"
+      ],
+      "+.googil.com": [
+        "google"
+      ],
+      "+.googl.com": [
+        "google"
+      ],
+      "+.google": [
+        "google"
+      ],
+      "+.google-access.net": [
+        "google"
+      ],
+      "+.google-analytics-cn.com": [
+        "google"
+      ],
+      "+.google-analytics.com": [
+        "google"
+      ],
+      "+.google-syndication.com": [
+        "google"
+      ],
+      "+.google.ad": [
+        "google"
+      ],
+      "+.google.ae": [
+        "google"
+      ],
+      "+.google.al": [
+        "google"
+      ],
+      "+.google.am": [
+        "google"
+      ],
+      "+.google.as": [
+        "google"
+      ],
+      "+.google.at": [
+        "google"
+      ],
+      "+.google.az": [
+        "google"
+      ],
+      "+.google.ba": [
+        "google"
+      ],
+      "+.google.be": [
+        "google"
+      ],
+      "+.google.berlin": [
+        "google"
+      ],
+      "+.google.bf": [
+        "google"
+      ],
+      "+.google.bg": [
+        "google"
+      ],
+      "+.google.bi": [
+        "google"
+      ],
+      "+.google.bj": [
+        "google"
+      ],
+      "+.google.bs": [
+        "google"
+      ],
+      "+.google.bt": [
+        "google"
+      ],
+      "+.google.by": [
+        "google"
+      ],
+      "+.google.ca": [
+        "google"
+      ],
+      "+.google.cat": [
+        "google"
+      ],
+      "+.google.cd": [
+        "google"
+      ],
+      "+.google.cf": [
+        "google"
+      ],
+      "+.google.cg": [
+        "google"
+      ],
+      "+.google.ch": [
+        "google"
+      ],
+      "+.google.ci": [
+        "google"
+      ],
+      "+.google.cl": [
+        "google"
+      ],
+      "+.google.cm": [
+        "google"
+      ],
+      "+.google.cn": [
+        "google"
+      ],
+      "+.google.co": [
+        "google"
+      ],
+      "+.google.co.ao": [
+        "google"
+      ],
+      "+.google.co.bw": [
+        "google"
+      ],
+      "+.google.co.ck": [
+        "google"
+      ],
+      "+.google.co.cr": [
+        "google"
+      ],
+      "+.google.co.id": [
+        "google"
+      ],
+      "+.google.co.il": [
+        "google"
+      ],
+      "+.google.co.in": [
+        "google"
+      ],
+      "+.google.co.jp": [
+        "google"
+      ],
+      "+.google.co.ke": [
+        "google"
+      ],
+      "+.google.co.kr": [
+        "google"
+      ],
+      "+.google.co.ls": [
+        "google"
+      ],
+      "+.google.co.ma": [
+        "google"
+      ],
+      "+.google.co.mz": [
+        "google"
+      ],
+      "+.google.co.nz": [
+        "google"
+      ],
+      "+.google.co.th": [
+        "google"
+      ],
+      "+.google.co.tz": [
+        "google"
+      ],
+      "+.google.co.ug": [
+        "google"
+      ],
+      "+.google.co.uk": [
+        "google"
+      ],
+      "+.google.co.uz": [
+        "google"
+      ],
+      "+.google.co.ve": [
+        "google"
+      ],
+      "+.google.co.vi": [
+        "google"
+      ],
+      "+.google.co.za": [
+        "google"
+      ],
+      "+.google.co.zm": [
+        "google"
+      ],
+      "+.google.co.zw": [
+        "google"
+      ],
+      "+.google.com": [
+        "google"
+      ],
+      "+.google.com.af": [
+        "google"
+      ],
+      "+.google.com.ag": [
+        "google"
+      ],
+      "+.google.com.ai": [
+        "google"
+      ],
+      "+.google.com.ar": [
+        "google"
+      ],
+      "+.google.com.au": [
+        "google"
+      ],
+      "+.google.com.bd": [
+        "google"
+      ],
+      "+.google.com.bh": [
+        "google"
+      ],
+      "+.google.com.bn": [
+        "google"
+      ],
+      "+.google.com.bo": [
+        "google"
+      ],
+      "+.google.com.br": [
+        "google"
+      ],
+      "+.google.com.bz": [
+        "google"
+      ],
+      "+.google.com.co": [
+        "google"
+      ],
+      "+.google.com.cu": [
+        "google"
+      ],
+      "+.google.com.cy": [
+        "google"
+      ],
+      "+.google.com.do": [
+        "google"
+      ],
+      "+.google.com.ec": [
+        "google"
+      ],
+      "+.google.com.eg": [
+        "google"
+      ],
+      "+.google.com.et": [
+        "google"
+      ],
+      "+.google.com.fj": [
+        "google"
+      ],
+      "+.google.com.gh": [
+        "google"
+      ],
+      "+.google.com.gi": [
+        "google"
+      ],
+      "+.google.com.gt": [
+        "google"
+      ],
+      "+.google.com.hk": [
+        "google"
+      ],
+      "+.google.com.jm": [
+        "google"
+      ],
+      "+.google.com.kh": [
+        "google"
+      ],
+      "+.google.com.kw": [
+        "google"
+      ],
+      "+.google.com.lb": [
+        "google"
+      ],
+      "+.google.com.ly": [
+        "google"
+      ],
+      "+.google.com.mm": [
+        "google"
+      ],
+      "+.google.com.mt": [
+        "google"
+      ],
+      "+.google.com.mx": [
+        "google"
+      ],
+      "+.google.com.my": [
+        "google"
+      ],
+      "+.google.com.na": [
+        "google"
+      ],
+      "+.google.com.ng": [
+        "google"
+      ],
+      "+.google.com.ni": [
+        "google"
+      ],
+      "+.google.com.np": [
+        "google"
+      ],
+      "+.google.com.om": [
+        "google"
+      ],
+      "+.google.com.pa": [
+        "google"
+      ],
+      "+.google.com.pe": [
+        "google"
+      ],
+      "+.google.com.pg": [
+        "google"
+      ],
+      "+.google.com.ph": [
+        "google"
+      ],
+      "+.google.com.pk": [
+        "google"
+      ],
+      "+.google.com.pr": [
+        "google"
+      ],
+      "+.google.com.py": [
+        "google"
+      ],
+      "+.google.com.qa": [
+        "google"
+      ],
+      "+.google.com.sa": [
+        "google"
+      ],
+      "+.google.com.sb": [
+        "google"
+      ],
+      "+.google.com.sg": [
+        "google"
+      ],
+      "+.google.com.sl": [
+        "google"
+      ],
+      "+.google.com.sv": [
+        "google"
+      ],
+      "+.google.com.tj": [
+        "google"
+      ],
+      "+.google.com.tr": [
+        "google"
+      ],
+      "+.google.com.tw": [
+        "google"
+      ],
+      "+.google.com.ua": [
+        "google"
+      ],
+      "+.google.com.uy": [
+        "google"
+      ],
+      "+.google.com.vc": [
+        "google"
+      ],
+      "+.google.com.vn": [
+        "google"
+      ],
+      "+.google.cv": [
+        "google"
+      ],
+      "+.google.cz": [
+        "google"
+      ],
+      "+.google.de": [
+        "google"
+      ],
+      "+.google.dev": [
+        "google"
+      ],
+      "+.google.dj": [
+        "google"
+      ],
+      "+.google.dk": [
+        "google"
+      ],
+      "+.google.dm": [
+        "google"
+      ],
+      "+.google.dz": [
+        "google"
+      ],
+      "+.google.ee": [
+        "google"
+      ],
+      "+.google.es": [
+        "google"
+      ],
+      "+.google.fi": [
+        "google"
+      ],
+      "+.google.fm": [
+        "google"
+      ],
+      "+.google.fr": [
+        "google"
+      ],
+      "+.google.ga": [
+        "google"
+      ],
+      "+.google.ge": [
+        "google"
+      ],
+      "+.google.gg": [
+        "google"
+      ],
+      "+.google.gl": [
+        "google"
+      ],
+      "+.google.gm": [
+        "google"
+      ],
+      "+.google.gr": [
+        "google"
+      ],
+      "+.google.gy": [
+        "google"
+      ],
+      "+.google.hn": [
+        "google"
+      ],
+      "+.google.hr": [
+        "google"
+      ],
+      "+.google.ht": [
+        "google"
+      ],
+      "+.google.hu": [
+        "google"
+      ],
+      "+.google.ie": [
+        "google"
+      ],
+      "+.google.im": [
+        "google"
+      ],
+      "+.google.iq": [
+        "google"
+      ],
+      "+.google.is": [
+        "google"
+      ],
+      "+.google.it": [
+        "google"
+      ],
+      "+.google.je": [
+        "google"
+      ],
+      "+.google.jo": [
+        "google"
+      ],
+      "+.google.kg": [
+        "google"
+      ],
+      "+.google.ki": [
+        "google"
+      ],
+      "+.google.kz": [
+        "google"
+      ],
+      "+.google.la": [
+        "google"
+      ],
+      "+.google.li": [
+        "google"
+      ],
+      "+.google.lk": [
+        "google"
+      ],
+      "+.google.lt": [
+        "google"
+      ],
+      "+.google.lu": [
+        "google"
+      ],
+      "+.google.lv": [
+        "google"
+      ],
+      "+.google.md": [
+        "google"
+      ],
+      "+.google.me": [
+        "google"
+      ],
+      "+.google.mg": [
+        "google"
+      ],
+      "+.google.mk": [
+        "google"
+      ],
+      "+.google.ml": [
+        "google"
+      ],
+      "+.google.mn": [
+        "google"
+      ],
+      "+.google.ms": [
+        "google"
+      ],
+      "+.google.mu": [
+        "google"
+      ],
+      "+.google.mv": [
+        "google"
+      ],
+      "+.google.mw": [
+        "google"
+      ],
+      "+.google.ne": [
+        "google"
+      ],
+      "+.google.net": [
+        "google"
+      ],
+      "+.google.nl": [
+        "google"
+      ],
+      "+.google.no": [
+        "google"
+      ],
+      "+.google.nr": [
+        "google"
+      ],
+      "+.google.nu": [
+        "google"
+      ],
+      "+.google.org": [
+        "google"
+      ],
+      "+.google.pl": [
+        "google"
+      ],
+      "+.google.pn": [
+        "google"
+      ],
+      "+.google.ps": [
+        "google"
+      ],
+      "+.google.pt": [
+        "google"
+      ],
+      "+.google.ro": [
+        "google"
+      ],
+      "+.google.rs": [
+        "google"
+      ],
+      "+.google.ru": [
+        "google"
+      ],
+      "+.google.rw": [
+        "google"
+      ],
+      "+.google.sc": [
+        "google"
+      ],
+      "+.google.se": [
+        "google"
+      ],
+      "+.google.sh": [
+        "google"
+      ],
+      "+.google.si": [
+        "google"
+      ],
+      "+.google.sk": [
+        "google"
+      ],
+      "+.google.sm": [
+        "google"
+      ],
+      "+.google.sn": [
+        "google"
+      ],
+      "+.google.so": [
+        "google"
+      ],
+      "+.google.sr": [
+        "google"
+      ],
+      "+.google.st": [
+        "google"
+      ],
+      "+.google.td": [
+        "google"
+      ],
+      "+.google.tg": [
+        "google"
+      ],
+      "+.google.tl": [
+        "google"
+      ],
+      "+.google.tm": [
+        "google"
+      ],
+      "+.google.tn": [
+        "google"
+      ],
+      "+.google.to": [
+        "google"
+      ],
+      "+.google.tt": [
+        "google"
+      ],
+      "+.google.ventures": [
+        "google"
+      ],
+      "+.google.vg": [
+        "google"
+      ],
+      "+.google.vu": [
+        "google"
+      ],
+      "+.google.ws": [
+        "google"
+      ],
+      "+.googleacquisitionmigration.com": [
+        "google"
+      ],
+      "+.googleadapis.com": [
+        "google"
+      ],
+      "+.googleads-cn.com": [
+        "google"
+      ],
+      "+.googleads.com": [
+        "google"
+      ],
+      "+.googleadservices-cn.com": [
+        "google"
+      ],
+      "+.googleadservices.com": [
+        "google"
+      ],
+      "+.googleadsserving.cn": [
+        "google"
+      ],
+      "+.googleanalytics.com": [
+        "google"
+      ],
+      "+.googleapis.cn": [
+        "google"
+      ],
+      "+.googleapis.com": [
+        "google"
+      ],
+      "+.googleapps.com": [
+        "google"
+      ],
+      "+.googlearth.com": [
+        "google"
+      ],
+      "+.googleblog.com": [
+        "google"
+      ],
+      "+.googlebot.com": [
+        "google"
+      ],
+      "+.googlecapital.com": [
+        "google"
+      ],
+      "+.googlecert.net": [
+        "google"
+      ],
+      "+.googlecnapps.cn": [
+        "google"
+      ],
+      "+.googlecode.com": [
+        "google"
+      ],
+      "+.googlecommerce.com": [
+        "google"
+      ],
+      "+.googlecompare.co.uk": [
+        "google"
+      ],
+      "+.googledanmark.com": [
+        "google"
+      ],
+      "+.googledomains.com": [
+        "google"
+      ],
+      "+.googledrive.com": [
+        "google"
+      ],
+      "+.googlee.com": [
+        "google"
+      ],
+      "+.googleearth.com": [
+        "google"
+      ],
+      "+.googlefiber.com": [
+        "google"
+      ],
+      "+.googlefiber.net": [
+        "google"
+      ],
+      "+.googlefinland.com": [
+        "google"
+      ],
+      "+.googlemail.com": [
+        "google"
+      ],
+      "+.googlemaps.com": [
+        "google"
+      ],
+      "+.googleoptimize-cn.com": [
+        "google"
+      ],
+      "+.googleoptimize.com": [
+        "google"
+      ],
+      "+.googlepagecreator.com": [
+        "google"
+      ],
+      "+.googlephotos.com": [
+        "google"
+      ],
+      "+.googleplay.com": [
+        "google"
+      ],
+      "+.googleplus.com": [
+        "google"
+      ],
+      "+.googlesource.com": [
+        "google"
+      ],
+      "+.googlestore.com": [
+        "google"
+      ],
+      "+.googlesverige.com": [
+        "google"
+      ],
+      "+.googlesyndication-cn.com": [
+        "google"
+      ],
+      "+.googlesyndication.com": [
+        "google"
+      ],
+      "+.googletagmanager-cn.com": [
+        "google"
+      ],
+      "+.googletagmanager.com": [
+        "google"
+      ],
+      "+.googletagservices-cn.com": [
+        "google"
+      ],
+      "+.googletagservices.com": [
+        "google"
+      ],
+      "+.googletraveladservices-cn.com": [
+        "google"
+      ],
+      "+.googletraveladservices.com": [
+        "google"
+      ],
+      "+.googleusercontent.com": [
+        "google"
+      ],
+      "+.googlevads-cn.com": [
+        "google"
+      ],
+      "+.googleventures.com": [
+        "google"
+      ],
+      "+.googlevideo.com": [
+        "google"
+      ],
+      "+.googlezip.net": [
+        "google"
+      ],
+      "+.googlr.com": [
+        "google"
+      ],
+      "+.goolge.com": [
+        "google"
+      ],
+      "+.gooogle.com": [
+        "google"
+      ],
+      "+.gridaware.app": [
+        "google"
+      ],
+      "+.gsrc.io": [
+        "google"
+      ],
+      "+.gstatic.cn": [
+        "google"
+      ],
+      "+.gstatic.com": [
+        "google"
+      ],
+      "+.gstaticcnapps.cn": [
+        "google"
+      ],
+      "+.gsuite.com": [
+        "google"
+      ],
+      "+.guge": [
+        "google"
+      ],
+      "+.gvt0.com": [
+        "google"
+      ],
+      "+.gvt1-cn.com": [
+        "google"
+      ],
+      "+.gvt1.com": [
+        "google"
+      ],
+      "+.gvt2-cn.com": [
+        "google"
+      ],
+      "+.gvt2.com": [
+        "google"
+      ],
+      "+.gvt3.com": [
+        "google"
+      ],
+      "+.gvt5.com": [
+        "google"
+      ],
+      "+.gvt6.com": [
+        "google"
+      ],
+      "+.gvt7.com": [
+        "google"
+      ],
+      "+.gvt9.com": [
+        "google"
+      ],
+      "+.hangout": [
+        "google"
+      ],
+      "+.haplorrhini.com": [
+        "google"
+      ],
+      "+.hdrplusdata.org": [
+        "google"
+      ],
+      "+.hey.boo": [
+        "google"
+      ],
+      "+.hindiweb.com": [
+        "google"
+      ],
+      "+.howtogetmo.co.uk": [
+        "google"
+      ],
+      "+.html5rocks.com": [
+        "google"
+      ],
+      "+.hwgo.com": [
+        "google"
+      ],
+      "+.iam.soy": [
+        "google"
+      ],
+      "+.iamremarkable.org": [
+        "google"
+      ],
+      "+.idx.dev": [
+        "google"
+      ],
+      "+.igoogle.com": [
+        "google"
+      ],
+      "+.impermium.com": [
+        "google"
+      ],
+      "+.itasoftware.com": [
+        "google"
+      ],
+      "+.j2objc.org": [
+        "google"
+      ],
+      "+.jibemobile.com": [
+        "google"
+      ],
+      "+.kaggle.com": [
+        "google"
+      ],
+      "+.kaggle.io": [
+        "google"
+      ],
+      "+.kaggle.net": [
+        "google"
+      ],
+      "+.kaggleusercontent.com": [
+        "google"
+      ],
+      "+.keyhole.com": [
+        "google"
+      ],
+      "+.keytransparency.com": [
+        "google"
+      ],
+      "+.keytransparency.foo": [
+        "google"
+      ],
+      "+.keytransparency.org": [
+        "google"
+      ],
+      "+.lanternal.com": [
+        "google"
+      ],
+      "+.like.com": [
+        "google"
+      ],
+      "+.madewithcode.com": [
+        "google"
+      ],
+      "+.material.io": [
+        "google"
+      ],
+      "+.mdialog.com": [
+        "google"
+      ],
+      "+.meet.new": [
+        "google"
+      ],
+      "+.mfg-inspector.com": [
+        "google"
+      ],
+      "+.mobileview.page": [
+        "google"
+      ],
+      "+.moodstocks.com": [
+        "google"
+      ],
+      "+.near.by": [
+        "google"
+      ],
+      "+.nest.com": [
+        "google"
+      ],
+      "+.new.day": [
+        "google"
+      ],
+      "+.nexus": [
+        "google"
+      ],
+      "+.nomulus.foo": [
+        "google"
+      ],
+      "+.oauthz.com": [
+        "google"
+      ],
+      "+.on.here": [
+        "google"
+      ],
+      "+.on2.com": [
+        "google"
+      ],
+      "+.onefifteen.net": [
+        "google"
+      ],
+      "+.onefifteen.org": [
+        "google"
+      ],
+      "+.oneworldmanystories.com": [
+        "google"
+      ],
+      "+.opensourceinsight.dev": [
+        "google"
+      ],
+      "+.opensourceinsights.dev": [
+        "google"
+      ],
+      "+.openthread.io": [
+        "google"
+      ],
+      "+.openweave.io": [
+        "google"
+      ],
+      "+.openxla.org": [
+        "google"
+      ],
+      "+.orbitera.com": [
+        "google"
+      ],
+      "+.page.link": [
+        "google"
+      ],
+      "+.pagespeedmobilizer.com": [
+        "google"
+      ],
+      "+.pageview.mobi": [
+        "google"
+      ],
+      "+.panoramio.com": [
+        "google"
+      ],
+      "+.partylikeits1986.org": [
+        "google"
+      ],
+      "+.paxlicense.org": [
+        "google"
+      ],
+      "+.picasa.com": [
+        "google"
+      ],
+      "+.picasaweb.com": [
+        "google"
+      ],
+      "+.picasaweb.net": [
+        "google"
+      ],
+      "+.picasaweb.org": [
+        "google"
+      ],
+      "+.picnik.com": [
+        "google"
+      ],
+      "+.pittpatt.com": [
+        "google"
+      ],
+      "+.pixate.com": [
+        "google"
+      ],
+      "+.polymer-project.org": [
+        "google"
+      ],
+      "+.polymerproject.org": [
+        "google"
+      ],
+      "+.postini.com": [
+        "google"
+      ],
+      "+.privacysandbox.com": [
+        "google"
+      ],
+      "+.projectara.com": [
+        "google"
+      ],
+      "+.projectbaseline.com": [
+        "google"
+      ],
+      "+.pub.dev": [
+        "google"
+      ],
+      "+.publishproxy.com": [
+        "google"
+      ],
+      "+.questvisual.com": [
+        "google"
+      ],
+      "+.quickoffice.com": [
+        "google"
+      ],
+      "+.quiksee.com": [
+        "google"
+      ],
+      "+.revolv.com": [
+        "google"
+      ],
+      "+.ridepenguin.com": [
+        "google"
+      ],
+      "+.run.app": [
+        "google"
+      ],
+      "+.savethedate.foo": [
+        "google"
+      ],
+      "+.saynow.com": [
+        "google"
+      ],
+      "+.schemer.com": [
+        "google"
+      ],
+      "+.screenwisetrends.com": [
+        "google"
+      ],
+      "+.screenwisetrendspanel.com": [
+        "google"
+      ],
+      "+.sheets.new": [
+        "google"
+      ],
+      "+.slides.new": [
+        "google"
+      ],
+      "+.snapseed.com": [
+        "google"
+      ],
+      "+.solveforx.com": [
+        "google"
+      ],
+      "+.stadia.dev": [
+        "google"
+      ],
+      "+.stcroixmosquito.com": [
+        "google"
+      ],
+      "+.stcroixmosquitoproject.com": [
+        "google"
+      ],
+      "+.studywatchbyverily.com": [
+        "google"
+      ],
+      "+.studywatchbyverily.org": [
+        "google"
+      ],
+      "+.stxmosquito.com": [
+        "google"
+      ],
+      "+.stxmosquitoproject.com": [
+        "google"
+      ],
+      "+.stxmosquitoproject.net": [
+        "google"
+      ],
+      "+.stxmosquitoproject.org": [
+        "google"
+      ],
+      "+.synergyse.com": [
+        "google"
+      ],
+      "+.tenor.com": [
+        "google"
+      ],
+      "+.tensorflow.org": [
+        "google"
+      ],
+      "+.tfhub.dev": [
+        "google"
+      ],
+      "+.thecleversense.com": [
+        "google"
+      ],
+      "+.thegooglestore.com": [
+        "google"
+      ],
+      "+.thinkquarterly.co.uk": [
+        "google"
+      ],
+      "+.thinkquarterly.com": [
+        "google"
+      ],
+      "+.thinkwithgoogle.com": [
+        "google"
+      ],
+      "+.tiltbrush.com": [
+        "google"
+      ],
+      "+.txcloud.net": [
+        "google"
+      ],
+      "+.txvia.com": [
+        "google"
+      ],
+      "+.unfiltered.news": [
+        "google"
+      ],
+      "+.urchin.com": [
+        "google"
+      ],
+      "+.useplannr.com": [
+        "google"
+      ],
+      "+.usvimosquito.com": [
+        "google"
+      ],
+      "+.usvimosquitoproject.com": [
+        "google"
+      ],
+      "+.v8.dev": [
+        "google"
+      ],
+      "+.v8project.org": [
+        "google"
+      ],
+      "+.velostrata.com": [
+        "google"
+      ],
+      "+.verilylifesciences.com": [
+        "google"
+      ],
+      "+.verilystudyhub.com": [
+        "google"
+      ],
+      "+.verilystudywatch.com": [
+        "google"
+      ],
+      "+.verilystudywatch.org": [
+        "google"
+      ],
+      "+.wallet.com": [
+        "google"
+      ],
+      "+.waze.com": [
+        "google"
+      ],
+      "+.web.app": [
+        "google"
+      ],
+      "+.web.dev": [
+        "google"
+      ],
+      "+.webappfieldguide.com": [
+        "google"
+      ],
+      "+.webmproject.org": [
+        "google"
+      ],
+      "+.webpkgcache.com": [
+        "google"
+      ],
+      "+.webrtc.org": [
+        "google"
+      ],
+      "+.weltweitwachsen.de": [
+        "google"
+      ],
+      "+.whatbrowser.org": [
+        "google"
+      ],
+      "+.whats.new": [
+        "google"
+      ],
+      "+.widevine.com": [
+        "google"
+      ],
+      "+.withgoogle.com": [
+        "google"
+      ],
+      "+.withyoutube.com": [
+        "google"
+      ],
+      "+.womenwill.com": [
+        "google"
+      ],
+      "+.womenwill.com.br": [
+        "google"
+      ],
+      "+.womenwill.id": [
+        "google"
+      ],
+      "+.womenwill.in": [
+        "google"
+      ],
+      "+.womenwill.mx": [
+        "google"
+      ],
+      "+.x.company": [
+        "google"
+      ],
+      "+.x.team": [
+        "google"
+      ],
+      "+.xn--9kr7l.com": [
+        "google"
+      ],
+      "+.xn--9trs65b.com": [
+        "google"
+      ],
+      "+.xn--flw351e": [
+        "google"
+      ],
+      "+.xn--flw351e.com": [
+        "google"
+      ],
+      "+.xn--ggle-55da.com": [
+        "google"
+      ],
+      "+.xn--gogl-0nd52e.com": [
+        "google"
+      ],
+      "+.xn--gogl-1nd42e.com": [
+        "google"
+      ],
+      "+.xn--ngstr-lra8j.com": [
+        "google"
+      ],
+      "+.xn--p8j9a0d9c9a.xn--q9jyb4c": [
+        "google"
+      ],
+      "+.xn--qcka1pmc": [
+        "google"
+      ],
+      "+.xplr.co": [
+        "google"
+      ],
+      "+.youtu.be": [
+        "google"
+      ],
+      "+.youtube": [
+        "google"
+      ],
+      "+.youtube-3rd-party.com": [
+        "google"
+      ],
+      "+.youtube-nocookie.com": [
+        "google"
+      ],
+      "+.youtube.ae": [
+        "google"
+      ],
+      "+.youtube.al": [
+        "google"
+      ],
+      "+.youtube.am": [
+        "google"
+      ],
+      "+.youtube.at": [
+        "google"
+      ],
+      "+.youtube.az": [
+        "google"
+      ],
+      "+.youtube.ba": [
+        "google"
+      ],
+      "+.youtube.be": [
+        "google"
+      ],
+      "+.youtube.bg": [
+        "google"
+      ],
+      "+.youtube.bh": [
+        "google"
+      ],
+      "+.youtube.bo": [
+        "google"
+      ],
+      "+.youtube.by": [
+        "google"
+      ],
+      "+.youtube.ca": [
+        "google"
+      ],
+      "+.youtube.cat": [
+        "google"
+      ],
+      "+.youtube.ch": [
+        "google"
+      ],
+      "+.youtube.cl": [
+        "google"
+      ],
+      "+.youtube.co": [
+        "google"
+      ],
+      "+.youtube.co.ae": [
+        "google"
+      ],
+      "+.youtube.co.at": [
+        "google"
+      ],
+      "+.youtube.co.cr": [
+        "google"
+      ],
+      "+.youtube.co.hu": [
+        "google"
+      ],
+      "+.youtube.co.id": [
+        "google"
+      ],
+      "+.youtube.co.il": [
+        "google"
+      ],
+      "+.youtube.co.in": [
+        "google"
+      ],
+      "+.youtube.co.jp": [
+        "google"
+      ],
+      "+.youtube.co.ke": [
+        "google"
+      ],
+      "+.youtube.co.kr": [
+        "google"
+      ],
+      "+.youtube.co.ma": [
+        "google"
+      ],
+      "+.youtube.co.nz": [
+        "google"
+      ],
+      "+.youtube.co.th": [
+        "google"
+      ],
+      "+.youtube.co.tz": [
+        "google"
+      ],
+      "+.youtube.co.ug": [
+        "google"
+      ],
+      "+.youtube.co.uk": [
+        "google"
+      ],
+      "+.youtube.co.ve": [
+        "google"
+      ],
+      "+.youtube.co.za": [
+        "google"
+      ],
+      "+.youtube.co.zw": [
+        "google"
+      ],
+      "+.youtube.com": [
+        "google"
+      ],
+      "+.youtube.com.ar": [
+        "google"
+      ],
+      "+.youtube.com.au": [
+        "google"
+      ],
+      "+.youtube.com.az": [
+        "google"
+      ],
+      "+.youtube.com.bd": [
+        "google"
+      ],
+      "+.youtube.com.bh": [
+        "google"
+      ],
+      "+.youtube.com.bo": [
+        "google"
+      ],
+      "+.youtube.com.br": [
+        "google"
+      ],
+      "+.youtube.com.by": [
+        "google"
+      ],
+      "+.youtube.com.co": [
+        "google"
+      ],
+      "+.youtube.com.do": [
+        "google"
+      ],
+      "+.youtube.com.ec": [
+        "google"
+      ],
+      "+.youtube.com.ee": [
+        "google"
+      ],
+      "+.youtube.com.eg": [
+        "google"
+      ],
+      "+.youtube.com.es": [
+        "google"
+      ],
+      "+.youtube.com.gh": [
+        "google"
+      ],
+      "+.youtube.com.gr": [
+        "google"
+      ],
+      "+.youtube.com.gt": [
+        "google"
+      ],
+      "+.youtube.com.hk": [
+        "google"
+      ],
+      "+.youtube.com.hn": [
+        "google"
+      ],
+      "+.youtube.com.hr": [
+        "google"
+      ],
+      "+.youtube.com.jm": [
+        "google"
+      ],
+      "+.youtube.com.jo": [
+        "google"
+      ],
+      "+.youtube.com.kw": [
+        "google"
+      ],
+      "+.youtube.com.lb": [
+        "google"
+      ],
+      "+.youtube.com.lv": [
+        "google"
+      ],
+      "+.youtube.com.ly": [
+        "google"
+      ],
+      "+.youtube.com.mk": [
+        "google"
+      ],
+      "+.youtube.com.mt": [
+        "google"
+      ],
+      "+.youtube.com.mx": [
+        "google"
+      ],
+      "+.youtube.com.my": [
+        "google"
+      ],
+      "+.youtube.com.ng": [
+        "google"
+      ],
+      "+.youtube.com.ni": [
+        "google"
+      ],
+      "+.youtube.com.om": [
+        "google"
+      ],
+      "+.youtube.com.pa": [
+        "google"
+      ],
+      "+.youtube.com.pe": [
+        "google"
+      ],
+      "+.youtube.com.ph": [
+        "google"
+      ],
+      "+.youtube.com.pk": [
+        "google"
+      ],
+      "+.youtube.com.pt": [
+        "google"
+      ],
+      "+.youtube.com.py": [
+        "google"
+      ],
+      "+.youtube.com.qa": [
+        "google"
+      ],
+      "+.youtube.com.ro": [
+        "google"
+      ],
+      "+.youtube.com.sa": [
+        "google"
+      ],
+      "+.youtube.com.sg": [
+        "google"
+      ],
+      "+.youtube.com.sv": [
+        "google"
+      ],
+      "+.youtube.com.tn": [
+        "google"
+      ],
+      "+.youtube.com.tr": [
+        "google"
+      ],
+      "+.youtube.com.tw": [
+        "google"
+      ],
+      "+.youtube.com.ua": [
+        "google"
+      ],
+      "+.youtube.com.uy": [
+        "google"
+      ],
+      "+.youtube.com.ve": [
+        "google"
+      ],
+      "+.youtube.cr": [
+        "google"
+      ],
+      "+.youtube.cz": [
+        "google"
+      ],
+      "+.youtube.de": [
+        "google"
+      ],
+      "+.youtube.dk": [
+        "google"
+      ],
+      "+.youtube.ee": [
+        "google"
+      ],
+      "+.youtube.es": [
+        "google"
+      ],
+      "+.youtube.fi": [
+        "google"
+      ],
+      "+.youtube.fr": [
+        "google"
+      ],
+      "+.youtube.ge": [
+        "google"
+      ],
+      "+.youtube.gr": [
+        "google"
+      ],
+      "+.youtube.gt": [
+        "google"
+      ],
+      "+.youtube.hk": [
+        "google"
+      ],
+      "+.youtube.hr": [
+        "google"
+      ],
+      "+.youtube.hu": [
+        "google"
+      ],
+      "+.youtube.ie": [
+        "google"
+      ],
+      "+.youtube.in": [
+        "google"
+      ],
+      "+.youtube.iq": [
+        "google"
+      ],
+      "+.youtube.is": [
+        "google"
+      ],
+      "+.youtube.it": [
+        "google"
+      ],
+      "+.youtube.jo": [
+        "google"
+      ],
+      "+.youtube.jp": [
+        "google"
+      ],
+      "+.youtube.kr": [
+        "google"
+      ],
+      "+.youtube.kz": [
+        "google"
+      ],
+      "+.youtube.la": [
+        "google"
+      ],
+      "+.youtube.lk": [
+        "google"
+      ],
+      "+.youtube.lt": [
+        "google"
+      ],
+      "+.youtube.lu": [
+        "google"
+      ],
+      "+.youtube.lv": [
+        "google"
+      ],
+      "+.youtube.ly": [
+        "google"
+      ],
+      "+.youtube.ma": [
+        "google"
+      ],
+      "+.youtube.md": [
+        "google"
+      ],
+      "+.youtube.me": [
+        "google"
+      ],
+      "+.youtube.mk": [
+        "google"
+      ],
+      "+.youtube.mn": [
+        "google"
+      ],
+      "+.youtube.mx": [
+        "google"
+      ],
+      "+.youtube.my": [
+        "google"
+      ],
+      "+.youtube.ng": [
+        "google"
+      ],
+      "+.youtube.ni": [
+        "google"
+      ],
+      "+.youtube.nl": [
+        "google"
+      ],
+      "+.youtube.no": [
+        "google"
+      ],
+      "+.youtube.pa": [
+        "google"
+      ],
+      "+.youtube.pe": [
+        "google"
+      ],
+      "+.youtube.ph": [
+        "google"
+      ],
+      "+.youtube.pk": [
+        "google"
+      ],
+      "+.youtube.pl": [
+        "google"
+      ],
+      "+.youtube.pr": [
+        "google"
+      ],
+      "+.youtube.pt": [
+        "google"
+      ],
+      "+.youtube.qa": [
+        "google"
+      ],
+      "+.youtube.ro": [
+        "google"
+      ],
+      "+.youtube.rs": [
+        "google"
+      ],
+      "+.youtube.ru": [
+        "google"
+      ],
+      "+.youtube.sa": [
+        "google"
+      ],
+      "+.youtube.se": [
+        "google"
+      ],
+      "+.youtube.sg": [
+        "google"
+      ],
+      "+.youtube.si": [
+        "google"
+      ],
+      "+.youtube.sk": [
+        "google"
+      ],
+      "+.youtube.sn": [
+        "google"
+      ],
+      "+.youtube.soy": [
+        "google"
+      ],
+      "+.youtube.sv": [
+        "google"
+      ],
+      "+.youtube.tn": [
+        "google"
+      ],
+      "+.youtube.tv": [
+        "google"
+      ],
+      "+.youtube.ua": [
+        "google"
+      ],
+      "+.youtube.ug": [
+        "google"
+      ],
+      "+.youtube.uy": [
+        "google"
+      ],
+      "+.youtube.vn": [
+        "google"
+      ],
+      "+.youtubeeducation.com": [
+        "google"
+      ],
+      "+.youtubefanfest.com": [
+        "google"
+      ],
+      "+.youtubegaming.com": [
+        "google"
+      ],
+      "+.youtubego.co.id": [
+        "google"
+      ],
+      "+.youtubego.co.in": [
+        "google"
+      ],
+      "+.youtubego.com": [
+        "google"
+      ],
+      "+.youtubego.com.br": [
+        "google"
+      ],
+      "+.youtubego.id": [
+        "google"
+      ],
+      "+.youtubego.in": [
+        "google"
+      ],
+      "+.youtubekids.com": [
+        "google"
+      ],
+      "+.youtubemobilesupport.com": [
+        "google"
+      ],
+      "+.yt.be": [
+        "google"
+      ],
+      "+.ytimg.com": [
+        "google"
+      ],
+      "+.zukunftswerkstatt.de": [
+        "google"
+      ],
+      "apps5.oingo.com": [
+        "google"
+      ],
+      "avail.googleflights.net": [
+        "google"
+      ],
+      "clickserve.cc-dt.com": [
+        "google"
+      ],
+      "dartsearch-cn.net": [
+        "google"
+      ],
+      "gongyichuangyi.net": [
+        "google"
+      ],
+      "google-ohttp-relay-safebrowsing.fastly-edge.com": [
+        "google"
+      ],
+      "googleapis-cn.com": [
+        "google"
+      ],
+      "googleapps-cn.com": [
+        "google"
+      ],
+      "googleflights-cn.net": [
+        "google"
+      ],
+      "gstatic-cn.com": [
+        "google"
+      ],
+      "gtm.oasisfeng.com": [
+        "google"
+      ],
+      "qiao-cn.com": [
+        "google"
+      ],
+      "qpx.googleflights.net": [
+        "google"
+      ],
+      "recaptcha-cn.net": [
+        "google"
+      ],
+      "recaptcha.net": [
+        "google"
+      ],
+      "www.destinationurl.com": [
+        "google"
+      ],
+      "www.pxcc.com": [
+        "google"
+      ],
+      "www.recaptcha-cn.net": [
+        "google"
+      ],
+      "www.recaptcha.net": [
+        "google"
+      ]
+    },
+    "openai": {
+      "+.chat.com": [
+        "openai"
+      ],
+      "+.chatgpt.com": [
+        "openai",
+        "rules/openai_domains.txt"
+      ],
+      "+.chatgpt.livekit.cloud": [
+        "openai"
+      ],
+      "+.chatgpt.site": [
+        "openai"
+      ],
+      "+.crixet.com": [
+        "openai"
+      ],
+      "+.host.livekit.cloud": [
+        "openai"
+      ],
+      "+.oaistatic.com": [
+        "openai",
+        "rules/openai_domains.txt"
+      ],
+      "+.oaistatsig.com": [
+        "openai"
+      ],
+      "+.oaiusercontent.com": [
+        "openai",
+        "rules/openai_domains.txt"
+      ],
+      "+.openai.com": [
+        "openai",
+        "rules/openai_domains.txt"
+      ],
+      "+.openai.com.cdn.cloudflare.net": [
+        "openai"
+      ],
+      "+.openai.org": [
+        "openai"
+      ],
+      "+.openaifoundation.org": [
+        "openai"
+      ],
+      "+.openaimerge.com": [
+        "openai"
+      ],
+      "+.searchgpt.com": [
+        "openai"
+      ],
+      "+.sora.com": [
+        "openai",
+        "rules/openai_domains.txt"
+      ],
+      "+.turn.livekit.cloud": [
+        "openai"
+      ],
+      "browser-intake-datadoghq.com": [
+        "openai"
+      ],
+      "o207216.ingest.sentry.io": [
+        "openai"
+      ],
+      "o207216.ingest.us.sentry.io": [
+        "openai"
+      ],
+      "o33249.ingest.sentry.io": [
+        "openai"
+      ],
+      "o33249.ingest.us.sentry.io": [
+        "openai"
+      ],
+      "openai.qualtrics.com": [
+        "openai"
+      ],
+      "openaiapi-site.azureedge.net": [
+        "openai"
+      ],
+      "openaiassets.blob.core.windows.net": [
+        "openai"
+      ],
+      "openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net": [
+        "openai"
+      ],
+      "openaicom.imgix.net": [
+        "openai"
+      ],
+      "openaicomproductionae4b.blob.core.windows.net": [
+        "openai"
+      ],
+      "production-openaicom-storage.azureedge.net": [
+        "openai"
+      ]
+    },
+    "openai-apps": {
+      "package:com.openai.chatgpt": [
+        "rules/openai_apps.txt"
+      ],
+      "process:ChatGPT": [
+        "rules/openai_apps.txt"
+      ],
+      "process:ChatGPT.exe": [
+        "rules/openai_apps.txt"
+      ]
+    },
+    "telegram": {
+      "+.cdn-telegram.org": [
+        "telegram"
+      ],
+      "+.comments.app": [
+        "telegram"
+      ],
+      "+.contest.com": [
+        "telegram"
+      ],
+      "+.fragment.com": [
+        "telegram"
+      ],
+      "+.graph.org": [
+        "telegram"
+      ],
+      "+.quiz.directory": [
+        "telegram"
+      ],
+      "+.t.me": [
+        "telegram"
+      ],
+      "+.tdesktop.com": [
+        "telegram"
+      ],
+      "+.telega.one": [
+        "telegram"
+      ],
+      "+.telegra.ph": [
+        "telegram"
+      ],
+      "+.telegram-cdn.org": [
+        "telegram"
+      ],
+      "+.telegram.dog": [
+        "telegram"
+      ],
+      "+.telegram.me": [
+        "telegram"
+      ],
+      "+.telegram.org": [
+        "telegram"
+      ],
+      "+.telegram.space": [
+        "telegram"
+      ],
+      "+.telesco.pe": [
+        "telegram"
+      ],
+      "+.tg.dev": [
+        "telegram"
+      ],
+      "+.ton.org": [
+        "telegram"
+      ],
+      "+.toncenter.com": [
+        "telegram"
+      ],
+      "+.tx.me": [
+        "telegram"
+      ],
+      "+.usercontent.dev": [
+        "telegram"
+      ]
+    },
+    "x": {
+      "+.ads-twitter.com": [
+        "twitter"
+      ],
+      "+.cms-twdigitalassets.com": [
+        "twitter"
+      ],
+      "+.periscope.tv": [
+        "twitter"
+      ],
+      "+.pscp.tv": [
+        "twitter"
+      ],
+      "+.t.co": [
+        "twitter"
+      ],
+      "+.tellapart.com": [
+        "twitter"
+      ],
+      "+.tweetdeck.com": [
+        "twitter"
+      ],
+      "+.twimg.com": [
+        "twitter"
+      ],
+      "+.twitpic.com": [
+        "twitter"
+      ],
+      "+.twitter.biz": [
+        "twitter"
+      ],
+      "+.twitter.com": [
+        "twitter"
+      ],
+      "+.twitter.jp": [
+        "twitter"
+      ],
+      "+.twitter.map.fastly.net": [
+        "twitter"
+      ],
+      "+.twittercommunity.com": [
+        "twitter"
+      ],
+      "+.twitterflightschool.com": [
+        "twitter"
+      ],
+      "+.twitterinc.com": [
+        "twitter"
+      ],
+      "+.twitteroauth.com": [
+        "twitter"
+      ],
+      "+.twitterstat.us": [
+        "twitter"
+      ],
+      "+.twtrdns.net": [
+        "twitter"
+      ],
+      "+.twttr.com": [
+        "twitter"
+      ],
+      "+.twttr.net": [
+        "twitter"
+      ],
+      "+.twvid.com": [
+        "twitter"
+      ],
+      "+.vine.co": [
+        "twitter"
+      ],
+      "+.x.com": [
+        "twitter"
+      ]
+    }
+  }
+}

@@ -1,132 +1,33 @@
-# 规则集变更报告 (2026-12-25 05:10 UTC)
+# 规则集更新 · 2026-12-27T20:43:10+00:00
 
-- `google-ai`: 新增 0 条, 移除 2 条
-- `openai`: 新增 0 条, 移除 2 条
-- `google-other`: 新增 0 条, 移除 117 条
-- `google-drive`: 新增 0 条, 移除 0 条
-- `github`: 新增 0 条, 移除 4 条
-- `x`: 新增 0 条, 移除 0 条
-- `telegram`: 新增 0 条, 移除 0 条
-- `google-ai-apps`: 新增 1 条, 移除 0 条
-- `openai-apps`: 新增 0 条, 移除 0 条
-- 自动分析从 Google 上游新识别的 AI 域名: 0 条
+[MetaCubeX 快照 a8dc064e0488](https://github.com/MetaCubeX/meta-rules-dat/tree/a8dc064e04882da27e3fd19c22c4f9498b235c66)
 
-## google-ai 移除 (2)
-- `aistudio.google.com`
-- `gemini.google.com`
+订阅文件变更 0 个，当前待审 3 条。
+下载重试 0 次。
 
-## openai 移除 (2)
-- `auth0.openai.com`
-- `cdn.oaistatic.com`
+本次订阅内容无变化。
 
-## google-other 移除 (117)
-- `+.ads.youtube.com`
-- `+.adservice.google.com`
-- `+.adtrafficquality.google`
-- `+.analytics-alv.google.com`
-- `+.fcmatch.google.com`
-- `+.googleadapis.l.google.com`
-- `+.mail-ads.google.com`
-- `+.marketingplatform.google.com`
-- `+.mobileads.google.com`
-- `+.pagead.l.google.com`
-- `+.partnerad.l.google.com`
-- `2mdn-cn.net`
-- `2mdn.net`
-- `admob-cn.com`
-- `adservice.google.com`
-- `alt1-mtalk.google.com`
-- `alt2-mtalk.google.com`
-- `alt3-mtalk.google.com`
-- `alt4-mtalk.google.com`
-- `alt5-mtalk.google.com`
-- `alt6-mtalk.google.com`
-- `analytics.google.com`
-- `app-analytics-services.com`
-- `app-measurement-cn.com`
-- `app-measurement.com`
-- `beacons.gcp.gvt2.com`
-- `beacons.gvt2.com`
-- `beacons2.gvt2.com`
-- `beacons3.gvt2.com`
-- `c.admob.com`
-- `c.android.clients.google.com`
-- `c.pki.goog`
-- `cache-management-prod.google.com`
-- `cache.pack.google.com`
-- `checkin.gstatic.com`
-- `clickserve.dartsearch.net`
-- `clickserver.googleads.com`
-- `clientservices.googleapis.com`
-- `cn.widevine.com`
-- `connectivitycheck.gstatic.com`
-- `crashlyticsreports-pa.googleapis.com`
-- `crl.pki.goog`
-- `crls.pki.goog`
-- `csi.gstatic.com`
-- `dg-meta.video.google.com`
-- `dl.google.com`
-- `dl.l.google.com`
-- `doubleclick-cn.net`
-- `doubleclick.net`
-- `download.mlcc.google.com`
-- `download.tensorflow.google.com`
-- `firebase-settings.crashlytics.com`
-- `firebaselogging-pa.googleapis.com`
-- `firebaselogging.googleapis.com`
-- `fontfiles.googleapis.com`
-- `fonts.googleapis.com`
-- `fonts.gstatic.com`
-- `g0.gstatic.com`
-- `g1.gstatic.com`
-- `g2.gstatic.com`
-- `g3.gstatic.com`
-- `gonglchuangl.net`
-- `google-analytics-cn.com`
-- `google-analytics.com`
-- `googleadservices-cn.com`
-- `googleadservices.com`
-- `googleanalytics.com`
-- `googleoptimize-cn.com`
-- `googleoptimize.com`
-- `googlesyndication-cn.com`
-- `googlesyndication.com`
-- `googletagmanager-cn.com`
-- `googletagmanager.com`
-- `googletagservices-cn.com`
-- `googletagservices.com`
-- `googletraveladservices-cn.com`
-- `googletraveladservices.com`
-- `googlevads-cn.com`
-- `gstaticadssl.l.google.com`
-- `i.pki.goog`
-- `imasdk.googleapis.com`
-- `mtalk.google.com`
-- `o.pki.goog`
-- `ocsp.pki.goog`
-- `pagead-googlehosted.l.google.com`
-- `performanceparameters.googleapis.com`
-- `pki-goog.l.google.com`
-- `prod-controlbe.floonet.goog`
-- `prod-databe.floonet.goog`
-- `prod.databe.floonet.goog`
-- `redirector.bdn.dev`
-- `redirector.c.chat.google.com`
-- `redirector.c.mail.google.com`
-- `redirector.c.pack.google.com`
-- `redirector.c.play.google.com`
-- `redirector.c.youtubeeducation.com`
-- `redirector.gcpcdn.gvt1.com`
-- `redirector.gvt1.com`
-- `redirector.offline-maps.gvt1.com`
-- `redirector.snap.gvt1.com`
-- ...其余 17 条略
+## 各组来源
 
-## github 移除 (4)
-- `+.cafe.github.com`
-- `+.collector.github.com`
-- `copilot-telemetry-service.githubusercontent.com`
-- `copilot-telemetry.githubusercontent.com`
+同一条规则可有多个来源。
 
-## google-ai-apps 新增 (1)
-- `PROCESS-NAME,com.google.android.apps.labs.language.tailwind`
+- github · github × 60
+- google-ai · google-deepmind × 61 / rules/google_ai_domains.txt × 17
+- google-ai-apps · rules/google_ai_apps.txt × 7
+- google-drive · rules/google_drive_domains.txt × 16
+- google-other · google × 847
+- openai · openai × 29 / rules/openai_domains.txt × 5
+- openai-apps · rules/openai_apps.txt × 3
+- telegram · telegram × 21
+- x · twitter × 24
+
+## 变化明细
+
+### 待审候选 · 新增（3）
+
+- `dialogflow.googleapis.com` · discovery / dialogflow
+- `discoveryengine.googleapis.com` · discovery / discoveryengine
+- `ml.googleapis.com` · discovery / ml
+
+
+候选不会参与分流。人工确认后加入 rules/google_ai_domains.txt，或加入 rules/ignore_candidates.txt 忽略。
