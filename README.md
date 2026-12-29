@@ -1,105 +1,119 @@
 # ai-google-ruleset
 
-Automatically generated Mihomo (`.mrs` / `.yaml`) and sing-box (`.srs` / `.json`) rulesets that separate Google AI / OpenAI (including Google login authentication) from other Google services, with standalone rulesets for desktop processes and Android package names.
+Route Google AI, OpenAI and Google Drive independently in **Mihomo** and **sing-box**. Keep Gmail and other Google services on their usual route, with optional rules for desktop apps, Android packages, GitHub, X and Telegram.
 
-## Ruleset Overview
+[Subscription links](#subscription-paths) · [Configuration examples](#minimal-integration-examples) · [Latest changes](dist/latest_diff.md) · [Build history](https://github.com/abirvepete/ai-google-ruleset/actions/workflows/build.yml)
 
-- **google-ai**: Pure domain ruleset containing Google AI (`google-deepmind` plus supplemental Antigravity / AI Studio / Gemini domains) and Google login authentication domains (`accounts.google.com`, `oauth2.googleapis.com`, etc.), compatible with `.mrs` and DNS rules.
-- **openai**: Pure domain ruleset containing OpenAI / ChatGPT domains (`openai`), compatible with `.mrs` and DNS rules.
-- **google-ai-apps**: Standalone process and package ruleset containing Google AI desktop application process names and Android package names.
-- **openai-apps**: Standalone process and package ruleset containing OpenAI / ChatGPT desktop application process names and Android package names. Note: `ChatGPT.exe` is also the process name for Codex in some Windows installations, so this ruleset will also route that process's traffic to the OpenAI group.
-- **google-other**: Pure domain ruleset containing the remaining regular Google services after excluding domains and suffixes already included in `google-ai` from the `google` ruleset.
-- **google-drive**: Domain rules for Drive, Docs, Sheets, Slides, their APIs, and Drive download and export hosts. The list uses [Google Workspace's firewall documentation](https://knowledge.workspace.google.com/admin/drive/drive-and-sites-firewall-and-proxy-settings) and deliberately keeps shared services such as Google sign-in and general Google storage with their existing policies.
-- **github**, **x**, and **telegram**: Optional domain rulesets from MetaCubeX, including GitHub's raw files and release assets, X's media CDN and short links, and Telegram's websites and CDN. The upstream GitHub list also covers GitHub Copilot and npm. Telegram clients that connect by IP need a separate Telegram IP ruleset.
+<details>
+<summary>中文说明</summary>
+
+## 如何订阅
+
+这套规则可以让 Gemini、ChatGPT、Google Drive 和 Gmail 分别走不同的出口。已有订阅地址保持不变。首次配置时，按以下步骤操作。
+
+1. 在[订阅表](#subscription-paths)中找到需要的规则，复制对应格式的链接地址。Mihomo 域名组推荐 **MRS**，应用组使用 **YAML** 并设置 `behavior: classical`。sing-box 推荐 **SRS**，也提供可读的 JSON。
+2. 展开下方的 [Mihomo](#mihomo-minimal-configuration) 或 [sing-box](#sing-box-minimal-configuration) 示例，合并到已有配置。将 `Google Drive`、`AI`、`OpenAI` 和 `Google` 替换为实际策略组或出站名称，DNS 中的引用也要同步修改。
+3. DNS 只使用域名组。按域名优先分流时，先匹配 `google-drive`、`google-ai` 和 `openai`，再匹配 `google-other`，最后用 `google-ai-apps` 和 `openai-apps` 匹配桌面进程或 Android 包名。若希望同一应用始终走同一个出口，可参考[独立中文版的应用优先示例](.README.zh-CN.md#最小接入示例)。
+
+## 哪些请求会走同一个出口
+
+- `google-ai` 包括 Gemini、AI Studio、Antigravity、NotebookLM 和共享登录域名。Gmail 页面可走 `google-other`，但访问 `accounts.google.com` 登录时仍走 `google-ai`。
+- `google-drive` 包括文档编辑、下载和导出。无需单独分流时，可让 Drive 沿用一般 Google 服务的出口。
+- `openai` 覆盖 OpenAI 和 ChatGPT。部分 Windows 安装中的 Codex 也使用 `ChatGPT.exe`，可能命中相同的应用规则。
+- 可选的 `github` 包含 Copilot 和 npm，`x` 包含媒体域名和短链接。`telegram` 覆盖网站和 CDN，直接连接 IP 的客户端还需单独的 IP 规则。
+
+## 更新与审核
+
+每天 UTC 04:00（北京时间 12:00）检查上游。构建校验通过后，只有内容变化才会提交。[待审域名](dist/auto_discovered_ai.txt)中的关键词命中不会自动加入 AI 分流。查看[来源和命中理由](dist/sources.json)后，可将确认的主机加入[正式清单](rules/google_ai_domains.txt)，将误报加入[忽略清单](rules/ignore_candidates.txt)。普通主机名只匹配自身，`+.` 前缀同时匹配子域。
+
+[变更报告](dist/latest_diff.md)区分覆盖变化与去重。主线通过 Issue 通知更新和构建故障，也支持可选 SMTP 通知。详见[中文维护与故障处理](.README.zh-CN.md#维护与故障处理)。
+
+</details>
 
 ## Subscription Paths
 
-### Mihomo (`.mrs` / `.yaml`)
+Copy a file link from the table into your client. Each link follows the latest published file on `main`.
 
-- `dist/mihomo/google-ai.mrs` (`behavior: domain`, pure domains, recommended)
-- `dist/mihomo/google-ai.yaml`
-- `dist/mihomo/openai.mrs` (`behavior: domain`, pure domains, recommended)
-- `dist/mihomo/openai.yaml`
-- `dist/mihomo/google-ai-apps.yaml` (`behavior: classical`, Google AI desktop processes + Android packages)
-- `dist/mihomo/openai-apps.yaml` (`behavior: classical`, OpenAI desktop processes + Android packages)
-- `dist/mihomo/google-other.mrs` (`behavior: domain`, other regular Google services)
-- `dist/mihomo/google-other.yaml`
-- Use `dist/mihomo/{google-drive,github,x,telegram}.mrs` with `behavior: domain`. The same names are also available with a `.yaml` extension.
+| Rule set | Coverage | Mihomo | sing-box |
+| --- | --- | --- | --- |
+| `google-drive` | Drive, Docs, Sheets, Slides, downloads and exports | [MRS](https://raw.githubusercontent.com/abirvepete/ai-google-ruleset/main/dist/mihomo/google-drive.mrs) · [YAML](https://raw.githubusercontent.com/abirvepete/ai-google-ruleset/main/dist/mihomo/google-drive.yaml) · [TXT](https://raw.githubusercontent.com/abirvepete/ai-google-ruleset/main/dist/mihomo/google-drive.txt) | [SRS](https://raw.githubusercontent.com/abirvepete/ai-google-ruleset/main/dist/singbox/google-drive.srs) · [JSON](https://raw.githubusercontent.com/abirvepete/ai-google-ruleset/main/dist/singbox/google-drive.json) |
+| `google-ai` | Gemini, AI Studio, Antigravity, NotebookLM and Google sign-in | [MRS](https://raw.githubusercontent.com/abirvepete/ai-google-ruleset/main/dist/mihomo/google-ai.mrs) · [YAML](https://raw.githubusercontent.com/abirvepete/ai-google-ruleset/main/dist/mihomo/google-ai.yaml) · [TXT](https://raw.githubusercontent.com/abirvepete/ai-google-ruleset/main/dist/mihomo/google-ai.txt) | [SRS](https://raw.githubusercontent.com/abirvepete/ai-google-ruleset/main/dist/singbox/google-ai.srs) · [JSON](https://raw.githubusercontent.com/abirvepete/ai-google-ruleset/main/dist/singbox/google-ai.json) |
+| `openai` | OpenAI, ChatGPT and related services | [MRS](https://raw.githubusercontent.com/abirvepete/ai-google-ruleset/main/dist/mihomo/openai.mrs) · [YAML](https://raw.githubusercontent.com/abirvepete/ai-google-ruleset/main/dist/mihomo/openai.yaml) · [TXT](https://raw.githubusercontent.com/abirvepete/ai-google-ruleset/main/dist/mihomo/openai.txt) | [SRS](https://raw.githubusercontent.com/abirvepete/ai-google-ruleset/main/dist/singbox/openai.srs) · [JSON](https://raw.githubusercontent.com/abirvepete/ai-google-ruleset/main/dist/singbox/openai.json) |
+| `google-other` | General Google services, including Gmail | [MRS](https://raw.githubusercontent.com/abirvepete/ai-google-ruleset/main/dist/mihomo/google-other.mrs) · [YAML](https://raw.githubusercontent.com/abirvepete/ai-google-ruleset/main/dist/mihomo/google-other.yaml) · [TXT](https://raw.githubusercontent.com/abirvepete/ai-google-ruleset/main/dist/mihomo/google-other.txt) | [SRS](https://raw.githubusercontent.com/abirvepete/ai-google-ruleset/main/dist/singbox/google-other.srs) · [JSON](https://raw.githubusercontent.com/abirvepete/ai-google-ruleset/main/dist/singbox/google-other.json) |
+| `google-ai-apps` | Google AI desktop processes and Android packages | [YAML](https://raw.githubusercontent.com/abirvepete/ai-google-ruleset/main/dist/mihomo/google-ai-apps.yaml) | [SRS](https://raw.githubusercontent.com/abirvepete/ai-google-ruleset/main/dist/singbox/google-ai-apps.srs) · [JSON](https://raw.githubusercontent.com/abirvepete/ai-google-ruleset/main/dist/singbox/google-ai-apps.json) |
+| `openai-apps` | ChatGPT desktop processes and Android packages | [YAML](https://raw.githubusercontent.com/abirvepete/ai-google-ruleset/main/dist/mihomo/openai-apps.yaml) | [SRS](https://raw.githubusercontent.com/abirvepete/ai-google-ruleset/main/dist/singbox/openai-apps.srs) · [JSON](https://raw.githubusercontent.com/abirvepete/ai-google-ruleset/main/dist/singbox/openai-apps.json) |
+| `github` | GitHub, raw files, release assets, Copilot and npm | [MRS](https://raw.githubusercontent.com/abirvepete/ai-google-ruleset/main/dist/mihomo/github.mrs) · [YAML](https://raw.githubusercontent.com/abirvepete/ai-google-ruleset/main/dist/mihomo/github.yaml) · [TXT](https://raw.githubusercontent.com/abirvepete/ai-google-ruleset/main/dist/mihomo/github.txt) | [SRS](https://raw.githubusercontent.com/abirvepete/ai-google-ruleset/main/dist/singbox/github.srs) · [JSON](https://raw.githubusercontent.com/abirvepete/ai-google-ruleset/main/dist/singbox/github.json) |
+| `x` | X, its media CDN and t.co | [MRS](https://raw.githubusercontent.com/abirvepete/ai-google-ruleset/main/dist/mihomo/x.mrs) · [YAML](https://raw.githubusercontent.com/abirvepete/ai-google-ruleset/main/dist/mihomo/x.yaml) · [TXT](https://raw.githubusercontent.com/abirvepete/ai-google-ruleset/main/dist/mihomo/x.txt) | [SRS](https://raw.githubusercontent.com/abirvepete/ai-google-ruleset/main/dist/singbox/x.srs) · [JSON](https://raw.githubusercontent.com/abirvepete/ai-google-ruleset/main/dist/singbox/x.json) |
+| `telegram` | Telegram websites and CDN | [MRS](https://raw.githubusercontent.com/abirvepete/ai-google-ruleset/main/dist/mihomo/telegram.mrs) · [YAML](https://raw.githubusercontent.com/abirvepete/ai-google-ruleset/main/dist/mihomo/telegram.yaml) · [TXT](https://raw.githubusercontent.com/abirvepete/ai-google-ruleset/main/dist/mihomo/telegram.txt) | [SRS](https://raw.githubusercontent.com/abirvepete/ai-google-ruleset/main/dist/singbox/telegram.srs) · [JSON](https://raw.githubusercontent.com/abirvepete/ai-google-ruleset/main/dist/singbox/telegram.json) |
 
-### sing-box (`.srs` / `.json`)
+- **Mihomo** — Use `behavior: domain` for domain lists. Choose `format: mrs`, `yaml` or `text` to match the file. The two `-apps` lists use `behavior: classical` and `format: yaml`.
+- **sing-box** — Use `format: binary` for SRS or `format: source` for JSON. Domain lists work in DNS and routing rules. Use app lists only for routing.
 
-- `dist/singbox/google-ai.srs` (pure domains, for both DNS and Route)
-- `dist/singbox/google-ai.json`
-- `dist/singbox/openai.srs` (pure domains, for both DNS and Route)
-- `dist/singbox/openai.json`
-- `dist/singbox/google-ai-apps.srs` (`process_name` + `package_name`, for Route only)
-- `dist/singbox/google-ai-apps.json`
-- `dist/singbox/openai-apps.srs` (`process_name` + `package_name`, for Route only)
-- `dist/singbox/openai-apps.json`
-- `dist/singbox/google-other.srs` (pure domains, other regular Google services)
-- `dist/singbox/google-other.json`
-- Use `dist/singbox/{google-drive,github,x,telegram}.srs` for routing and DNS. The same names are also available with a `.json` extension.
+## Ruleset Overview
 
-## Auto-Update & Email Notifications
+**Order matters.** The broad suffixes in `google-other` can also match AI and Drive hosts. The examples below match known domains before falling back to process and package names. For example, a link to Gmail opened from ChatGPT follows the Google route.
 
-- The daily 04:00 UTC job and manual `Build Rulesets` runs fetch six geosite lists at one MetaCubeX revision. Trusted lists and existing manual rules still drive the same subscription paths. Invalid or sharply reduced inputs stop publication. Downloads retry up to three times. Compiler archives are pinned by URL and SHA-256 in [sources.py](scripts/sources.py).
-- The [Google API Discovery directory](https://developers.google.com/discovery/v1/reference/apis/list) and the generic Google list supply review hints. Matching a keyword alone never adds an AI route. If the optional directory is unavailable, its previous candidates are retained.
-- Review `dist/auto_discovered_ai.txt` and the source and keyword evidence in `dist/sources.json`. Add approved hosts to [google_ai_domains.txt](rules/google_ai_domains.txt) or suppress suggestions in [ignore_candidates.txt](rules/ignore_candidates.txt). A bare name matches one host. A `+.` prefix includes its subdomains. Suppression does not remove trusted rules.
-- Publication checks all formats after compilation and verification. Reports distinguish lost coverage from redundant rows. Review-only changes can update the index without a subscription change. A new timestamp alone does not create a commit. `dist/snapshot.json` identifies the last published inputs and compiler pins. First-seen times start when tracking begins.
-- Actions retains run metrics for 30 days, including source counts, retries, group contributions and candidate deltas. A separate incident issue records build failure and closes on recovery. See [maintenance notes in Chinese](.README.zh-CN.md#维护与故障处理).
-- **Email notifications**:
-  1. **GitHub Issue notifications (out-of-the-box)**: Automatically creates an Issue when ruleset changes are detected, triggering GitHub's native email notifications.
-  2. **Custom SMTP email notifications (optional)**: Configure `MAIL_SERVER`, `MAIL_PORT`, `MAIL_USERNAME`, `MAIL_PASSWORD`, and `MAIL_TO` in repository Secrets to enable.
+| Request | First match | Example outbound |
+| --- | --- | --- |
+| `drive.google.com` | `google-drive` | Google Drive |
+| `gemini.google.com` | `google-ai` | AI |
+| `accounts.google.com` | `google-ai` | AI |
+| `api.openai.com` | `openai` | OpenAI |
+| `mail.google.com` | `google-other` | Google |
+
+Google sign-in is shared across services. Even when Gmail, Drive or YouTube traffic uses another outbound, requests to `accounts.google.com` still follow `google-ai`. If you prefer a single Google route, point the Google groups and their DNS traffic at the same outbound.
 
 ## Minimal Integration Examples
 
-Match `google-drive` before broader Google rules. The examples match known domains first so that, for example, a Google domain opened by ChatGPT still follows the Google policy and its DNS uses the same outbound. App rules handle the remaining AI traffic. For one Google group, use the same outbound for `google-ai` and `google-other` in both routing and DNS. Configurations without a Drive group can continue to route Drive through `google-other`.
+Merge the relevant sections into your existing configuration. Replace `Google Drive`, `AI`, `OpenAI` and `Google` with your own group or outbound names, including their DNS references. If you omit the Drive group, remove its provider and matching DNS and routing entries together.
 
 ### Mihomo Minimal Configuration
 
+<details>
+<summary>Show Mihomo providers, DNS policies and routing rules</summary>
+
 ```yaml
-# Replace <RAW_BASE_URL> with the Raw URL prefix for the main branch of this repository
 rule-providers:
   google-drive:
     type: http
     behavior: domain
     format: mrs
-    url: "<RAW_BASE_URL>/dist/mihomo/google-drive.mrs"
+    url: "https://raw.githubusercontent.com/abirvepete/ai-google-ruleset/main/dist/mihomo/google-drive.mrs"
     path: ./ruleset/google-drive.mrs
     interval: 86400
   google-ai-apps:
     type: http
     behavior: classical
     format: yaml
-    url: "<RAW_BASE_URL>/dist/mihomo/google-ai-apps.yaml"
+    url: "https://raw.githubusercontent.com/abirvepete/ai-google-ruleset/main/dist/mihomo/google-ai-apps.yaml"
     path: ./ruleset/google-ai-apps.yaml
     interval: 86400
   openai-apps:
     type: http
     behavior: classical
     format: yaml
-    url: "<RAW_BASE_URL>/dist/mihomo/openai-apps.yaml"
+    url: "https://raw.githubusercontent.com/abirvepete/ai-google-ruleset/main/dist/mihomo/openai-apps.yaml"
     path: ./ruleset/openai-apps.yaml
     interval: 86400
   google-ai:
     type: http
     behavior: domain
     format: mrs
-    url: "<RAW_BASE_URL>/dist/mihomo/google-ai.mrs"
+    url: "https://raw.githubusercontent.com/abirvepete/ai-google-ruleset/main/dist/mihomo/google-ai.mrs"
     path: ./ruleset/google-ai.mrs
     interval: 86400
   openai:
     type: http
     behavior: domain
     format: mrs
-    url: "<RAW_BASE_URL>/dist/mihomo/openai.mrs"
+    url: "https://raw.githubusercontent.com/abirvepete/ai-google-ruleset/main/dist/mihomo/openai.mrs"
     path: ./ruleset/openai.mrs
     interval: 86400
   google-other:
     type: http
     behavior: domain
     format: mrs
-    url: "<RAW_BASE_URL>/dist/mihomo/google-other.mrs"
+    url: "https://raw.githubusercontent.com/abirvepete/ai-google-ruleset/main/dist/mihomo/google-other.mrs"
     path: ./ruleset/google-other.mrs
     interval: 86400
 
@@ -119,7 +133,12 @@ rules:
   - RULE-SET,openai-apps,OpenAI
 ```
 
+</details>
+
 ### sing-box Minimal Configuration
+
+<details>
+<summary>Show sing-box DNS servers, routes and remote rule sets</summary>
 
 ```json
 {
@@ -201,46 +220,65 @@ rules:
         "tag": "google-drive",
         "type": "remote",
         "format": "binary",
-        "url": "<RAW_BASE_URL>/dist/singbox/google-drive.srs"
+        "url": "https://raw.githubusercontent.com/abirvepete/ai-google-ruleset/main/dist/singbox/google-drive.srs"
       },
       {
         "tag": "google-ai-apps",
         "type": "remote",
         "format": "binary",
-        "url": "<RAW_BASE_URL>/dist/singbox/google-ai-apps.srs"
+        "url": "https://raw.githubusercontent.com/abirvepete/ai-google-ruleset/main/dist/singbox/google-ai-apps.srs"
       },
       {
         "tag": "openai-apps",
         "type": "remote",
         "format": "binary",
-        "url": "<RAW_BASE_URL>/dist/singbox/openai-apps.srs"
+        "url": "https://raw.githubusercontent.com/abirvepete/ai-google-ruleset/main/dist/singbox/openai-apps.srs"
       },
       {
         "tag": "google-ai",
         "type": "remote",
         "format": "binary",
-        "url": "<RAW_BASE_URL>/dist/singbox/google-ai.srs"
+        "url": "https://raw.githubusercontent.com/abirvepete/ai-google-ruleset/main/dist/singbox/google-ai.srs"
       },
       {
         "tag": "openai",
         "type": "remote",
         "format": "binary",
-        "url": "<RAW_BASE_URL>/dist/singbox/openai.srs"
+        "url": "https://raw.githubusercontent.com/abirvepete/ai-google-ruleset/main/dist/singbox/openai.srs"
       },
       {
         "tag": "google-other",
         "type": "remote",
         "format": "binary",
-        "url": "<RAW_BASE_URL>/dist/singbox/google-other.srs"
+        "url": "https://raw.githubusercontent.com/abirvepete/ai-google-ruleset/main/dist/singbox/google-other.srs"
       }
     ]
   }
 }
 ```
 
+</details>
+
 ## Split Routing Demonstration & Important Notes
 
-- **Split routing (`gemini.google.com` vs `mail.google.com`)**:
-  - `gemini.google.com` matches `google-ai` and is routed to the `AI` group.
-  - `mail.google.com` does not match `google-ai`, so it falls through to `google-other` and is routed to the `Google` group.
-- **Shared login domain (`accounts.google.com`)**: `accounts.google.com` is a shared Google authentication domain. Including it in `google-ai` keeps Google AI login requests consistent, but it will also affect other Google login requests (such as signing in to Gmail, Drive, or YouTube).
+- For [app-first routing](.README.zh-CN.md#最小接入示例), move both app rules above the domain rules in the routing list. Keep DNS rules domain-only. On some Windows installations, Codex shares `ChatGPT.exe` with ChatGPT.
+- The [Drive list](rules/google_drive_domains.txt) follows [Google Workspace's firewall guidance](https://knowledge.workspace.google.com/admin/drive/drive-and-sites-firewall-and-proxy-settings). It leaves shared login and general cloud storage hosts to their existing policies.
+- The Telegram list matches domains. Clients that connect directly to IP addresses need separate IP rules.
+
+## Auto-Update & Email Notifications
+
+[Build Rulesets](https://github.com/abirvepete/ai-google-ruleset/actions/workflows/build.yml) checks for updates daily at **04:00 UTC** and supports manual runs. It fetches six lists from one [MetaCubeX revision](dist/snapshot.json), combines them with [manual rules](rules/), then compiles and verifies both formats. Invalid inputs or large drops in coverage stop publication. Downloads retry up to three times. [Compiler versions and SHA-256 checksums](scripts/sources.py) are pinned.
+
+### Review new AI domains
+
+The generic Google list and the [Google API Discovery directory](https://developers.google.com/discovery/v1/reference/apis/list) supply [candidates](dist/auto_discovered_ai.txt). Keyword matches alone never add an AI route. If the directory is unavailable, the previous directory candidates are retained.
+
+1. Check the source and matched keywords in [sources.json](dist/sources.json). First-seen dates start when tracking begins.
+2. Add approved hosts to [google_ai_domains.txt](rules/google_ai_domains.txt). A bare hostname matches only itself. Prefix it with `+.` to include subdomains.
+3. Add false positives to [ignore_candidates.txt](rules/ignore_candidates.txt). This affects suggestions only.
+
+### Track changes
+
+The [latest report](dist/latest_diff.md) distinguishes lost coverage from redundant entries removed during deduplication. A candidate-only change can update the index without changing subscriptions. A timestamp alone never triggers a commit.
+
+Actions retains run metrics for 30 days. Changes on `main` generate an issue. Build failures open a separate issue that closes on recovery. To receive email, use GitHub's issue notification settings or configure `MAIL_SERVER`, `MAIL_PORT`, `MAIL_USERNAME`, `MAIL_PASSWORD` and `MAIL_TO` as repository secrets.
