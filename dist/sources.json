@@ -1,6 +1,6 @@
 {
   "counts": {
-    "github": 64,
+    "github": 44,
     "google": 969,
     "google-deepmind": 61,
     "openai": 29,
@@ -1232,66 +1232,6 @@
         "github"
       ],
       "production-copilot-host-westus.webpubsub.azure.com": [
-        "github"
-      ],
-      "productionresultssa0.blob.core.windows.net": [
-        "github"
-      ],
-      "productionresultssa1.blob.core.windows.net": [
-        "github"
-      ],
-      "productionresultssa10.blob.core.windows.net": [
-        "github"
-      ],
-      "productionresultssa11.blob.core.windows.net": [
-        "github"
-      ],
-      "productionresultssa12.blob.core.windows.net": [
-        "github"
-      ],
-      "productionresultssa13.blob.core.windows.net": [
-        "github"
-      ],
-      "productionresultssa14.blob.core.windows.net": [
-        "github"
-      ],
-      "productionresultssa15.blob.core.windows.net": [
-        "github"
-      ],
-      "productionresultssa16.blob.core.windows.net": [
-        "github"
-      ],
-      "productionresultssa17.blob.core.windows.net": [
-        "github"
-      ],
-      "productionresultssa18.blob.core.windows.net": [
-        "github"
-      ],
-      "productionresultssa19.blob.core.windows.net": [
-        "github"
-      ],
-      "productionresultssa2.blob.core.windows.net": [
-        "github"
-      ],
-      "productionresultssa3.blob.core.windows.net": [
-        "github"
-      ],
-      "productionresultssa4.blob.core.windows.net": [
-        "github"
-      ],
-      "productionresultssa5.blob.core.windows.net": [
-        "github"
-      ],
-      "productionresultssa6.blob.core.windows.net": [
-        "github"
-      ],
-      "productionresultssa7.blob.core.windows.net": [
-        "github"
-      ],
-      "productionresultssa8.blob.core.windows.net": [
-        "github"
-      ],
-      "productionresultssa9.blob.core.windows.net": [
         "github"
       ]
     },

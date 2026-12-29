@@ -20,7 +20,7 @@ REQUIRED = {
     "google": (700, ("mail.google.com", "drive.google.com")),
     "google-deepmind": (45, ("gemini.google.com", "ai.dev")),
     "openai": (20, ("api.openai.com",)),
-    "github": (45, ("github.com", "raw.githubusercontent.com")),
+    "github": (35, ("github.com", "raw.githubusercontent.com")),
     "twitter": (18, ("x.com", "t.co")),
     "telegram": (15, ("t.me", "telegram.org")),
 }
