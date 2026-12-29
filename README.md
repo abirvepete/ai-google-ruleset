@@ -28,6 +28,8 @@ Route Google AI, OpenAI and Google Drive independently in **Mihomo** and **sing-
 
 [变更报告](dist/latest_diff.md)区分覆盖变化与去重。主线通过 Issue 通知更新和构建故障，也支持可选 SMTP 通知。详见[中文维护与故障处理](.README.zh-CN.md#维护与故障处理)。
 
+主线构建成功后，自动保留最近 3 条更新和 7 天内的全部更新。审阅通知在列出的候选全部纳入正式组或明确忽略后才关闭。给通知加标签或留言即可保留。
+
 </details>
 
 ## Subscription Paths
@@ -282,3 +284,7 @@ The generic Google list and the [Google API Discovery directory](https://develop
 The [latest report](dist/latest_diff.md) distinguishes lost coverage from redundant entries removed during deduplication. A candidate-only change can update the index without changing subscriptions. A timestamp alone never triggers a commit.
 
 Actions retains run metrics for 30 days. Changes on `main` generate an issue. Build failures open a separate issue that closes on recovery. To receive email, use GitHub's issue notification settings or configure `MAIL_SERVER`, `MAIL_PORT`, `MAIL_USERNAME`, `MAIL_PASSWORD` and `MAIL_TO` as repository secrets.
+
+After a successful build on `main`, [notification cleanup](.github/workflows/cleanup-notifications.yml) keeps the three newest open update reports and every update from the last seven days. It closes a review report only when all listed candidates have left the queue and are covered by published AI rules or the ignore list. Incomplete reports stay open.
+
+Cleanup only closes matching GitHub Actions reports. Add a label, comment, assignee or milestone to keep a report open. Locked issues, pull requests and build incidents are excluded. To preview with an authenticated GitHub CLI, run `python .github/maintenance/cleanup_notifications.py` from the repository root.
