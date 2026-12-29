@@ -1,6 +1,6 @@
 {
   "discovery": "https://discovery.googleapis.com/discovery/v1/apis?preferred=true",
-  "time": "2026-12-27T20:43:10+00:00",
+  "time": "2026-12-29T14:19:08+00:00",
   "tools": {
     "mihomo": [
       "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.36/mihomo-linux-amd64-compatible-v1.19.36.gz",
@@ -11,5 +11,5 @@
       "4ee312005becc6cdb9315508f42238d2908eac62cde895d2000aa278ec7feeec"
     ]
   },
-  "upstream": "a8dc064e04882da27e3fd19c22c4f9498b235c66"
+  "upstream": "c3dbd7350b5bb4ec507cd13aa0e1d6f0811014e4"
 }

@@ -1,11 +1,11 @@
 {
   "counts": {
     "github": 44,
-    "google": 969,
-    "google-deepmind": 61,
+    "google": 983,
+    "google-deepmind": 63,
     "openai": 29,
-    "telegram": 21,
-    "twitter": 24
+    "telegram": 22,
+    "twitter": 25
   },
   "first_seen": {
     "candidate/dialogflow.googleapis.com": "2026-12-27T20:43:10+00:00",
@@ -96,6 +96,7 @@
     "google-ai/+.gemini.gstatic.com": "2026-12-27T20:43:10+00:00",
     "google-ai/+.gemma.ai": "2026-12-27T20:43:10+00:00",
     "google-ai/+.generativeai.google": "2026-12-27T20:43:10+00:00",
+    "google-ai/+.googlepay.com": "2026-12-29T14:19:08+00:00",
     "google-ai/+.jules.google": "2026-12-27T20:43:10+00:00",
     "google-ai/+.jules.google.com": "2026-12-27T20:43:10+00:00",
     "google-ai/+.labs.google": "2026-12-27T20:43:10+00:00",
@@ -107,7 +108,16 @@
     "google-ai/+.notebooklm.google.com": "2026-12-27T20:43:10+00:00",
     "google-ai/+.opal.google": "2026-12-27T20:43:10+00:00",
     "google-ai/+.opal.google.com": "2026-12-27T20:43:10+00:00",
+    "google-ai/+.pay.google.com": "2026-12-29T14:19:08+00:00",
+    "google-ai/+.pay.googleapis.com": "2026-12-29T14:19:08+00:00",
+    "google-ai/+.payments-pa.googleapis.com": "2026-12-29T14:19:08+00:00",
+    "google-ai/+.payments.google.com": "2026-12-29T14:19:08+00:00",
+    "google-ai/+.stitch.google.com": "2026-12-29T14:19:08+00:00",
     "google-ai/+.stitch.withgoogle.com": "2026-12-27T20:43:10+00:00",
+    "google-ai/+.subscriptionsfirstparty-pa.googleapis.com": "2026-12-29T14:19:08+00:00",
+    "google-ai/+.wallet-pa.googleapis.com": "2026-12-29T14:19:08+00:00",
+    "google-ai/+.wallet.google.com": "2026-12-29T14:19:08+00:00",
+    "google-ai/+.wallet.googleapis.com": "2026-12-29T14:19:08+00:00",
     "google-ai/accounts.google.com": "2026-12-27T20:43:10+00:00",
     "google-ai/aicode.clients.google.com": "2026-12-27T20:43:10+00:00",
     "google-ai/aicode.clients6.google.com": "2026-12-27T20:43:10+00:00",
@@ -143,6 +153,7 @@
     "google-ai/oauth2.googleapis.com": "2026-12-27T20:43:10+00:00",
     "google-ai/proactivebackend-pa.googleapis.com": "2026-12-27T20:43:10+00:00",
     "google-ai/robinfrontend-pa.googleapis.com": "2026-12-27T20:43:10+00:00",
+    "google-ai/stitch.googleapis.com": "2026-12-29T14:19:08+00:00",
     "google-ai/webchannel-alkalimakersuite-pa.clients.google.com": "2026-12-27T20:43:10+00:00",
     "google-ai/webchannel-alkalimakersuite-pa.clients6.google.com": "2026-12-27T20:43:10+00:00",
     "google-drive/+.docs.google.com": "2026-12-27T20:43:10+00:00",
@@ -847,11 +858,16 @@
     "google-other/+.youtube.co.id": "2026-12-27T20:43:10+00:00",
     "google-other/+.youtube.co.il": "2026-12-27T20:43:10+00:00",
     "google-other/+.youtube.co.in": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.co.it": "2026-12-29T14:19:08+00:00",
     "google-other/+.youtube.co.jp": "2026-12-27T20:43:10+00:00",
     "google-other/+.youtube.co.ke": "2026-12-27T20:43:10+00:00",
     "google-other/+.youtube.co.kr": "2026-12-27T20:43:10+00:00",
     "google-other/+.youtube.co.ma": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.co.me": "2026-12-29T14:19:08+00:00",
+    "google-other/+.youtube.co.ni": "2026-12-29T14:19:08+00:00",
+    "google-other/+.youtube.co.nl": "2026-12-29T14:19:08+00:00",
     "google-other/+.youtube.co.nz": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.co.rs": "2026-12-29T14:19:08+00:00",
     "google-other/+.youtube.co.th": "2026-12-27T20:43:10+00:00",
     "google-other/+.youtube.co.tz": "2026-12-27T20:43:10+00:00",
     "google-other/+.youtube.co.ug": "2026-12-27T20:43:10+00:00",
@@ -869,6 +885,7 @@
     "google-other/+.youtube.com.br": "2026-12-27T20:43:10+00:00",
     "google-other/+.youtube.com.by": "2026-12-27T20:43:10+00:00",
     "google-other/+.youtube.com.co": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.com.cy": "2026-12-29T14:19:08+00:00",
     "google-other/+.youtube.com.do": "2026-12-27T20:43:10+00:00",
     "google-other/+.youtube.com.ec": "2026-12-27T20:43:10+00:00",
     "google-other/+.youtube.com.ee": "2026-12-27T20:43:10+00:00",
@@ -882,6 +899,7 @@
     "google-other/+.youtube.com.hr": "2026-12-27T20:43:10+00:00",
     "google-other/+.youtube.com.jm": "2026-12-27T20:43:10+00:00",
     "google-other/+.youtube.com.jo": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.com.kh": "2026-12-29T14:19:08+00:00",
     "google-other/+.youtube.com.kw": "2026-12-27T20:43:10+00:00",
     "google-other/+.youtube.com.lb": "2026-12-27T20:43:10+00:00",
     "google-other/+.youtube.com.lv": "2026-12-27T20:43:10+00:00",
@@ -914,6 +932,7 @@
     "google-other/+.youtube.cz": "2026-12-27T20:43:10+00:00",
     "google-other/+.youtube.de": "2026-12-27T20:43:10+00:00",
     "google-other/+.youtube.dk": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.ec": "2026-12-29T14:19:08+00:00",
     "google-other/+.youtube.ee": "2026-12-27T20:43:10+00:00",
     "google-other/+.youtube.es": "2026-12-27T20:43:10+00:00",
     "google-other/+.youtube.fi": "2026-12-27T20:43:10+00:00",
@@ -922,8 +941,10 @@
     "google-other/+.youtube.gr": "2026-12-27T20:43:10+00:00",
     "google-other/+.youtube.gt": "2026-12-27T20:43:10+00:00",
     "google-other/+.youtube.hk": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.hn": "2026-12-29T14:19:08+00:00",
     "google-other/+.youtube.hr": "2026-12-27T20:43:10+00:00",
     "google-other/+.youtube.hu": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.id": "2026-12-29T14:19:08+00:00",
     "google-other/+.youtube.ie": "2026-12-27T20:43:10+00:00",
     "google-other/+.youtube.in": "2026-12-27T20:43:10+00:00",
     "google-other/+.youtube.iq": "2026-12-27T20:43:10+00:00",
@@ -934,6 +955,7 @@
     "google-other/+.youtube.kr": "2026-12-27T20:43:10+00:00",
     "google-other/+.youtube.kz": "2026-12-27T20:43:10+00:00",
     "google-other/+.youtube.la": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtube.li": "2026-12-29T14:19:08+00:00",
     "google-other/+.youtube.lk": "2026-12-27T20:43:10+00:00",
     "google-other/+.youtube.lt": "2026-12-27T20:43:10+00:00",
     "google-other/+.youtube.lu": "2026-12-27T20:43:10+00:00",
@@ -975,6 +997,7 @@
     "google-other/+.youtube.ug": "2026-12-27T20:43:10+00:00",
     "google-other/+.youtube.uy": "2026-12-27T20:43:10+00:00",
     "google-other/+.youtube.vn": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtubebrandcast.com": "2026-12-29T14:19:08+00:00",
     "google-other/+.youtubeeducation.com": "2026-12-27T20:43:10+00:00",
     "google-other/+.youtubefanfest.com": "2026-12-27T20:43:10+00:00",
     "google-other/+.youtubegaming.com": "2026-12-27T20:43:10+00:00",
@@ -986,6 +1009,8 @@
     "google-other/+.youtubego.in": "2026-12-27T20:43:10+00:00",
     "google-other/+.youtubekids.com": "2026-12-27T20:43:10+00:00",
     "google-other/+.youtubemobilesupport.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.youtubemusic.com": "2026-12-29T14:19:08+00:00",
+    "google-other/+.youtubetv.com": "2026-12-29T14:19:08+00:00",
     "google-other/+.yt.be": "2026-12-27T20:43:10+00:00",
     "google-other/+.ytimg.com": "2026-12-27T20:43:10+00:00",
     "google-other/+.zukunftswerkstatt.de": "2026-12-27T20:43:10+00:00",
@@ -1017,6 +1042,7 @@
     "openai/+.chatgpt.site": "2026-12-27T20:43:10+00:00",
     "openai/+.crixet.com": "2026-12-27T20:43:10+00:00",
     "openai/+.host.livekit.cloud": "2026-12-27T20:43:10+00:00",
+    "openai/+.link.com": "2026-12-29T14:19:08+00:00",
     "openai/+.oaistatic.com": "2026-12-27T20:43:10+00:00",
     "openai/+.oaistatsig.com": "2026-12-27T20:43:10+00:00",
     "openai/+.oaiusercontent.com": "2026-12-27T20:43:10+00:00",
@@ -1027,6 +1053,9 @@
     "openai/+.openaimerge.com": "2026-12-27T20:43:10+00:00",
     "openai/+.searchgpt.com": "2026-12-27T20:43:10+00:00",
     "openai/+.sora.com": "2026-12-27T20:43:10+00:00",
+    "openai/+.stripe.com": "2026-12-29T14:19:08+00:00",
+    "openai/+.stripe.network": "2026-12-29T14:19:08+00:00",
+    "openai/+.stripecdn.com": "2026-12-29T14:19:08+00:00",
     "openai/+.turn.livekit.cloud": "2026-12-27T20:43:10+00:00",
     "openai/browser-intake-datadoghq.com": "2026-12-27T20:43:10+00:00",
     "openai/o207216.ingest.sentry.io": "2026-12-27T20:43:10+00:00",
@@ -1046,6 +1075,7 @@
     "telegram/+.fragment.com": "2026-12-27T20:43:10+00:00",
     "telegram/+.graph.org": "2026-12-27T20:43:10+00:00",
     "telegram/+.quiz.directory": "2026-12-27T20:43:10+00:00",
+    "telegram/+.stel.com": "2026-12-29T14:19:08+00:00",
     "telegram/+.t.me": "2026-12-27T20:43:10+00:00",
     "telegram/+.tdesktop.com": "2026-12-27T20:43:10+00:00",
     "telegram/+.telega.one": "2026-12-27T20:43:10+00:00",
@@ -1084,7 +1114,8 @@
     "x/+.twttr.net": "2026-12-27T20:43:10+00:00",
     "x/+.twvid.com": "2026-12-27T20:43:10+00:00",
     "x/+.vine.co": "2026-12-27T20:43:10+00:00",
-    "x/+.x.com": "2026-12-27T20:43:10+00:00"
+    "x/+.x.com": "2026-12-27T20:43:10+00:00",
+    "x/o30969.ingest.us.sentry.io": "2026-12-29T14:19:08+00:00"
   },
   "pending": {
     "dialogflow.googleapis.com": {
@@ -1294,6 +1325,9 @@
         "google-deepmind",
         "rules/google_ai_domains.txt"
       ],
+      "+.googlepay.com": [
+        "rules/google_ai_domains.txt"
+      ],
       "+.jules.google": [
         "google-deepmind"
       ],
@@ -1327,8 +1361,35 @@
       "+.opal.google.com": [
         "google-deepmind"
       ],
+      "+.pay.google.com": [
+        "rules/google_ai_domains.txt"
+      ],
+      "+.pay.googleapis.com": [
+        "rules/google_ai_domains.txt"
+      ],
+      "+.payments-pa.googleapis.com": [
+        "rules/google_ai_domains.txt"
+      ],
+      "+.payments.google.com": [
+        "rules/google_ai_domains.txt"
+      ],
+      "+.stitch.google.com": [
+        "google-deepmind"
+      ],
       "+.stitch.withgoogle.com": [
         "google-deepmind"
+      ],
+      "+.subscriptionsfirstparty-pa.googleapis.com": [
+        "rules/google_ai_domains.txt"
+      ],
+      "+.wallet-pa.googleapis.com": [
+        "rules/google_ai_domains.txt"
+      ],
+      "+.wallet.google.com": [
+        "rules/google_ai_domains.txt"
+      ],
+      "+.wallet.googleapis.com": [
+        "rules/google_ai_domains.txt"
       ],
       "accounts.google.com": [
         "rules/google_ai_domains.txt"
@@ -1439,6 +1500,9 @@
         "rules/google_ai_domains.txt"
       ],
       "robinfrontend-pa.googleapis.com": [
+        "google-deepmind"
+      ],
+      "stitch.googleapis.com": [
         "google-deepmind"
       ],
       "webchannel-alkalimakersuite-pa.clients.google.com": [
@@ -3581,6 +3645,9 @@
       "+.youtube.co.in": [
         "google"
       ],
+      "+.youtube.co.it": [
+        "google"
+      ],
       "+.youtube.co.jp": [
         "google"
       ],
@@ -3593,7 +3660,19 @@
       "+.youtube.co.ma": [
         "google"
       ],
+      "+.youtube.co.me": [
+        "google"
+      ],
+      "+.youtube.co.ni": [
+        "google"
+      ],
+      "+.youtube.co.nl": [
+        "google"
+      ],
       "+.youtube.co.nz": [
+        "google"
+      ],
+      "+.youtube.co.rs": [
         "google"
       ],
       "+.youtube.co.th": [
@@ -3647,6 +3726,9 @@
       "+.youtube.com.co": [
         "google"
       ],
+      "+.youtube.com.cy": [
+        "google"
+      ],
       "+.youtube.com.do": [
         "google"
       ],
@@ -3684,6 +3766,9 @@
         "google"
       ],
       "+.youtube.com.jo": [
+        "google"
+      ],
+      "+.youtube.com.kh": [
         "google"
       ],
       "+.youtube.com.kw": [
@@ -3782,6 +3867,9 @@
       "+.youtube.dk": [
         "google"
       ],
+      "+.youtube.ec": [
+        "google"
+      ],
       "+.youtube.ee": [
         "google"
       ],
@@ -3806,10 +3894,16 @@
       "+.youtube.hk": [
         "google"
       ],
+      "+.youtube.hn": [
+        "google"
+      ],
       "+.youtube.hr": [
         "google"
       ],
       "+.youtube.hu": [
+        "google"
+      ],
+      "+.youtube.id": [
         "google"
       ],
       "+.youtube.ie": [
@@ -3840,6 +3934,9 @@
         "google"
       ],
       "+.youtube.la": [
+        "google"
+      ],
+      "+.youtube.li": [
         "google"
       ],
       "+.youtube.lk": [
@@ -3965,6 +4062,9 @@
       "+.youtube.vn": [
         "google"
       ],
+      "+.youtubebrandcast.com": [
+        "google"
+      ],
       "+.youtubeeducation.com": [
         "google"
       ],
@@ -3996,6 +4096,12 @@
         "google"
       ],
       "+.youtubemobilesupport.com": [
+        "google"
+      ],
+      "+.youtubemusic.com": [
+        "google"
+      ],
+      "+.youtubetv.com": [
         "google"
       ],
       "+.yt.be": [
@@ -4085,6 +4191,9 @@
       "+.host.livekit.cloud": [
         "openai"
       ],
+      "+.link.com": [
+        "rules/openai_domains.txt"
+      ],
       "+.oaistatic.com": [
         "openai",
         "rules/openai_domains.txt"
@@ -4117,6 +4226,15 @@
       ],
       "+.sora.com": [
         "openai",
+        "rules/openai_domains.txt"
+      ],
+      "+.stripe.com": [
+        "rules/openai_domains.txt"
+      ],
+      "+.stripe.network": [
+        "rules/openai_domains.txt"
+      ],
+      "+.stripecdn.com": [
         "rules/openai_domains.txt"
       ],
       "+.turn.livekit.cloud": [
@@ -4187,6 +4305,9 @@
         "telegram"
       ],
       "+.quiz.directory": [
+        "telegram"
+      ],
+      "+.stel.com": [
         "telegram"
       ],
       "+.t.me": [
@@ -4306,6 +4427,9 @@
         "twitter"
       ],
       "+.x.com": [
+        "twitter"
+      ],
+      "o30969.ingest.us.sentry.io": [
         "twitter"
       ]
     }

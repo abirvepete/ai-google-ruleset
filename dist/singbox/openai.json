@@ -23,6 +23,7 @@
         "chatgpt.site",
         "crixet.com",
         "host.livekit.cloud",
+        "link.com",
         "oaistatic.com",
         "oaistatsig.com",
         "oaiusercontent.com",
@@ -33,6 +34,9 @@
         "openaimerge.com",
         "searchgpt.com",
         "sora.com",
+        "stripe.com",
+        "stripe.network",
+        "stripecdn.com",
         "turn.livekit.cloud"
       ]
     }
