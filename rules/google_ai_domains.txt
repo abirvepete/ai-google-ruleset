@@ -22,3 +22,14 @@ proactivebackend-pa.googleapis.com
 accounts.google.com
 oauth2.googleapis.com
 myaccount.google.com
+
+# Google 支付 / Google Pay / Wallet / 订阅结算
++.pay.google.com
++.payments.google.com
++.wallet.google.com
++.googlepay.com
++.pay.googleapis.com
++.payments-pa.googleapis.com
++.wallet-pa.googleapis.com
++.wallet.googleapis.com
++.subscriptionsfirstparty-pa.googleapis.com

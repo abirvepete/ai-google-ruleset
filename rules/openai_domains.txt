@@ -6,3 +6,9 @@
 +.sora.com
 auth0.openai.com
 cdn.oaistatic.com
+
+# OpenAI 相关支付结算 (Stripe / Link)
++.stripe.com
++.stripe.network
++.stripecdn.com
++.link.com
