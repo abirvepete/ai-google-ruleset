@@ -16,6 +16,7 @@
 +.gemini.gstatic.com
 +.gemma.ai
 +.generativeai.google
++.google.ai
 +.googlepay.com
 +.jules.google
 +.jules.google.com

@@ -1,11 +1,11 @@
 {
   "counts": {
     "github": 44,
-    "google": 983,
-    "google-deepmind": 63,
+    "google": 984,
+    "google-deepmind": 64,
     "openai": 29,
     "telegram": 22,
-    "twitter": 25
+    "twitter": 26
   },
   "first_seen": {
     "candidate/dialogflow.googleapis.com": "2026-12-27T20:43:10+00:00",
@@ -96,6 +96,7 @@
     "google-ai/+.gemini.gstatic.com": "2026-12-27T20:43:10+00:00",
     "google-ai/+.gemma.ai": "2026-12-27T20:43:10+00:00",
     "google-ai/+.generativeai.google": "2026-12-27T20:43:10+00:00",
+    "google-ai/+.google.ai": "2026-12-30T04:04:34+00:00",
     "google-ai/+.googlepay.com": "2026-12-29T14:19:08+00:00",
     "google-ai/+.jules.google": "2026-12-27T20:43:10+00:00",
     "google-ai/+.jules.google.com": "2026-12-27T20:43:10+00:00",
@@ -1324,6 +1325,9 @@
       "+.generativeai.google": [
         "google-deepmind",
         "rules/google_ai_domains.txt"
+      ],
+      "+.google.ai": [
+        "google-deepmind"
       ],
       "+.googlepay.com": [
         "rules/google_ai_domains.txt"
