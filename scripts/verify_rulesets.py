@@ -6,6 +6,8 @@ from tempfile import TemporaryDirectory
 
 
 CASES = {
+    "harness": (("opencode.ai", "api2.cursor.sh", "openrouter.ai"),
+                ("api.openai.com", "gemini.google.com", "opencode.ai.example.org")),
     "google-ai": (("gemini.google.com", "accounts.google.com", "ai.dev"), ("mail.google.com",)),
     "google-other": (("mail.google.com", "drive.google.com"), ()),
     "openai": (("api.openai.com",), ("gemini.google.com",)),
@@ -25,6 +27,7 @@ CASES = {
 EXTRA_PACKAGES = {"google-ai-apps": ("com.google.android.apps.labs.language.tailwind",)}
 
 APP_CASES = {
+    "harness-apps": ("Cherry Studio.exe", "me.rerere.rikkahub"),
     "google-ai-apps": ("Gemini.exe", "com.google.android.apps.bard"),
     "openai-apps": ("ChatGPT.exe", "com.openai.chatgpt"),
 }
@@ -66,6 +69,8 @@ def matches_app(rules, field, name):
 def verify_apps(sing_box, folder):
     for name, (process, package) in APP_CASES.items():
         alternatives = {value for other, pair in APP_CASES.items() if other != name for value in pair}
+        if name == "harness-apps":
+            alternatives.update({"node.exe", "python", "Code.exe", "com.android.chrome"})
         rules = decompile_sing_box(sing_box, name, folder)
         lines = Path(f"dist/mihomo/{name}.yaml").read_text(encoding="utf-8").splitlines()
         entries = {line.strip()[2:].strip("'\"") for line in lines if line.strip().startswith("- ")}

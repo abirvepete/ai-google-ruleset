@@ -1,0 +1,31 @@
+# Dedicated clients only. Shared runtimes and editors would capture unrelated traffic.
+process:opencode
+process:opencode.exe
+process:OpenCode
+process:OpenCode.exe
+process:Cursor
+process:Cursor.exe
+process:cursor
+process:cursor-agent
+process:cline
+process:cline.exe
+process:aider
+process:aider.exe
+process:Cherry Studio
+process:Cherry Studio.exe
+process:cherry-studio
+process:Chatbox
+process:Chatbox.exe
+process:chatbox
+process:ChatWise
+process:ChatWise.exe
+process:AnythingLLM
+process:AnythingLLM.exe
+process:LM Studio
+process:LM Studio.exe
+process:Jan
+process:Jan.exe
+package:xyz.chatboxapp.chatbox
+package:com.cherryai.cherrystudio_app
+package:me.rerere.rikkahub
+package:com.Vali98.ChatterUI

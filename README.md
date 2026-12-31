@@ -15,6 +15,8 @@ Route Google AI, OpenAI and Google Drive independently in **Mihomo** and **sing-
 2. 展开下方的 [Mihomo](#mihomo-minimal-configuration) 或 [sing-box](#sing-box-minimal-configuration) 示例，合并到已有配置。将 `Google Drive`、`AI`、`OpenAI` 和 `Google` 替换为实际策略组或出站名称，DNS 中的引用也要同步修改。
 3. DNS 只使用域名组。按域名优先分流时，先匹配 `google-drive`、`google-ai` 和 `openai`，再匹配 `google-other`，最后用 `google-ai-apps` 和 `openai-apps` 匹配桌面进程或 Android 包名。若希望同一应用始终走同一个出口，可参考[独立中文版的应用优先示例](.README.zh-CN.md#最小接入示例)。
 
+第三方工具与 API 客户端使用独立的 `AI Harness` 组，默认跟随 `OpenAI`。`harness` 匹配 OpenCode、Cursor、OpenRouter 等服务域名，`harness-apps` 匹配 Cherry Studio、Chatbox、RikkaHub 等应用。若要覆盖自定义 API 地址，请把应用规则放在模型域名规则之前。共享浏览器、Node.js、Python 和 VS Code 不按进程整体分流。
+
 ## 哪些请求会走同一个出口
 
 - `google-ai` 包括 Gemini、AI Studio、Antigravity、NotebookLM 和共享登录域名。Gmail 页面可走 `google-other`，但访问 `accounts.google.com` 登录时仍走 `google-ai`。
@@ -41,9 +43,11 @@ Copy a file link from the table into your client. Each link follows the latest p
 | `google-drive` | Drive, Docs, Sheets, Slides, downloads and exports | [MRS](https://raw.githubusercontent.com/abirvepete/ai-google-ruleset/main/dist/mihomo/google-drive.mrs) · [YAML](https://raw.githubusercontent.com/abirvepete/ai-google-ruleset/main/dist/mihomo/google-drive.yaml) · [TXT](https://raw.githubusercontent.com/abirvepete/ai-google-ruleset/main/dist/mihomo/google-drive.txt) | [SRS](https://raw.githubusercontent.com/abirvepete/ai-google-ruleset/main/dist/singbox/google-drive.srs) · [JSON](https://raw.githubusercontent.com/abirvepete/ai-google-ruleset/main/dist/singbox/google-drive.json) |
 | `google-ai` | Gemini, AI Studio, Antigravity, NotebookLM and Google sign-in | [MRS](https://raw.githubusercontent.com/abirvepete/ai-google-ruleset/main/dist/mihomo/google-ai.mrs) · [YAML](https://raw.githubusercontent.com/abirvepete/ai-google-ruleset/main/dist/mihomo/google-ai.yaml) · [TXT](https://raw.githubusercontent.com/abirvepete/ai-google-ruleset/main/dist/mihomo/google-ai.txt) | [SRS](https://raw.githubusercontent.com/abirvepete/ai-google-ruleset/main/dist/singbox/google-ai.srs) · [JSON](https://raw.githubusercontent.com/abirvepete/ai-google-ruleset/main/dist/singbox/google-ai.json) |
 | `openai` | OpenAI, ChatGPT and related services | [MRS](https://raw.githubusercontent.com/abirvepete/ai-google-ruleset/main/dist/mihomo/openai.mrs) · [YAML](https://raw.githubusercontent.com/abirvepete/ai-google-ruleset/main/dist/mihomo/openai.yaml) · [TXT](https://raw.githubusercontent.com/abirvepete/ai-google-ruleset/main/dist/mihomo/openai.txt) | [SRS](https://raw.githubusercontent.com/abirvepete/ai-google-ruleset/main/dist/singbox/openai.srs) · [JSON](https://raw.githubusercontent.com/abirvepete/ai-google-ruleset/main/dist/singbox/openai.json) |
+| `harness` | Third-party AI tools and API gateways | [MRS](https://raw.githubusercontent.com/abirvepete/ai-google-ruleset/main/dist/mihomo/harness.mrs) · [YAML](https://raw.githubusercontent.com/abirvepete/ai-google-ruleset/main/dist/mihomo/harness.yaml) · [TXT](https://raw.githubusercontent.com/abirvepete/ai-google-ruleset/main/dist/mihomo/harness.txt) | [SRS](https://raw.githubusercontent.com/abirvepete/ai-google-ruleset/main/dist/singbox/harness.srs) · [JSON](https://raw.githubusercontent.com/abirvepete/ai-google-ruleset/main/dist/singbox/harness.json) |
 | `google-other` | General Google services, including Gmail | [MRS](https://raw.githubusercontent.com/abirvepete/ai-google-ruleset/main/dist/mihomo/google-other.mrs) · [YAML](https://raw.githubusercontent.com/abirvepete/ai-google-ruleset/main/dist/mihomo/google-other.yaml) · [TXT](https://raw.githubusercontent.com/abirvepete/ai-google-ruleset/main/dist/mihomo/google-other.txt) | [SRS](https://raw.githubusercontent.com/abirvepete/ai-google-ruleset/main/dist/singbox/google-other.srs) · [JSON](https://raw.githubusercontent.com/abirvepete/ai-google-ruleset/main/dist/singbox/google-other.json) |
 | `google-ai-apps` | Google AI desktop processes and Android packages | [YAML](https://raw.githubusercontent.com/abirvepete/ai-google-ruleset/main/dist/mihomo/google-ai-apps.yaml) | [SRS](https://raw.githubusercontent.com/abirvepete/ai-google-ruleset/main/dist/singbox/google-ai-apps.srs) · [JSON](https://raw.githubusercontent.com/abirvepete/ai-google-ruleset/main/dist/singbox/google-ai-apps.json) |
 | `openai-apps` | ChatGPT desktop processes and Android packages | [YAML](https://raw.githubusercontent.com/abirvepete/ai-google-ruleset/main/dist/mihomo/openai-apps.yaml) | [SRS](https://raw.githubusercontent.com/abirvepete/ai-google-ruleset/main/dist/singbox/openai-apps.srs) · [JSON](https://raw.githubusercontent.com/abirvepete/ai-google-ruleset/main/dist/singbox/openai-apps.json) |
+| `harness-apps` | Dedicated AI clients and coding agents | [YAML](https://raw.githubusercontent.com/abirvepete/ai-google-ruleset/main/dist/mihomo/harness-apps.yaml) | [SRS](https://raw.githubusercontent.com/abirvepete/ai-google-ruleset/main/dist/singbox/harness-apps.srs) · [JSON](https://raw.githubusercontent.com/abirvepete/ai-google-ruleset/main/dist/singbox/harness-apps.json) |
 | `github` | GitHub, raw files, release assets, Copilot and npm | [MRS](https://raw.githubusercontent.com/abirvepete/ai-google-ruleset/main/dist/mihomo/github.mrs) · [YAML](https://raw.githubusercontent.com/abirvepete/ai-google-ruleset/main/dist/mihomo/github.yaml) · [TXT](https://raw.githubusercontent.com/abirvepete/ai-google-ruleset/main/dist/mihomo/github.txt) | [SRS](https://raw.githubusercontent.com/abirvepete/ai-google-ruleset/main/dist/singbox/github.srs) · [JSON](https://raw.githubusercontent.com/abirvepete/ai-google-ruleset/main/dist/singbox/github.json) |
 | `x` | X, its media CDN and t.co | [MRS](https://raw.githubusercontent.com/abirvepete/ai-google-ruleset/main/dist/mihomo/x.mrs) · [YAML](https://raw.githubusercontent.com/abirvepete/ai-google-ruleset/main/dist/mihomo/x.yaml) · [TXT](https://raw.githubusercontent.com/abirvepete/ai-google-ruleset/main/dist/mihomo/x.txt) | [SRS](https://raw.githubusercontent.com/abirvepete/ai-google-ruleset/main/dist/singbox/x.srs) · [JSON](https://raw.githubusercontent.com/abirvepete/ai-google-ruleset/main/dist/singbox/x.json) |
 | `telegram` | Telegram websites and CDN | [MRS](https://raw.githubusercontent.com/abirvepete/ai-google-ruleset/main/dist/mihomo/telegram.mrs) · [YAML](https://raw.githubusercontent.com/abirvepete/ai-google-ruleset/main/dist/mihomo/telegram.yaml) · [TXT](https://raw.githubusercontent.com/abirvepete/ai-google-ruleset/main/dist/mihomo/telegram.txt) | [SRS](https://raw.githubusercontent.com/abirvepete/ai-google-ruleset/main/dist/singbox/telegram.srs) · [JSON](https://raw.githubusercontent.com/abirvepete/ai-google-ruleset/main/dist/singbox/telegram.json) |
@@ -52,6 +56,8 @@ Copy a file link from the table into your client. Each link follows the latest p
 - **sing-box** — Use `format: binary` for SRS or `format: source` for JSON. Domain lists work in DNS and routing rules. Use app lists only for routing.
 
 ## Ruleset Overview
+
+`AI Harness` follows `OpenAI` by default. To route custom endpoints from dedicated clients such as Cherry Studio and Chatbox through this group, move `harness-apps` above model domains. Shared browsers, VS Code and interpreters rely on domain matching. Android package rules require local app identification.
 
 **Order matters.** The broad suffixes in `google-other` can also match AI and Drive hosts. The examples below match known domains before falling back to process and package names. For example, a link to Gmail opened from ChatGPT follows the Google route.
 
@@ -75,6 +81,11 @@ Merge the relevant sections into your existing configuration. Replace `Google Dr
 <summary>Show Mihomo providers, DNS policies and routing rules</summary>
 
 ```yaml
+proxy-groups:
+  - name: AI Harness
+    type: select
+    proxies: [OpenAI, DIRECT]
+
 rule-providers:
   google-drive:
     type: http
@@ -89,6 +100,20 @@ rule-providers:
     format: yaml
     url: "https://raw.githubusercontent.com/abirvepete/ai-google-ruleset/main/dist/mihomo/google-ai-apps.yaml"
     path: ./ruleset/google-ai-apps.yaml
+    interval: 86400
+  harness-apps:
+    type: http
+    behavior: classical
+    format: yaml
+    url: "https://raw.githubusercontent.com/abirvepete/ai-google-ruleset/main/dist/mihomo/harness-apps.yaml"
+    path: ./ruleset/harness-apps.yaml
+    interval: 86400
+  harness:
+    type: http
+    behavior: domain
+    format: mrs
+    url: "https://raw.githubusercontent.com/abirvepete/ai-google-ruleset/main/dist/mihomo/harness.mrs"
+    path: ./ruleset/harness.mrs
     interval: 86400
   openai-apps:
     type: http
@@ -124,15 +149,18 @@ dns:
     "rule-set:google-drive": "https://dns.google/dns-query#Google Drive"
     "rule-set:google-ai": "https://dns.google/dns-query#AI"
     "rule-set:openai": "https://dns.google/dns-query#OpenAI"
+    "rule-set:harness": "https://dns.google/dns-query#OpenAI"
     "rule-set:google-other": "https://dns.google/dns-query#Google"
 
 rules:
   - RULE-SET,google-drive,Google Drive
   - RULE-SET,google-ai,AI
   - RULE-SET,openai,OpenAI
+  - RULE-SET,harness,AI Harness
   - RULE-SET,google-other,Google
   - RULE-SET,google-ai-apps,AI
   - RULE-SET,openai-apps,OpenAI
+  - RULE-SET,harness-apps,AI Harness
 ```
 
 </details>
@@ -144,6 +172,9 @@ rules:
 
 ```json
 {
+  "outbounds": [
+    {"type": "selector", "tag": "AI Harness", "outbounds": ["OpenAI"], "default": "OpenAI"}
+  ],
   "dns": {
     "rules": [
       {
@@ -155,7 +186,7 @@ rules:
         "server": "ai-dns"
       },
       {
-        "rule_set": ["openai"],
+        "rule_set": ["openai", "harness"],
         "server": "openai-dns"
       },
       {
@@ -201,6 +232,10 @@ rules:
         "outbound": "AI"
       },
       {
+        "rule_set": "harness",
+        "outbound": "AI Harness"
+      },
+      {
         "rule_set": "openai",
         "outbound": "OpenAI"
       },
@@ -211,6 +246,10 @@ rules:
       {
         "rule_set": "google-ai-apps",
         "outbound": "AI"
+      },
+      {
+        "rule_set": "harness-apps",
+        "outbound": "AI Harness"
       },
       {
         "rule_set": "openai-apps",
@@ -231,6 +270,12 @@ rules:
         "url": "https://raw.githubusercontent.com/abirvepete/ai-google-ruleset/main/dist/singbox/google-ai-apps.srs"
       },
       {
+        "tag": "harness-apps",
+        "type": "remote",
+        "format": "binary",
+        "url": "https://raw.githubusercontent.com/abirvepete/ai-google-ruleset/main/dist/singbox/harness-apps.srs"
+      },
+      {
         "tag": "openai-apps",
         "type": "remote",
         "format": "binary",
@@ -241,6 +286,12 @@ rules:
         "type": "remote",
         "format": "binary",
         "url": "https://raw.githubusercontent.com/abirvepete/ai-google-ruleset/main/dist/singbox/google-ai.srs"
+      },
+      {
+        "tag": "harness",
+        "type": "remote",
+        "format": "binary",
+        "url": "https://raw.githubusercontent.com/abirvepete/ai-google-ruleset/main/dist/singbox/harness.srs"
       },
       {
         "tag": "openai",

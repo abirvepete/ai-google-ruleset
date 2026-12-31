@@ -1,0 +1,16 @@
+# Client services and multi-provider gateways. No shared CDNs or first-party model APIs.
++.opencode.ai
++.openrouter.ai
++.cursor.sh
++.cursor.com
++.cline.bot
++.kilo.ai
++.roo.code
++.chatboxai.app
++.cherry-ai.com
++.lobehub.com
++.lobechat.com
++.chatwise.app
++.together.ai
++.siliconflow.cn
++.siliconflow.com

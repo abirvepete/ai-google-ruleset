@@ -178,6 +178,7 @@ def main():
         "google-ai": ai,
         "openai": raw["openai"] | local("openai_domains"),
         "google-other": {r for r in raw["google"] if not covered(r, ai)},
+        "harness": local("harness_domains"),
         "google-drive": local("google_drive_domains"),
         **{name: raw[key] for name, key in EXTRA_DOMAIN_RULESETS.items()},
     }
@@ -185,10 +186,11 @@ def main():
         "google-ai": ["google-deepmind", "rules/google_ai_domains.txt"],
         "openai": ["openai", "rules/openai_domains.txt"],
         "google-other": ["google"],
+        "harness": ["rules/harness_domains.txt"],
         "google-drive": ["rules/google_drive_domains.txt"],
         **{name: [key] for name, key in EXTRA_DOMAIN_RULESETS.items()},
     }
-    apps = {name: app_list(name) for name in ("google-ai-apps", "openai-apps")}
+    apps = {name: app_list(name) for name in ("google-ai-apps", "openai-apps", "harness-apps")}
     for name, entries in apps.items():
         key = "rules/" + name.replace("-", "_") + ".txt"
         raw[key] = entries

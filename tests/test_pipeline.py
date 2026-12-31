@@ -18,6 +18,20 @@ def error(code, **headers):
     return HTTPError("https://example.org", code, "test response", headers, None)
 
 
+class HarnessTests(unittest.TestCase):
+    def test_harness_boundaries(self):
+        apps = build.app_list("harness-apps")
+        self.assertTrue({"package:xyz.chatboxapp.chatbox", "process:opencode.exe"} <= apps)
+        for group in ("openai-apps", "google-ai-apps"):
+            self.assertFalse(apps & build.app_list(group))
+        self.assertFalse(apps & {"process:node", "process:node.exe", "process:python.exe",
+                                 "process:Code.exe", "package:com.android.chrome"})
+        hosts = {sources.domain(x) for x in build.load_lines("rules/harness_domains.txt")}
+        self.assertTrue(sources.covered("api2.cursor.sh", hosts))
+        for host in ("api.openai.com", "gemini.google.com", "github.com", "opencode.ai.invalid"):
+            self.assertFalse(sources.covered(host, hosts))
+
+
 class Response(io.BytesIO):
     headers = {}
 
