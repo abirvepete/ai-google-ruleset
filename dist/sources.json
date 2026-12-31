@@ -1,7 +1,7 @@
 {
   "counts": {
     "github": 44,
-    "google": 984,
+    "google": 986,
     "google-deepmind": 64,
     "openai": 29,
     "telegram": 22,
@@ -185,6 +185,7 @@
     "google-other/+.admeld.com": "2026-12-27T20:43:10+00:00",
     "google-other/+.admob-cn.com": "2026-12-27T20:43:10+00:00",
     "google-other/+.admob.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.adsbygoogle.com": "2026-12-31T04:04:27+00:00",
     "google-other/+.adsense.com": "2026-12-27T20:43:10+00:00",
     "google-other/+.adsensecustomsearchads.com": "2026-12-27T20:43:10+00:00",
     "google-other/+.adsenseformobileapps.com": "2026-12-27T20:43:10+00:00",
@@ -637,6 +638,7 @@
     "google-other/+.googlefiber.com": "2026-12-27T20:43:10+00:00",
     "google-other/+.googlefiber.net": "2026-12-27T20:43:10+00:00",
     "google-other/+.googlefinland.com": "2026-12-27T20:43:10+00:00",
+    "google-other/+.googlegroups.com": "2026-12-31T04:04:27+00:00",
     "google-other/+.googlemail.com": "2026-12-27T20:43:10+00:00",
     "google-other/+.googlemaps.com": "2026-12-27T20:43:10+00:00",
     "google-other/+.googleoptimize-cn.com": "2026-12-27T20:43:10+00:00",
@@ -1625,6 +1627,9 @@
         "google"
       ],
       "+.admob.com": [
+        "google"
+      ],
+      "+.adsbygoogle.com": [
         "google"
       ],
       "+.adsense.com": [
@@ -2981,6 +2986,9 @@
         "google"
       ],
       "+.googlefinland.com": [
+        "google"
+      ],
+      "+.googlegroups.com": [
         "google"
       ],
       "+.googlemail.com": [
