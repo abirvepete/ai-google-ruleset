@@ -203,7 +203,13 @@ def main():
     for name, items in (domains | apps).items():
         rules = items if name in apps else compact(items)
         output[name] = rules
-        old = read_previous(name, name in apps)
+        # A newly introduced group has no published baseline yet.
+        try:
+            old = read_previous(name, name in apps)
+        except FileNotFoundError:
+            if name in previous.get("sources", {}):
+                raise
+            old = set()
         diff[name] = changes(old, rules, name in apps)
         if name in domains and len(diff[name]["失去完整覆盖"]) > max(2, len(old) * 0.2):
             raise ValueError(f"{name}: unexpected coverage loss, review upstream before publishing")

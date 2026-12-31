@@ -19,6 +19,29 @@ def error(code, **headers):
 
 
 class HarnessTests(unittest.TestCase):
+    def test_first_publication(self):
+        import os
+        import shutil
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path.cwd()
+            shutil.copytree(root / "rules", Path(folder) / "rules")
+            try:
+                os.chdir(folder)
+                Path("dist/mihomo").mkdir(parents=True)
+                Path("dist/singbox").mkdir()
+                raw = {key: {key + ".example.org"} for key in
+                       ("google-deepmind", "google", "openai", "github", "twitter", "telegram")}
+                with patch.object(build, "geosites", return_value=("test", raw)), \
+                     patch.object(build, "review", return_value=({}, None)):
+                    build.main()
+                    self.assertIn("+.opencode.ai", build.read_previous("harness"))
+                    self.assertIn("process:opencode", build.read_previous("harness-apps", True))
+                    Path("dist/mihomo/harness.txt").unlink()
+                    with self.assertRaises(FileNotFoundError):
+                        build.main()
+            finally:
+                os.chdir(root)
+
     def test_harness_boundaries(self):
         apps = build.app_list("harness-apps")
         self.assertTrue({"package:xyz.chatboxapp.chatbox", "process:opencode.exe"} <= apps)
