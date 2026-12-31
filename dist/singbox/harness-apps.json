@@ -1,0 +1,43 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "process_name": [
+        "AnythingLLM",
+        "AnythingLLM.exe",
+        "ChatWise",
+        "ChatWise.exe",
+        "Chatbox",
+        "Chatbox.exe",
+        "Cherry Studio",
+        "Cherry Studio.exe",
+        "Cursor",
+        "Cursor.exe",
+        "Jan",
+        "Jan.exe",
+        "LM Studio",
+        "LM Studio.exe",
+        "OpenCode",
+        "OpenCode.exe",
+        "aider",
+        "aider.exe",
+        "chatbox",
+        "cherry-studio",
+        "cline",
+        "cline.exe",
+        "cursor",
+        "cursor-agent",
+        "opencode",
+        "opencode.exe"
+      ]
+    },
+    {
+      "package_name": [
+        "com.Vali98.ChatterUI",
+        "com.cherryai.cherrystudio_app",
+        "me.rerere.rikkahub",
+        "xyz.chatboxapp.chatbox"
+      ]
+    }
+  ]
+}

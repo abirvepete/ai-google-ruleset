@@ -1036,6 +1036,51 @@
     "google-other/www.pxcc.com": "2026-12-27T20:43:10+00:00",
     "google-other/www.recaptcha-cn.net": "2026-12-27T20:43:10+00:00",
     "google-other/www.recaptcha.net": "2026-12-27T20:43:10+00:00",
+    "harness-apps/package:com.Vali98.ChatterUI": "2026-12-31T16:25:54+00:00",
+    "harness-apps/package:com.cherryai.cherrystudio_app": "2026-12-31T16:25:54+00:00",
+    "harness-apps/package:me.rerere.rikkahub": "2026-12-31T16:25:54+00:00",
+    "harness-apps/package:xyz.chatboxapp.chatbox": "2026-12-31T16:25:54+00:00",
+    "harness-apps/process:AnythingLLM": "2026-12-31T16:25:54+00:00",
+    "harness-apps/process:AnythingLLM.exe": "2026-12-31T16:25:54+00:00",
+    "harness-apps/process:ChatWise": "2026-12-31T16:25:54+00:00",
+    "harness-apps/process:ChatWise.exe": "2026-12-31T16:25:54+00:00",
+    "harness-apps/process:Chatbox": "2026-12-31T16:25:54+00:00",
+    "harness-apps/process:Chatbox.exe": "2026-12-31T16:25:54+00:00",
+    "harness-apps/process:Cherry Studio": "2026-12-31T16:25:54+00:00",
+    "harness-apps/process:Cherry Studio.exe": "2026-12-31T16:25:54+00:00",
+    "harness-apps/process:Cursor": "2026-12-31T16:25:54+00:00",
+    "harness-apps/process:Cursor.exe": "2026-12-31T16:25:54+00:00",
+    "harness-apps/process:Jan": "2026-12-31T16:25:54+00:00",
+    "harness-apps/process:Jan.exe": "2026-12-31T16:25:54+00:00",
+    "harness-apps/process:LM Studio": "2026-12-31T16:25:54+00:00",
+    "harness-apps/process:LM Studio.exe": "2026-12-31T16:25:54+00:00",
+    "harness-apps/process:OpenCode": "2026-12-31T16:25:54+00:00",
+    "harness-apps/process:OpenCode.exe": "2026-12-31T16:25:54+00:00",
+    "harness-apps/process:aider": "2026-12-31T16:25:54+00:00",
+    "harness-apps/process:aider.exe": "2026-12-31T16:25:54+00:00",
+    "harness-apps/process:chatbox": "2026-12-31T16:25:54+00:00",
+    "harness-apps/process:cherry-studio": "2026-12-31T16:25:54+00:00",
+    "harness-apps/process:cline": "2026-12-31T16:25:54+00:00",
+    "harness-apps/process:cline.exe": "2026-12-31T16:25:54+00:00",
+    "harness-apps/process:cursor": "2026-12-31T16:25:54+00:00",
+    "harness-apps/process:cursor-agent": "2026-12-31T16:25:54+00:00",
+    "harness-apps/process:opencode": "2026-12-31T16:25:54+00:00",
+    "harness-apps/process:opencode.exe": "2026-12-31T16:25:54+00:00",
+    "harness/+.chatboxai.app": "2026-12-31T16:25:54+00:00",
+    "harness/+.chatwise.app": "2026-12-31T16:25:54+00:00",
+    "harness/+.cherry-ai.com": "2026-12-31T16:25:54+00:00",
+    "harness/+.cline.bot": "2026-12-31T16:25:54+00:00",
+    "harness/+.cursor.com": "2026-12-31T16:25:54+00:00",
+    "harness/+.cursor.sh": "2026-12-31T16:25:54+00:00",
+    "harness/+.kilo.ai": "2026-12-31T16:25:54+00:00",
+    "harness/+.lobechat.com": "2026-12-31T16:25:54+00:00",
+    "harness/+.lobehub.com": "2026-12-31T16:25:54+00:00",
+    "harness/+.opencode.ai": "2026-12-31T16:25:54+00:00",
+    "harness/+.openrouter.ai": "2026-12-31T16:25:54+00:00",
+    "harness/+.roo.code": "2026-12-31T16:25:54+00:00",
+    "harness/+.siliconflow.cn": "2026-12-31T16:25:54+00:00",
+    "harness/+.siliconflow.com": "2026-12-31T16:25:54+00:00",
+    "harness/+.together.ai": "2026-12-31T16:25:54+00:00",
     "openai-apps/package:com.openai.chatgpt": "2026-12-27T20:43:10+00:00",
     "openai-apps/process:ChatGPT": "2026-12-27T20:43:10+00:00",
     "openai-apps/process:ChatGPT.exe": "2026-12-27T20:43:10+00:00",
@@ -4181,6 +4226,145 @@
       ],
       "www.recaptcha.net": [
         "google"
+      ]
+    },
+    "harness": {
+      "+.chatboxai.app": [
+        "rules/harness_domains.txt"
+      ],
+      "+.chatwise.app": [
+        "rules/harness_domains.txt"
+      ],
+      "+.cherry-ai.com": [
+        "rules/harness_domains.txt"
+      ],
+      "+.cline.bot": [
+        "rules/harness_domains.txt"
+      ],
+      "+.cursor.com": [
+        "rules/harness_domains.txt"
+      ],
+      "+.cursor.sh": [
+        "rules/harness_domains.txt"
+      ],
+      "+.kilo.ai": [
+        "rules/harness_domains.txt"
+      ],
+      "+.lobechat.com": [
+        "rules/harness_domains.txt"
+      ],
+      "+.lobehub.com": [
+        "rules/harness_domains.txt"
+      ],
+      "+.opencode.ai": [
+        "rules/harness_domains.txt"
+      ],
+      "+.openrouter.ai": [
+        "rules/harness_domains.txt"
+      ],
+      "+.roo.code": [
+        "rules/harness_domains.txt"
+      ],
+      "+.siliconflow.cn": [
+        "rules/harness_domains.txt"
+      ],
+      "+.siliconflow.com": [
+        "rules/harness_domains.txt"
+      ],
+      "+.together.ai": [
+        "rules/harness_domains.txt"
+      ]
+    },
+    "harness-apps": {
+      "package:com.Vali98.ChatterUI": [
+        "rules/harness_apps.txt"
+      ],
+      "package:com.cherryai.cherrystudio_app": [
+        "rules/harness_apps.txt"
+      ],
+      "package:me.rerere.rikkahub": [
+        "rules/harness_apps.txt"
+      ],
+      "package:xyz.chatboxapp.chatbox": [
+        "rules/harness_apps.txt"
+      ],
+      "process:AnythingLLM": [
+        "rules/harness_apps.txt"
+      ],
+      "process:AnythingLLM.exe": [
+        "rules/harness_apps.txt"
+      ],
+      "process:ChatWise": [
+        "rules/harness_apps.txt"
+      ],
+      "process:ChatWise.exe": [
+        "rules/harness_apps.txt"
+      ],
+      "process:Chatbox": [
+        "rules/harness_apps.txt"
+      ],
+      "process:Chatbox.exe": [
+        "rules/harness_apps.txt"
+      ],
+      "process:Cherry Studio": [
+        "rules/harness_apps.txt"
+      ],
+      "process:Cherry Studio.exe": [
+        "rules/harness_apps.txt"
+      ],
+      "process:Cursor": [
+        "rules/harness_apps.txt"
+      ],
+      "process:Cursor.exe": [
+        "rules/harness_apps.txt"
+      ],
+      "process:Jan": [
+        "rules/harness_apps.txt"
+      ],
+      "process:Jan.exe": [
+        "rules/harness_apps.txt"
+      ],
+      "process:LM Studio": [
+        "rules/harness_apps.txt"
+      ],
+      "process:LM Studio.exe": [
+        "rules/harness_apps.txt"
+      ],
+      "process:OpenCode": [
+        "rules/harness_apps.txt"
+      ],
+      "process:OpenCode.exe": [
+        "rules/harness_apps.txt"
+      ],
+      "process:aider": [
+        "rules/harness_apps.txt"
+      ],
+      "process:aider.exe": [
+        "rules/harness_apps.txt"
+      ],
+      "process:chatbox": [
+        "rules/harness_apps.txt"
+      ],
+      "process:cherry-studio": [
+        "rules/harness_apps.txt"
+      ],
+      "process:cline": [
+        "rules/harness_apps.txt"
+      ],
+      "process:cline.exe": [
+        "rules/harness_apps.txt"
+      ],
+      "process:cursor": [
+        "rules/harness_apps.txt"
+      ],
+      "process:cursor-agent": [
+        "rules/harness_apps.txt"
+      ],
+      "process:opencode": [
+        "rules/harness_apps.txt"
+      ],
+      "process:opencode.exe": [
+        "rules/harness_apps.txt"
       ]
     },
     "openai": {

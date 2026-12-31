@@ -1,0 +1,15 @@
++.chatboxai.app
++.chatwise.app
++.cherry-ai.com
++.cline.bot
++.cursor.com
++.cursor.sh
++.kilo.ai
++.lobechat.com
++.lobehub.com
++.opencode.ai
++.openrouter.ai
++.roo.code
++.siliconflow.cn
++.siliconflow.com
++.together.ai
