@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "resolver.msg.global.xiaomi.net",
+        "resolver.msg.xiaomi.net"
+      ],
+      "domain_suffix": [
+        "app.chat.global.xiaomi.net",
+        "app.chat.xiaomi.net",
+        "register.xmpush.global.xiaomi.com",
+        "register.xmpush.xiaomi.com"
+      ]
+    }
+  ]
+}

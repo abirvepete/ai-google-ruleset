@@ -1,0 +1,27 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "adyen.com",
+        "braintree-api.com",
+        "braintreegateway.com",
+        "bybit.com",
+        "cardinalcommerce.com",
+        "chargebee.com",
+        "checkout.com",
+        "infini.money",
+        "lemonsqueezy.com",
+        "okx.com",
+        "paddle.com",
+        "payoneer.com",
+        "paypal.com",
+        "paypalobjects.com",
+        "recurly.com",
+        "revolut.com",
+        "transferwise.com",
+        "wise.com"
+      ]
+    }
+  ]
+}

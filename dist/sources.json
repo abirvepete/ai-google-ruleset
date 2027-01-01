@@ -71,6 +71,24 @@
     "github/productionresultssa7.blob.core.windows.net": "2026-12-27T20:43:10+00:00",
     "github/productionresultssa8.blob.core.windows.net": "2026-12-27T20:43:10+00:00",
     "github/productionresultssa9.blob.core.windows.net": "2026-12-27T20:43:10+00:00",
+    "global-payments/+.adyen.com": "2027-01-01T06:57:48+00:00",
+    "global-payments/+.braintree-api.com": "2027-01-01T06:57:48+00:00",
+    "global-payments/+.braintreegateway.com": "2027-01-01T06:57:48+00:00",
+    "global-payments/+.bybit.com": "2027-01-01T06:57:48+00:00",
+    "global-payments/+.cardinalcommerce.com": "2027-01-01T06:57:48+00:00",
+    "global-payments/+.chargebee.com": "2027-01-01T06:57:48+00:00",
+    "global-payments/+.checkout.com": "2027-01-01T06:57:48+00:00",
+    "global-payments/+.infini.money": "2027-01-01T06:57:48+00:00",
+    "global-payments/+.lemonsqueezy.com": "2027-01-01T06:57:48+00:00",
+    "global-payments/+.okx.com": "2027-01-01T06:57:48+00:00",
+    "global-payments/+.paddle.com": "2027-01-01T06:57:48+00:00",
+    "global-payments/+.payoneer.com": "2027-01-01T06:57:48+00:00",
+    "global-payments/+.paypal.com": "2027-01-01T06:57:48+00:00",
+    "global-payments/+.paypalobjects.com": "2027-01-01T06:57:48+00:00",
+    "global-payments/+.recurly.com": "2027-01-01T06:57:48+00:00",
+    "global-payments/+.revolut.com": "2027-01-01T06:57:48+00:00",
+    "global-payments/+.transferwise.com": "2027-01-01T06:57:48+00:00",
+    "global-payments/+.wise.com": "2027-01-01T06:57:48+00:00",
     "google-ai-apps/package:com.google.android.apps.bard": "2026-12-27T20:43:10+00:00",
     "google-ai-apps/package:com.google.android.apps.labs.language.tailwind": "2026-12-27T20:43:10+00:00",
     "google-ai-apps/process:Antigravity": "2026-12-27T20:43:10+00:00",
@@ -157,6 +175,19 @@
     "google-ai/stitch.googleapis.com": "2026-12-29T14:19:08+00:00",
     "google-ai/webchannel-alkalimakersuite-pa.clients.google.com": "2026-12-27T20:43:10+00:00",
     "google-ai/webchannel-alkalimakersuite-pa.clients6.google.com": "2026-12-27T20:43:10+00:00",
+    "google-download/+.commondatastorage.googleapis.com": "2027-01-01T06:57:48+00:00",
+    "google-download/+.gemini.gstatic.com": "2027-01-01T06:57:48+00:00",
+    "google-download/+.googlevideo.com": "2027-01-01T06:57:48+00:00",
+    "google-download/+.gvt1.com": "2027-01-01T06:57:48+00:00",
+    "google-download/+.gvt2.com": "2027-01-01T06:57:48+00:00",
+    "google-download/antigravity-cli-auto-updater-974169037036.us-central1.run.app": "2027-01-01T06:57:48+00:00",
+    "google-download/antigravity-hub-auto-updater-974169037036.us-central1.run.app": "2027-01-01T06:57:48+00:00",
+    "google-download/antigravity.static.usercontent.goog": "2027-01-01T06:57:48+00:00",
+    "google-download/dl.google.com": "2027-01-01T06:57:48+00:00",
+    "google-download/play-fe.googleapis.com": "2027-01-01T06:57:48+00:00",
+    "google-download/play.googleapis.com": "2027-01-01T06:57:48+00:00",
+    "google-download/services.googleapis.cn": "2027-01-01T06:57:48+00:00",
+    "google-download/storage.googleapis.com": "2027-01-01T06:57:48+00:00",
     "google-drive/+.docs.google.com": "2026-12-27T20:43:10+00:00",
     "google-drive/+.docs.googleapis.com": "2026-12-27T20:43:10+00:00",
     "google-drive/+.docs.googleusercontent.com": "2026-12-27T20:43:10+00:00",
@@ -1163,7 +1194,13 @@
     "x/+.twvid.com": "2026-12-27T20:43:10+00:00",
     "x/+.vine.co": "2026-12-27T20:43:10+00:00",
     "x/+.x.com": "2026-12-27T20:43:10+00:00",
-    "x/o30969.ingest.us.sentry.io": "2026-12-29T14:19:08+00:00"
+    "x/o30969.ingest.us.sentry.io": "2026-12-29T14:19:08+00:00",
+    "xiaomi-push/+.app.chat.global.xiaomi.net": "2027-01-01T06:57:48+00:00",
+    "xiaomi-push/+.app.chat.xiaomi.net": "2027-01-01T06:57:48+00:00",
+    "xiaomi-push/+.register.xmpush.global.xiaomi.com": "2027-01-01T06:57:48+00:00",
+    "xiaomi-push/+.register.xmpush.xiaomi.com": "2027-01-01T06:57:48+00:00",
+    "xiaomi-push/resolver.msg.global.xiaomi.net": "2027-01-01T06:57:48+00:00",
+    "xiaomi-push/resolver.msg.xiaomi.net": "2027-01-01T06:57:48+00:00"
   },
   "pending": {
     "dialogflow.googleapis.com": {
@@ -1312,6 +1349,62 @@
       ],
       "production-copilot-host-westus.webpubsub.azure.com": [
         "github"
+      ]
+    },
+    "global-payments": {
+      "+.adyen.com": [
+        "rules/global_payments_domains.txt"
+      ],
+      "+.braintree-api.com": [
+        "rules/global_payments_domains.txt"
+      ],
+      "+.braintreegateway.com": [
+        "rules/global_payments_domains.txt"
+      ],
+      "+.bybit.com": [
+        "rules/global_payments_domains.txt"
+      ],
+      "+.cardinalcommerce.com": [
+        "rules/global_payments_domains.txt"
+      ],
+      "+.chargebee.com": [
+        "rules/global_payments_domains.txt"
+      ],
+      "+.checkout.com": [
+        "rules/global_payments_domains.txt"
+      ],
+      "+.infini.money": [
+        "rules/global_payments_domains.txt"
+      ],
+      "+.lemonsqueezy.com": [
+        "rules/global_payments_domains.txt"
+      ],
+      "+.okx.com": [
+        "rules/global_payments_domains.txt"
+      ],
+      "+.paddle.com": [
+        "rules/global_payments_domains.txt"
+      ],
+      "+.payoneer.com": [
+        "rules/global_payments_domains.txt"
+      ],
+      "+.paypal.com": [
+        "rules/global_payments_domains.txt"
+      ],
+      "+.paypalobjects.com": [
+        "rules/global_payments_domains.txt"
+      ],
+      "+.recurly.com": [
+        "rules/global_payments_domains.txt"
+      ],
+      "+.revolut.com": [
+        "rules/global_payments_domains.txt"
+      ],
+      "+.transferwise.com": [
+        "rules/global_payments_domains.txt"
+      ],
+      "+.wise.com": [
+        "rules/global_payments_domains.txt"
       ]
     },
     "google-ai": {
@@ -1585,6 +1678,47 @@
       ],
       "process:language_server.exe": [
         "rules/google_ai_apps.txt"
+      ]
+    },
+    "google-download": {
+      "+.commondatastorage.googleapis.com": [
+        "rules/google_download_domains.txt"
+      ],
+      "+.gemini.gstatic.com": [
+        "rules/google_download_domains.txt"
+      ],
+      "+.googlevideo.com": [
+        "rules/google_download_domains.txt"
+      ],
+      "+.gvt1.com": [
+        "rules/google_download_domains.txt"
+      ],
+      "+.gvt2.com": [
+        "rules/google_download_domains.txt"
+      ],
+      "antigravity-cli-auto-updater-974169037036.us-central1.run.app": [
+        "rules/google_download_domains.txt"
+      ],
+      "antigravity-hub-auto-updater-974169037036.us-central1.run.app": [
+        "rules/google_download_domains.txt"
+      ],
+      "antigravity.static.usercontent.goog": [
+        "rules/google_download_domains.txt"
+      ],
+      "dl.google.com": [
+        "rules/google_download_domains.txt"
+      ],
+      "play-fe.googleapis.com": [
+        "rules/google_download_domains.txt"
+      ],
+      "play.googleapis.com": [
+        "rules/google_download_domains.txt"
+      ],
+      "services.googleapis.cn": [
+        "rules/google_download_domains.txt"
+      ],
+      "storage.googleapis.com": [
+        "rules/google_download_domains.txt"
       ]
     },
     "google-drive": {
@@ -4627,6 +4761,26 @@
       ],
       "o30969.ingest.us.sentry.io": [
         "twitter"
+      ]
+    },
+    "xiaomi-push": {
+      "+.app.chat.global.xiaomi.net": [
+        "rules/xiaomi_push_domains.txt"
+      ],
+      "+.app.chat.xiaomi.net": [
+        "rules/xiaomi_push_domains.txt"
+      ],
+      "+.register.xmpush.global.xiaomi.com": [
+        "rules/xiaomi_push_domains.txt"
+      ],
+      "+.register.xmpush.xiaomi.com": [
+        "rules/xiaomi_push_domains.txt"
+      ],
+      "resolver.msg.global.xiaomi.net": [
+        "rules/xiaomi_push_domains.txt"
+      ],
+      "resolver.msg.xiaomi.net": [
+        "rules/xiaomi_push_domains.txt"
       ]
     }
   }

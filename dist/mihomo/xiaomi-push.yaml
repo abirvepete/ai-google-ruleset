@@ -1,0 +1,7 @@
+payload:
+  - '+.app.chat.global.xiaomi.net'
+  - '+.app.chat.xiaomi.net'
+  - '+.register.xmpush.global.xiaomi.com'
+  - '+.register.xmpush.xiaomi.com'
+  - 'resolver.msg.global.xiaomi.net'
+  - 'resolver.msg.xiaomi.net'
