@@ -1,0 +1,13 @@
++.gvt1.com
++.gvt2.com
++.googlevideo.com
+dl.google.com
+services.googleapis.cn
+storage.googleapis.com
++.commondatastorage.googleapis.com
+play-fe.googleapis.com
+play.googleapis.com
+antigravity-cli-auto-updater-974169037036.us-central1.run.app
+antigravity-hub-auto-updater-974169037036.us-central1.run.app
+antigravity.static.usercontent.goog
++.gemini.gstatic.com

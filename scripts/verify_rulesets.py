@@ -6,11 +6,23 @@ from tempfile import TemporaryDirectory
 
 
 CASES = {
+    "google-download": (
+        ("dl.google.com", "video.googlevideo.com", "gemini.gstatic.com", "play.googleapis.com"),
+        ("sub.dl.google.com", "drive.google.com", "pay.google.com", "gemini.google.com"),
+    ),
+    "xiaomi-push": (
+        ("resolver.msg.xiaomi.net", "a.register.xmpush.global.xiaomi.com", "app.chat.xiaomi.net"),
+        ("sub.resolver.msg.xiaomi.net", "xiaomi.com", "xiaomi.net"),
+    ),
+    "global-payments": (
+        ("paypal.com", "www.paypal.com", "wise.com", "okx.com", "infini.money"),
+        ("stripe.com", "link.com", "pay.google.com", "paypal.com.example.org"),
+    ),
     "harness": (("opencode.ai", "api2.cursor.sh", "openrouter.ai"),
                 ("api.openai.com", "gemini.google.com", "opencode.ai.example.org")),
-    "google-ai": (("gemini.google.com", "accounts.google.com", "ai.dev"), ("mail.google.com",)),
+    "google-ai": (("gemini.google.com", "accounts.google.com", "ai.dev", "pay.google.com"), ("mail.google.com",)),
     "google-other": (("mail.google.com", "drive.google.com"), ()),
-    "openai": (("api.openai.com",), ("gemini.google.com",)),
+    "openai": (("api.openai.com", "pay.openai.com", "stripe.com", "link.com"), ("gemini.google.com",)),
     "google-drive": (
         ("drive.google.com", "sub.docs.google.com", "drive.usercontent.google.com",
          "drive-data-export.usercontent.google.com", "drivefs.googleapis.com"),

@@ -1,0 +1,6 @@
++.app.chat.xiaomi.net
++.app.chat.global.xiaomi.net
+resolver.msg.xiaomi.net
+resolver.msg.global.xiaomi.net
++.register.xmpush.xiaomi.com
++.register.xmpush.global.xiaomi.com

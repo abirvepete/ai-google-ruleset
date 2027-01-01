@@ -36,6 +36,12 @@ class HarnessTests(unittest.TestCase):
                     build.main()
                     self.assertIn("+.opencode.ai", build.read_previous("harness"))
                     self.assertIn("process:opencode", build.read_previous("harness-apps", True))
+                    for name in ("xiaomi-push", "google-download", "global-payments"):
+                        path = "rules/" + name.replace("-", "_") + "_domains.txt"
+                        self.assertEqual(build.read_previous(name), build.load_lines(path))
+                        index = json.loads(build.TRACKING.read_text(encoding="utf-8"))["sources"]
+                        self.assertEqual(set(index[name]), build.read_previous(name))
+                        self.assertTrue(all(src == [path] for src in index[name].values()))
                     Path("dist/mihomo/harness.txt").unlink()
                     with self.assertRaises(FileNotFoundError):
                         build.main()

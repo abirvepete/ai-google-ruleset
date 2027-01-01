@@ -11,6 +11,8 @@ OUT_SINGBOX = "dist/singbox"
 
 EXTRA_DOMAIN_RULESETS = {"github": "github", "x": "twitter", "telegram": "telegram"}
 
+LOCAL_DOMAIN_RULESETS = ("harness", "google-drive", "google-download", "xiaomi-push", "global-payments")
+
 AUTO_AI_KEYWORDS = (
     "antigravity",
     "gemini",
@@ -178,16 +180,14 @@ def main():
         "google-ai": ai,
         "openai": raw["openai"] | local("openai_domains"),
         "google-other": {r for r in raw["google"] if not covered(r, ai)},
-        "harness": local("harness_domains"),
-        "google-drive": local("google_drive_domains"),
+        **{name: local(name.replace("-", "_") + "_domains") for name in LOCAL_DOMAIN_RULESETS},
         **{name: raw[key] for name, key in EXTRA_DOMAIN_RULESETS.items()},
     }
     inputs = {
         "google-ai": ["google-deepmind", "rules/google_ai_domains.txt"],
         "openai": ["openai", "rules/openai_domains.txt"],
         "google-other": ["google"],
-        "harness": ["rules/harness_domains.txt"],
-        "google-drive": ["rules/google_drive_domains.txt"],
+        **{name: ["rules/" + name.replace("-", "_") + "_domains.txt"] for name in LOCAL_DOMAIN_RULESETS},
         **{name: [key] for name, key in EXTRA_DOMAIN_RULESETS.items()},
     }
     apps = {name: app_list(name) for name in ("google-ai-apps", "openai-apps", "harness-apps")}
